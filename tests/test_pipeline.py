@@ -1,0 +1,91 @@
+"""ネットにつながずに一連の流れを確かめるテスト。  python -m pytest -q"""
+from datetime import datetime, timezone, timedelta
+from email.utils import format_datetime
+import json
+
+import news.collect as collect_mod
+import news.write as write_mod
+from news.main import render_ok, render_ng
+
+NOW = datetime(2026, 11, 23, 11, 0, tzinfo=timezone.utc)
+
+
+def rss(items):
+    body = "".join(
+        f"<item><title>{t}</title><link>{u}</link><pubDate>{format_datetime(d)}</pubDate>"
+        f"<description>{t} の説明</description></item>" for t, u, d in items)
+    return f'<?xml version="1.0"?><rss version="2.0"><channel><title>x</title>{body}</channel></rss>'.encode()
+
+
+class FakeResp:
+    def __init__(self, content=b"", status=200, payload=None):
+        self.content, self.status_code, self._p = content, status, payload
+        self.text = content.decode() if content else json.dumps(payload or {})
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise RuntimeError(self.status_code)
+
+    def json(self):
+        return self._p
+
+
+def test_collect_dedupe_and_window(monkeypatch):
+    feeds = {
+        "a": rss([("OpenAI launches new model", "https://x.com/a?utm_source=1", NOW - timedelta(hours=2)),
+                  ("Old news", "https://x.com/old", NOW - timedelta(hours=50))]),
+        "b": rss([("OpenAI launches new model - TechCrunch", "https://y.com/b", NOW - timedelta(hours=3)),
+                  ("Another story", "https://x.com/a", NOW - timedelta(hours=1))]),
+    }
+    monkeypatch.setattr(collect_mod, "SOURCES", [
+        {"name": "A", "url": "a", "weight": 3, "lang": "en"},
+        {"name": "B", "url": "b", "weight": 1, "lang": "en"},
+        {"name": "DOWN", "url": "down", "weight": 1, "lang": "en"},
+    ])
+
+    def fake_get(url, **kw):
+        if url == "down":
+            raise ConnectionError("x")
+        return FakeResp(feeds[url])
+    monkeypatch.setattr(collect_mod.requests, "get", fake_get)
+    monkeypatch.setattr(collect_mod.time, "sleep", lambda s: None)
+    cands, log = collect_mod.collect(NOW)
+    titles = [c["title"] for c in cands]
+    assert "Old news" not in titles                       # 30時間より古いものは除く
+    assert titles.count("OpenAI launches new model") == 1  # 公式(A)の方が残る
+    assert not any("TechCrunch" in t for t in titles)     # 同じ見出しの報道は重複として除く
+    assert "Another story" not in titles                  # utm違いの同一URLは重複
+    assert any(l.startswith("NG DOWN") for l in log)       # 落ちた収集先があっても止まらない
+    assert cands[0]["id"] == "c01"
+
+
+def test_write_drops_made_up_ids(monkeypatch):
+    cands = [{"id": f"c0{i}", "source": "S", "title": f"T{i}", "url": f"https://s/{i}",
+              "published": "", "summary": ""} for i in range(1, 6)]
+    reply = {"lead": "今日は", "items": [
+        {"headline": "h1", "body": "b1", "why": "w", "ids": ["c01"]},
+        {"headline": "h2", "body": "b2", "why": "w", "ids": ["c99"]},   # 作り話のid → 捨てる
+        {"headline": "h3", "body": "b3", "why": "w", "ids": ["c02", "c03"]},
+        {"headline": "h4", "body": "b4", "why": "w", "ids": ["c04"]},
+    ]}
+    calls = []
+
+    def fake_post(url, **kw):
+        calls.append(url)
+        if "gemini-flash-latest" in url:
+            return FakeResp(status=404, payload={})
+        return FakeResp(payload={"candidates": [{"content": {"parts": [{"text": json.dumps(reply)}]}}]})
+    monkeypatch.setattr(write_mod.requests, "post", fake_post)
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    log = []
+    res = write_mod.write(cands, "k", log)
+    assert [i["headline"] for i in res["items"]] == ["h1", "h3", "h4"]
+    assert res["model"] == "gemini-2.5-flash"           # 404なら次のモデルへ
+    assert res["items"][1]["sources"][1]["url"] == "https://s/3"
+    md = render_ok("2026-11-23", res)
+    assert md.startswith("STATUS: OK") and "https://s/1" in md and "c99" not in md
+
+
+def test_render_ng():
+    md = render_ng("2026-11-23", "理由", [{"source": "S", "title": "T", "url": "u"}])
+    assert md.startswith("STATUS: NG") and "理由" in md

@@ -1,0 +1,49 @@
+name: AIニュース原稿づくり
+
+on:
+  schedule:
+    # 毎日 20:00 JST（= 11:00 UTC）。GitHubの混雑で数十分遅れることがあるため、
+    # 配信の21時より1時間前に動かす。
+    - cron: "0 11 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 部品を入れる
+        run: pip install -r requirements.txt
+
+      - name: 集める → Geminiが書く
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python -m news.main
+
+      - name: 原稿を保存する
+        run: |
+          git config user.name "ai-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.md latest.json drafts/
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "AIニュース原稿 $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase origin main
+            git push
+          fi
