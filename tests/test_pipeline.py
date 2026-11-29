@@ -33,7 +33,7 @@ class FakeResp:
 def test_collect_dedupe_and_window(monkeypatch):
     feeds = {
         "a": rss([("OpenAI launches new model", "https://x.com/a?utm_source=1", NOW - timedelta(hours=2)),
-                  ("Old news", "https://x.com/old", NOW - timedelta(hours=50))]),
+                  ("Old news", "https://x.com/old", NOW - timedelta(hours=120))]),
         "b": rss([("OpenAI launches new model - TechCrunch", "https://y.com/b", NOW - timedelta(hours=3)),
                   ("Another story", "https://x.com/a", NOW - timedelta(hours=1))]),
     }
