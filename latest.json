@@ -1,0 +1,685 @@
+{
+ "status": "OK",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-29T23:33:59+00:00",
+ "reason": "",
+ "result": {
+  "lead": "企業のAI導入や人材育成が進む一方、利用枠の変更や規制の動きも続いています。",
+  "items": [
+   {
+    "headline": "参天製薬、AI導入1年で4000個のエージェントを作成",
+    "body": "参天製薬はマイクロソフトのCopilotを導入し、約1年で約4000個のAIエージェントを作成したと発表しました。営業担当者向けの面談練習AIの運用などを通じて、導入1年で投資対効果のプラスと業務時間の削減を達成しています。",
+    "why": "自社の現場業務に合わせた小さなAIツールを作る動きが、業務効率化の参考になりそうです。",
+    "sources": [
+     {
+      "name": "ITmedia AI+",
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
+     }
+    ]
+   },
+   {
+    "headline": "電通、現場でAIを活用できる人材3000人の育成を開始",
+    "body": "電通は「Gemini Enterprise」を活用し、現場でAI活用を推進できる人材の育成プログラムを開始しました。約3000人を対象に、導入したAIを日々の実務で生かせる体制づくりを進めます。",
+    "why": "企業においてAIツールを実務に落とし込めるスキルの重要性が、ますます高まりそうです。",
+    "sources": [
+     {
+      "name": "ITmedia AI+",
+      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html"
+     }
+    ]
+   },
+   {
+    "headline": "OpenAI、ChatGPTの使用量計算を修正し上限到達が早まる見込み",
+    "body": "OpenAIは、AIモデル「GPT-6.2」などの使用量計算に誤りがあり、本来より少なく計算されていたことを明かしました。修正に伴い、一部のモデルではこれまでより最大40％早く利用上限に達する見込みです。",
+    "why": "業務で日常的にChatGPTを多く使う場合、利用上限に達するペースが変わる可能性があります。",
+    "sources": [
+     {
+      "name": "ITmedia AI+",
+      "title": "GPT-6.2の使用量「誤って割引されていた」 修正後はAstraで上限に40％早く達する見込み",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/"
+     },
+     {
+      "name": "TechCrunch AI",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+     }
+    ]
+   },
+   {
+    "headline": "さくらインターネット、月額固定で使える「シンプルAI」を発表",
+    "body": "さくらインターネットは、年次カンファレンスで月額固定料金のAIサービス「シンプルAI」を発表しました。従量課金ではなく定額制で提供し、自社システムへのAI組み込み用途を想定しています。",
+    "why": "利用コストが固定化されることで、社内システムへAIを試行導入しやすくなるかもしれません。",
+    "sources": [
+     {
+      "name": "Publickey",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+      "url": "https://www.publickey1.jp/blog/26/aiai_1.html"
+     }
+    ]
+   },
+   {
+    "headline": "AI連携の共通規格「MCP」、3月と9月の年2回更新へ",
+    "body": "AIエージェント同士や外部ツールをつなぐ共通規格「MCP」を策定する団体が、今後の仕様更新方針を発表しました。今後は毎年3月と9月の半年ごとに定期的なアップデートが行われます。",
+    "why": "ツール同士の連携ルールが定期化されることで、業務向けAIの連携機能がより安定しそうです。",
+    "sources": [
+     {
+      "name": "Publickey",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "url": "https://www.publickey1.jp/blog/26/mcp39.html"
+     }
+    ]
+   },
+   {
+    "headline": "米Nvidia、東南アジア向けのAIサーバー出荷を一時停止",
+    "body": "米Nvidiaは、マレーシアやシンガポールなど東南アジア4カ国へのサーバー出荷を一時停止するよう提携先に求めました。米国政府による中国向けAIチップの流出規制強化に対応した動きです。",
+    "why": "国際的な規制の強化が、企業のサーバー調達やクラウド利用に影響を及ぼす可能性があります。",
+    "sources": [
+     {
+      "name": "TechCrunch AI",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+     }
+    ]
+   },
+   {
+    "headline": "米42州、破産手続き中のAI企業によるチャット履歴売却を阻止へ",
+    "body": "米国の42州の司法長官が、破産手続き中の米Character.AIによるユーザーデータの売却を阻止する動きを見せています。同社が競売にかけようとしている2100万件超の私的な会話履歴が対象とされています。",
+    "why": "AIに入力した対話データが将来どう扱われるか、社内での利用ルールを見直す契機になりそうです。",
+    "sources": [
+     {
+      "name": "The Verge AI",
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+     }
+    ]
+   }
+  ],
+  "model": "gemini-flash-latest"
+ },
+ "candidates": [
+  {
+   "id": "c01",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5",
+   "published": "2026-11-29T21:18+00:00",
+   "summary": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse GitHub",
+   "score": 3.757
+  },
+  {
+   "id": "c02",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+   "published": "2026-11-29T17:22+00:00",
+   "summary": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate",
+   "score": 3.101
+  },
+  {
+   "id": "c03",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+   "published": "2026-11-29T15:59+00:00",
+   "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy Wccftech",
+   "score": 3.079
+  },
+  {
+   "id": "c04",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Cardano founder Charles Hoskinson urges Anthropic to open-source Claude - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlV4Z3RPbGpILXQwOFhXZ0lza3pFdjNybm00M05ZV01yQnBSank2cXFOTlJrNDI1MmM3MTk5a3E0c1g0Nk1PeGJRUlJsV2ZSM2dfcUxYRWo2dnJSSmpDSjgyWDJXcEVLbXp6cDM5NHNGWVA2enlRV1N0UUtUUkZORHNtd25EYTJIbVlpdXk1OURoY2tVTlQ0OFBUVmRWVDJfZjJNRnk0NWR4Q04tSURsaTBoLXdyWWFE?oc=5",
+   "published": "2026-11-29T11:00+00:00",
+   "summary": "Cardano founder Charles Hoskinson urges Anthropic to open-source Claude 디지털투데이",
+   "score": 2.999
+  },
+  {
+   "id": "c05",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Claude vs Gemini vs ChatGPT for Coding: $3 vs $8 Input - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjZVb2RoUGFreDRlYTNZTG16bWVuZ09SNlhtU1NsVWdwSURURW1WRlhzTFhqLWJjOWN3eWRST0JMRFhDQzAtN3FQX0NIMWJ0QlBwR004TElRdDVHWGlxSjN1cVYxNS1SM2dDUGJIdk5zS0FBWl9OVlFMLW1KM2w2QjVsOWRhZW1Ycy1JZkdjRlJGU3dJNURVVk9xVk0?oc=5",
+   "published": "2026-11-27T17:36+00:00",
+   "summary": "Claude vs Gemini vs ChatGPT for Coding: $3 vs $8 Input shattered.io",
+   "score": 2.775
+  },
+  {
+   "id": "c06",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Claude Duet vs. Muse vs. Instinct vs. Dot: Agent showdown - The New Things",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1NjTU9iN0JyZE80Sks0TTJRdUVLd2p6dmdMTTFYVHVEckNwMVhsOGJkbGFWYUN6cTcta3c0dHhoVHJuSHVzckxoN0FWaVBRSEdQdEJFd2NheFc2UDdQbS1aZFp0YmNoYjZJQm14TllkVmxJYWgxblZiQU5hNzNEV3dDcmRmU3c?oc=5",
+   "published": "2026-11-28T15:16+00:00",
+   "summary": "Claude Duet vs. Muse vs. Instinct vs. Dot: Agent showdown The New Things",
+   "score": 2.683
+  },
+  {
+   "id": "c07",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy - infoq.com",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ya1BveTl5ZlF2MjR5aEpFaTNOdjdGTXFJTmxzRDJ4TExUYVBmelRLM3hHWVlCR0lNN0dwakIyM01kQ2xyY0NOZHlIb0U0ZTNjSXBTSWQzN3FSNzZpSDBkdzVhUmZWRkpM?oc=5",
+   "published": "2026-11-28T10:08+00:00",
+   "summary": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy infoq.com",
+   "score": 2.601
+  },
+  {
+   "id": "c08",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic says Claude got prompt processing running on AMD chips in about three days - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XZHFDMzdVR053c0FJQmJJTlN1X2puamVUcF93NjdnQ0NGdzkxWWxMOTJQQzlBQ1hlWUhfQ3dkd1B4QQ?oc=5",
+   "published": "2026-11-28T10:03+00:00",
+   "summary": "Anthropic says Claude got prompt processing running on AMD chips in about three days Digg",
+   "score": 2.6
+  },
+  {
+   "id": "c09",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Alibaba’s Qwen Overtakes Meta’s Llama in Open-Model Downloads - www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yaEFNa3g1SEwtbVY4ZmpUc18xSFowUDN5cXllTXZBa25xMTEzbGc4UWpySFFrcFJuSVB5dV9qbWNWUFBSbkdBaHcyQ1pQSWpJZWllNnplWlo5U0k?oc=5",
+   "published": "2026-11-29T16:11+00:00",
+   "summary": "Alibaba’s Qwen Overtakes Meta’s Llama in Open-Model Downloads www.tokenpost.com",
+   "score": 2.312
+  },
+  {
+   "id": "c10",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5",
+   "published": "2026-11-29T16:05+00:00",
+   "summary": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model Crypto Briefing",
+   "score": 2.31
+  },
+  {
+   "id": "c11",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp - Tom's",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdTRaOWlVMWExNUNmbG5PWFowU0JxZzM0ZGFMOTM0MFgwcjgyczd5clZCc1ZaSTJjVG1kRGNKRGlOSTFLZHVySGlnamNyTnVzNU1NQ25OTlVLalBfWWwxVXJ6VGdEZ1RSTXRqNzVaam1obUdTcUhpQU5tUjVFMEFQdll5dVM1eHBIX25xenB0OC00OTd0VGRPOTdqR3R5bWsxRlNyZnNiV2ZHekpnSlFITHRwOVc0eFJVY0FWRkZBV0J6b05saGhuWVg3SXFVc1dMT19JZFVVZzlPSjdDa0w3MHpfNC1pS21ubE1uZTNIMDFIMUtSUWN2eHA1T0F2MmlRVW1pRUNxRlVpRXh4WmdSOS1seThBaHN2bXZzUkNfbGZkdkJPd3RhTUV3LTc0cS1UdFF0UHY1ZFdOVnZ3X1dWMEl0MTFvTXE4SzhhcVVFUlJRX0VxcVBOaGx4SQ?oc=5",
+   "published": "2026-11-28T12:00+00:00",
+   "summary": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp Tom's Hardware",
+   "score": 1.973
+  },
+  {
+   "id": "c12",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+   "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+   "published": "2026-11-29T22:00+00:00",
+   "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
+   "score": 1.935
+  },
+  {
+   "id": "c13",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ - CNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uQTA5RkxkSmZ3eGdZbFMyYzZqNlFtQ09BN000VTdvcmN6TW9aSkltV1F5eFRkenBYejJZcl9XMmlYU0JiQXczamplNmZhbjBLOXc?oc=5",
+   "published": "2026-11-29T21:20+00:00",
+   "summary": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？ CNET Japan",
+   "score": 1.879
+  },
+  {
+   "id": "c14",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "published": "2026-11-26T11:37+00:00",
+   "summary": "",
+   "score": 1.857
+  },
+  {
+   "id": "c15",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "published": "2026-11-28T20:45+00:00",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "score": 1.689
+  },
+  {
+   "id": "c16",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Forbes analysis puts Meta’s AI-chip and server spending at $54 billion–$81 billion - Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmFYbmRYX2g3blV1OVFTMWxzaHd0UTU5NDdYSXVZMTE0dng2OUZjYm5YRFZJdFF4T0t1WGcwdFlWTFRwejZ6Rk9Ga19RSWNHS0xoTFVVdDMwR1lvR2g4V3NHc1hHaDFZamM3dzhSWXNBR2NwaUt0czVVVmtsMmFZTmc1aGI1b2lYWlVvUElLTGZteWlfNnFrUXVEY1E1WkhJeG1GeWZrWkFoaWplV3N1Tk82Tms?oc=5",
+   "published": "2026-11-28T19:43+00:00",
+   "summary": "Forbes analysis puts Meta’s AI-chip and server spending at $54 billion–$81 billion Superpower Daily",
+   "score": 1.678
+  },
+  {
+   "id": "c17",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Meta’s AI Chips Need A Fleet Table Investors Can Audit - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
+   "published": "2026-11-28T18:41+00:00",
+   "summary": "Meta’s AI Chips Need A Fleet Table Investors Can Audit Forbes",
+   "score": 1.668
+  },
+  {
+   "id": "c18",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Is local AI private? We watched what Ollama, LM Studio and llama.cpp send - Kingy AI",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xN0I2WFltR3plWUZyT0tsQWZQRUY4LTd2UGxjWGFmcTljUlY2Q1FBd2h6RENMUGhyeVZudXZEckJ4NGpieGRkc2lsQ0NVdFU5WDlLRw?oc=5",
+   "published": "2026-11-28T16:55+00:00",
+   "summary": "Is local AI private? We watched what Ollama, LM Studio and llama.cpp send Kingy AI",
+   "score": 1.651
+  },
+  {
+   "id": "c19",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Developer releases assembly AI toolkit, claiming up to 35.6% faster CPU decoding - Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTM0UXN6X3Q2MVVCNTVDbUpsOFd1dUNRQ051TkZ1Q3ZwaGJSS0N2YldoSS1Hc0Q2M0x6aVFLTXN3aDdHUkVIcUdIUGlNVmpyZm1IWjYyUFZEdVdONk1iRmFBenl3c1c1aGdLZTc1RlhJVFlEX0FWMHlENjRDUnMwaUZjX2lXejVEd2R4dkdVZC0yUS1UOUhRdzZTdVJFcDhCU2JvTWxZakN2cUY1ek96N3pR?oc=5",
+   "published": "2026-11-28T15:40+00:00",
+   "summary": "Developer releases assembly AI toolkit, claiming up to 35.6% faster CPU decoding Superpower Daily",
+   "score": 1.639
+  },
+  {
+   "id": "c20",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "published": "2026-11-28T14:00+00:00",
+   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "score": 1.623
+  },
+  {
+   "id": "c21",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "A stranger at the door: How Meta’s AI agent turned a routine sale into a home security threat - Milwaukee Independent",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTM5SGVOR2YwY0R6NUxrSDZwZmhEV25tYWJkQldkVDNfUktiWTJPNG1TMk51bUM0bmx6TF9ZUnV3NDFTb29ZVjB5dW5jTlB6d0dGeTlJaHNuSzhtOGwxSzJxWmhaVmdpYlM2bVJsX2tUNTdZMUhiMnZEVjlwY2hoN3p2U080ZnJJT3Z3N3JOdHVGOVhCdGZvRUxON2hLVEphanhVdERUMi10STM0SEJ6WHF4blRGQTg?oc=5",
+   "published": "2026-11-28T11:00+00:00",
+   "summary": "A stranger at the door: How Meta’s AI agent turned a routine sale into a home security threat Milwaukee Independent",
+   "score": 1.594
+  },
+  {
+   "id": "c22",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "ScreenPoint、MammoCloudを提供開始し、乳がんリスクを評価するAI「TRI5」を発表 - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONG53RS1WQmtIRUpDRkdIV24ydnVDbWpjLTRzcUNJYkYwRWtiaV9aVzJjVndORnBJTE03TktpMGNnTTJTV3JhYkg3ZzF0VkZVblNqeVVSUVhBcTUxTFpDZFdyYjM0ZDVOV3Vub2tsXzcwSGNGTEFIZ0JkMUxRSXhwbkgtNlU0dlhXUEo0My12dmdCNVJqVU9aeUJqaw?oc=5",
+   "published": "2026-11-29T15:57+00:00",
+   "summary": "ScreenPoint、MammoCloudを提供開始し、乳がんリスクを評価するAI「TRI5」を発表 Unite.AI",
+   "score": 1.539
+  },
+  {
+   "id": "c23",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "ChatGPTやGeminiでは何が足りないか プラグやNECの商品企画AIの実力 - 日経クロストレンド",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EYXozYUMxS2dnZ1RPSm12alBDeG5IZXMyNjBES2dCZm9Db3hIb0lTdGxLZTgtdDBxczZSWjd2d1lIQ2xfQkUxN0dBX2J6R2VPbFE2VWNBdkJfWXhTdmZ2dlBaMXlWQQ?oc=5",
+   "published": "2026-11-29T15:00+00:00",
+   "summary": "ChatGPTやGeminiでは何が足りないか プラグやNECの商品企画AIの実力 日経クロストレンド",
+   "score": 1.531
+  },
+  {
+   "id": "c24",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？ - DXマガジン",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uTTZmRjlSeGtBTktTNkRycllJYkhuUXJwSmVzWDhGRjV4a2Y1Z1dqLUFFRXlNa3VyTzRNVzJ2NjF4d1FrcnU2ckJrdzc?oc=5",
+   "published": "2026-11-29T09:42+00:00",
+   "summary": "【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？ DXマガジン",
+   "score": 1.489
+  },
+  {
+   "id": "c25",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "published": "2026-11-29T21:54+00:00",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "score": 1.488
+  },
+  {
+   "id": "c26",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+   "published": "2026-11-29T22:00+00:00",
+   "summary": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。",
+   "score": 1.488
+  },
+  {
+   "id": "c27",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "published": "2026-11-29T21:43+00:00",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "score": 1.486
+  },
+  {
+   "id": "c28",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+   "published": "2026-11-29T21:30+00:00",
+   "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
+   "score": 1.485
+  },
+  {
+   "id": "c29",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "published": "2026-11-29T21:29+00:00",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "score": 1.484
+  },
+  {
+   "id": "c30",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "published": "2026-11-29T15:36+00:00",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "score": 1.44
+  },
+  {
+   "id": "c31",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "published": "2026-11-26T00:00+00:00",
+   "summary": "",
+   "score": 1.358
+  },
+  {
+   "id": "c32",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "published": "2026-11-28T23:00+00:00",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+   "score": 1.316
+  },
+  {
+   "id": "c33",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "published": "2026-11-28T23:00+00:00",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "score": 1.316
+  },
+  {
+   "id": "c34",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "published": "2026-11-28T18:54+00:00",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "score": 1.285
+  },
+  {
+   "id": "c35",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "published": "2026-11-27T00:00+00:00",
+   "summary": "",
+   "score": 1.284
+  },
+  {
+   "id": "c36",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "published": "2026-11-28T17:46+00:00",
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "score": 1.277
+  },
+  {
+   "id": "c37",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+   "published": "2026-11-27T00:45+00:00",
+   "summary": "生成AIを導入しても、現場の業務に生かせないと成果にはつながらない。電通は約3000人を対象に、「Gemini Enterprise」を使いこなし、現場での生成AI活用を推進できる人材の育成を始めた。人材をどう育てるのか。",
+   "score": 1.26
+  },
+  {
+   "id": "c38",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+   "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+   "published": "2026-11-29T15:08+00:00",
+   "summary": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...",
+   "score": 1.245
+  },
+  {
+   "id": "c39",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "Meta 脳波を文章化するAIを発表、Google 動画生成AIを公開 ほか - ThinkIT",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aNDdiekpReE9oelM2aEdSWkpyaVkwQ0hCR3hnbjlvS1Z0a1NIbnVJcmNKMVhvWmFQaDFaQWszMF9sZ3UtM3ZnZG1ONA?oc=5",
+   "published": "2026-11-28T01:46+00:00",
+   "summary": "Meta 脳波を文章化するAIを発表、Google 動画生成AIを公開 ほか ThinkIT",
+   "score": 1.234
+  },
+  {
+   "id": "c40",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "published": "2026-11-26T20:03+00:00",
+   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+   "score": 1.214
+  },
+  {
+   "id": "c41",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "Come for the Games, Stay for the Community With GeForce NOW",
+   "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+   "published": "2026-11-26T14:00+00:00",
+   "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own […]",
+   "score": 1.184
+  },
+  {
+   "id": "c42",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "「Gemini 4 Neon」が実際の標高データからスキーシミュレーターを開発――Google公式が勧める利用例まとめ",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
+   "published": "2026-11-26T09:00+00:00",
+   "summary": "Googleが新発表したAIモデル「Gemini 4 Neon」について、公式ブログで披露されたデモや日常での活用場面をまとめて紹介する。",
+   "score": 1.106
+  },
+  {
+   "id": "c43",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【Claudeが示す落とし穴】AIが賢くなるほど、人間の判断は怪しくなる - ThinkIT",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qMFk1ZVAtcXRaaVdZWm05V1ZHSm1vLVJWRWNxX1owZEpJUDdnU1dNcDhSSFJhMmY4MG5CbXFNaWN3UE9wQmdyVXdZRQ?oc=5",
+   "published": "2026-11-28T17:39+00:00",
+   "summary": "【Claudeが示す落とし穴】AIが賢くなるほど、人間の判断は怪しくなる ThinkIT",
+   "score": 1.106
+  },
+  {
+   "id": "c44",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+   "published": "2026-11-26T05:05+00:00",
+   "summary": "",
+   "score": 1.095
+  },
+  {
+   "id": "c45",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "GPT-6.2の使用量「誤って割引されていた」 修正後はAstraで上限に40％早く達する見込み",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
+   "published": "2026-11-26T07:43+00:00",
+   "summary": "OpenAIのプロダクト責任者ティボー・ソティオ氏（通称Tibo）は「GPT-6.2 Astra」と「GPT-6.2 Sol」の使用量の計算に誤りがあり、実際よりも少なく計算されていたとXで明かした。",
+   "score": 1.094
+  },
+  {
+   "id": "c46",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+   "published": "2026-11-27T14:00+00:00",
+   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+   "score": 1.068
+  },
+  {
+   "id": "c47",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成 - GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TV0c0bmdyTW9KTkZiZGVWMGlSVGlSMnRQdkNsMy05RkRyMzNCMUdUOTVDZUh2NzdVUGc0QmRSM3pNcTJMbld6Y2EwMDZUUVFTclNmM1hwcTZXMlF3dF9IbFhMZlV6RGVqTEtfTDJGdmg?oc=5",
+   "published": "2026-11-27T03:40+00:00",
+   "summary": "NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成 GIGAZINE",
+   "score": 1.057
+  },
+  {
+   "id": "c48",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "Linux Foundation、OSS開発への生成AIの影響調査を公開 PRの25％が低品質 - CodeZine",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PZzNHRC1uS1k4bThIZ0N3TWJMcVlZZXh4cDBiSVVjOGVxM3J2X0VLZDFaRExiTHl0cU9RbmhvejVVSWlwN2ZQZUZyTkRpQQ?oc=5",
+   "published": "2026-11-28T08:00+00:00",
+   "summary": "Linux Foundation、OSS開発への生成AIの影響調査を公開 PRの25％が低品質 CodeZine",
+   "score": 1.043
+  },
+  {
+   "id": "c49",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "published": "2026-11-25T20:03+00:00",
+   "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+   "score": 0.98
+  },
+  {
+   "id": "c50",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+   "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+   "published": "2026-11-29T15:06+00:00",
+   "summary": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ...",
+   "score": 0.958
+  },
+  {
+   "id": "c51",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+   "published": "2026-11-26T09:54+00:00",
+   "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+   "score": 0.858
+  },
+  {
+   "id": "c52",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+   "url": "https://www.publickey1.jp/blog/26/post_310.html",
+   "published": "2026-11-26T15:47+00:00",
+   "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョンの第三ゾーン、新ネットワーク基盤や新データベースサービスの...",
+   "score": 0.781
+  },
+  {
+   "id": "c53",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+   "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
+   "published": "2026-11-26T15:45+00:00",
+   "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。 ...",
+   "score": 0.781
+  },
+  {
+   "id": "c54",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
+   "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
+   "published": "2026-11-26T15:42+00:00",
+   "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日めの基調講演で、新たなストレージサービス「Object Storage Suite」（OS2）...",
+   "score": 0.781
+  },
+  {
+   "id": "c55",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+   "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+   "published": "2026-11-25T21:51+00:00",
+   "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
+   "score": 0.767
+  },
+  {
+   "id": "c56",
+   "source": "Publickey",
+   "lang": "ja",
+   "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+   "url": "https://www.publickey1.jp/blog/26/post_311.html",
+   "published": "2026-11-26T15:50+00:00",
+   "summary": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催しました。 2日目となる「Cloud/AI Day」の基...",
+   "score": 0.601
+  }
+ ],
+ "log": [
+  "収集の幅 100時間",
+  "OK OpenAI: 0件",
+  "OK Google AI Blog: 0件",
+  "OK Google DeepMind: 0件",
+  "NG Microsoft AI Blog: HTTPError",
+  "OK NVIDIA Blog: 1件",
+  "OK Hugging Face Blog: 4件",
+  "OK Google News (Anthropic/Claude): 100件",
+  "OK Google News (Meta AI): 53件",
+  "OK TechCrunch AI: 12件",
+  "OK The Verge AI: 5件",
+  "OK Ars Technica AI: 0件",
+  "NG VentureBeat AI: HTTPError",
+  "OK MIT Technology Review AI: 0件",
+  "NG Hacker News (AI, 100pt+): HTTPError",
+  "OK ITmedia AI+: 20件",
+  "OK Publickey: 6件",
+  "OK Google News (生成AI): 100件",
+  "候補 56件",
+  "Gemini OK: gemini-flash-latest"
+ ]
+}
