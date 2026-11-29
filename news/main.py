@@ -1,8 +1,8 @@
-"""毎晩の流れ：集める → Geminiが書く → 原稿ファイルを出す。
+"""水・土の流れ：集める → Geminiが書く → 原稿ファイルを出す。
 
 出すファイル
 - drafts/YYYY-MM-DD.md   その日の原稿（記録用）
-- latest.md              アイカツくん（編集長）が毎晩21時に読む原稿
+- latest.md              アイカツくん（編集長）が水・土の19時に読む原稿
 - latest.json            同じ内容の機械用データ（候補一覧・ログつき）
 
 latest.md の先頭行は必ず `STATUS: OK` か `STATUS: NG` で始まる。
@@ -16,7 +16,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-from .collect import collect
+from .collect import collect, window_hours
 from .write import write, WriteError
 
 JST = timezone(timedelta(hours=9))
@@ -31,7 +31,7 @@ def render_ok(date_s: str, result: dict) -> str:
         "",
         f"# AIニュース {date_s}",
         "",
-        f"**今日のひとこと：** {result['lead']}",
+        f"**今回のひとこと：** {result['lead']}",
         "",
     ]
     for n, it in enumerate(result["items"], 1):
@@ -77,7 +77,7 @@ def main() -> int:
         reason = "GEMINI_API_KEY が設定されていません"
     else:
         try:
-            result = write(cands, api_key, log)
+            result = write(cands, api_key, log, days=round(window_hours(now) / 24))
             status = "OK"
         except (WriteError, ValueError) as ex:
             reason = str(ex)

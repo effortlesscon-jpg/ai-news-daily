@@ -17,7 +17,7 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateC
 DEFAULT_MODELS = ["gemini-flash-latest", "gemini-2.5-flash"]
 
 PROMPT = """あなたはAIニュースの記者です。読者は日本の会社員で、AIを仕事で使い始めた人たちです（専門家ではありません）。
-下の「候補」は、この30時間ほどに出たAI業界のニュースです（英語と日本語が混ざっています）。
+下の「候補」は、前回の配信（{days}日前）以降に出たAI業界のニュースです（英語と日本語が混ざっています）。
 
 やること：
 1. AI業界全般で、読者に伝える価値が高いものを {n_min}〜{n_max} 本選ぶ。
@@ -29,7 +29,7 @@ PROMPT = """あなたはAIニュースの記者です。読者は日本の会社
    - body: 2〜3文。何が起きたかを、候補に書いてある事実だけで書く。数字や日付は候補にあるものだけ。推測で足さない。
    - why: 1文。「仕事でどう関係しそうか」。言い切りすぎない。
    - ids: 根拠にした候補の id（1つ以上）
-3. lead: 今日の全体を一言で（40字以内）。
+3. lead: この数日の全体を一言で（40字以内）。
 
 守ること：専門用語は短く言い換える。誇張しない（「革命的」「最強」などは使わない）。候補にない事実を書かない。
 
@@ -101,10 +101,10 @@ def call_gemini(prompt: str, api_key: str, log: list[str]) -> tuple[dict, str]:
     raise WriteError(f"Geminiで執筆できませんでした（{last_err}）")
 
 
-def write(cands: list[dict], api_key: str, log: list[str], n_min: int = 5, n_max: int = 7) -> dict:
+def write(cands: list[dict], api_key: str, log: list[str], n_min: int = 6, n_max: int = 8, days: int = 3) -> dict:
     if len(cands) < 3:
         raise WriteError(f"候補が少なすぎます（{len(cands)}件）")
-    prompt = PROMPT.format(n_min=n_min, n_max=n_max, candidates=_candidates_text(cands))
+    prompt = PROMPT.format(n_min=n_min, n_max=n_max, days=days, candidates=_candidates_text(cands))
     out, model = call_gemini(prompt, api_key, log)
     by_id = {c["id"]: c for c in cands}
     items = []

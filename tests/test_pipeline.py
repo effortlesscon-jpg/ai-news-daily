@@ -51,7 +51,7 @@ def test_collect_dedupe_and_window(monkeypatch):
     monkeypatch.setattr(collect_mod.time, "sleep", lambda s: None)
     cands, log = collect_mod.collect(NOW)
     titles = [c["title"] for c in cands]
-    assert "Old news" not in titles                       # 30時間より古いものは除く
+    assert "Old news" not in titles                       # 収集の幅より古いものは除く
     assert titles.count("OpenAI launches new model") == 1  # 公式(A)の方が残る
     assert not any("TechCrunch" in t for t in titles)     # 同じ見出しの報道は重複として除く
     assert "Another story" not in titles                  # utm違いの同一URLは重複
@@ -89,3 +89,10 @@ def test_write_drops_made_up_ids(monkeypatch):
 def test_render_ng():
     md = render_ng("2026-11-23", "理由", [{"source": "S", "title": "T", "url": "u"}])
     assert md.startswith("STATUS: NG") and "理由" in md
+
+
+def test_window_by_weekday():
+    wed = datetime(2026, 12, 2, 9, 0, tzinfo=timezone.utc)   # 水 18:00 JST
+    sat = datetime(2026, 12, 5, 9, 0, tzinfo=timezone.utc)   # 土 18:00 JST
+    assert collect_mod.window_hours(wed) == 100
+    assert collect_mod.window_hours(sat) == 76

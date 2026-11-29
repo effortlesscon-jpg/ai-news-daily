@@ -6,13 +6,14 @@ import html
 import re
 import time
 from dataclasses import dataclass, asdict
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 import feedparser
 import requests
 
-from .sources import SOURCES, BOOST_KEYWORDS, WINDOW_HOURS, PER_SOURCE_CAP, MAX_CANDIDATES
+from .sources import (SOURCES, BOOST_KEYWORDS, WINDOW_HOURS_BY_WEEKDAY, WINDOW_HOURS_DEFAULT,
+                      PER_SOURCE_CAP, MAX_CANDIDATES)
 
 UA = "Mozilla/5.0 (compatible; ai-news-daily/1.0; +https://github.com/)"
 TRACKING_PREFIXES = ("utm_", "fbclid", "gclid", "mc_", "ref")
@@ -60,7 +61,12 @@ def _entry_time(e) -> datetime | None:
     return None
 
 
-def fetch_source(src: dict, now: datetime, log: list[str]) -> list[Item]:
+def window_hours(now: datetime) -> int:
+    jst = now.astimezone(timezone(timedelta(hours=9)))
+    return WINDOW_HOURS_BY_WEEKDAY.get(jst.weekday(), WINDOW_HOURS_DEFAULT)
+
+
+def fetch_source(src: dict, now: datetime, log: list[str], window: int) -> list[Item]:
     try:
         r = requests.get(src["url"], headers={"User-Agent": UA}, timeout=20)
         r.raise_for_status()
@@ -78,11 +84,11 @@ def fetch_source(src: dict, now: datetime, log: list[str]) -> list[Item]:
         if ts is None:
             continue
         diff = (now - ts).total_seconds()
-        if diff > WINDOW_HOURS * 3600 or diff < -6 * 3600:  # 古すぎる／未来日付すぎるものは捨てる
+        if diff > window * 3600 or diff < -6 * 3600:  # 古すぎる／未来日付すぎるものは捨てる
             continue
         age_h = max((now - ts).total_seconds() / 3600, 0)
         boost = sum(1 for k in BOOST_KEYWORDS if k.lower() in title.lower())
-        score = src["weight"] * (1 + 0.3 * min(boost, 3)) * (1.0 - 0.5 * age_h / WINDOW_HOURS)
+        score = src["weight"] * (1 + 0.3 * min(boost, 3)) * (1.0 - 0.5 * age_h / window)
         items.append(Item(
             id="",
             source=src["name"],
@@ -101,9 +107,11 @@ def fetch_source(src: dict, now: datetime, log: list[str]) -> list[Item]:
 def collect(now: datetime | None = None) -> tuple[list[dict], list[str]]:
     now = now or datetime.now(timezone.utc)
     log: list[str] = []
+    window = window_hours(now)
+    log.append(f"収集の幅 {window}時間")
     pool: list[Item] = []
     for src in SOURCES:
-        pool.extend(fetch_source(src, now, log))
+        pool.extend(fetch_source(src, now, log, window))
         time.sleep(0.5)
     # 重複をまとめる（同じURL・ほぼ同じ見出しは、点数の高い方だけ残す）
     pool.sort(key=lambda x: x.score, reverse=True)
