@@ -17,7 +17,9 @@ LIST_API = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200
 # 先頭から順に試す。GEMINI_MODEL を設定すればそれを最優先にする。
 # 名前の決め打ちは古くなる（2.5-flash は提供終了で404になった）ので、
 # 足りないときは今使えるモデルの一覧から flash 系を探して足す。
-DEFAULT_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+DEFAULT_MODELS = ["gemini-flash-latest"]
+# 最後の砦（軽量版。文章の質は少し落ちる）
+LAST_RESORT = ["gemini-flash-lite-latest"]
 
 
 def available_flash_models(api_key: str, log: list[str]) -> list[str]:
@@ -101,6 +103,7 @@ def call_gemini(prompt: str, api_key: str, log: list[str]) -> tuple[dict, str]:
     models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []
     models += [m for m in DEFAULT_MODELS if m not in models]
     models += [m for m in available_flash_models(api_key, log) if m not in models]
+    models += [m for m in LAST_RESORT if m not in models]
     log.append("試すモデル: " + ", ".join(models))
     last_err = ""
     for model in models:

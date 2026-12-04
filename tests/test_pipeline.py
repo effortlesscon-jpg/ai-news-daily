@@ -113,8 +113,8 @@ def test_model_discovery_and_retry(monkeypatch):
 
     reply = {"lead": "l", "items": [{"headline": f"h{i}", "body": "b", "why": "w", "ids": [f"c0{i}"]} for i in range(1, 4)]}
     def fake_post(url, **kw):
-        if "latest" in url:
-            return FakeResp(status=503, payload={})   # 混雑 → 次へ
+        if "flash-latest" in url:
+            return FakeResp(status=503, payload={})   # 混雑 → 一覧から見つけた正規版へ
         return FakeResp(payload={"candidates": [{"content": {"parts": [{"text": json.dumps(reply)}]}}]})
     monkeypatch.setattr(write_mod.requests, "post", fake_post)
     monkeypatch.setattr(write_mod.time, "sleep", lambda s: None)
