@@ -29,6 +29,7 @@ class Item:
     published: str  # ISO 8601 UTC
     summary: str
     score: float
+    coverage: int = 1  # 同じ話題を報じた媒体の数（多いほど「話題になっている」）
 
 
 def _clean_text(s: str, limit: int = 400) -> str:
@@ -88,7 +89,8 @@ def fetch_source(src: dict, now: datetime, log: list[str], window: int) -> list[
             continue
         age_h = max((now - ts).total_seconds() / 3600, 0)
         boost = sum(1 for k in BOOST_KEYWORDS if k.lower() in title.lower())
-        score = src["weight"] * (1 + 0.3 * min(boost, 3)) * (1.0 - 0.5 * age_h / window)
+        # 新しいほど高く（収集の幅の端では4割まで下げる）
+        score = src["weight"] * (1 + 0.3 * min(boost, 3)) * (1.0 - 0.6 * age_h / window)
         items.append(Item(
             id="",
             source=src["name"],
@@ -104,7 +106,8 @@ def fetch_source(src: dict, now: datetime, log: list[str], window: int) -> list[
     return items[:PER_SOURCE_CAP]
 
 
-def collect(now: datetime | None = None) -> tuple[list[dict], list[str]]:
+def collect(now: datetime | None = None, exclude_urls: set[str] | None = None) -> tuple[list[dict], list[str]]:
+    """exclude_urls: 前回までに原稿にした記事のURL（同じ記事を二度出さない）"""
     now = now or datetime.now(timezone.utc)
     log: list[str] = []
     window = window_hours(now)
@@ -113,18 +116,34 @@ def collect(now: datetime | None = None) -> tuple[list[dict], list[str]]:
     for src in SOURCES:
         pool.extend(fetch_source(src, now, log, window))
         time.sleep(0.5)
-    # 重複をまとめる（同じURL・ほぼ同じ見出しは、点数の高い方だけ残す）
+    excluded = {_normalize_url(u) for u in (exclude_urls or set())}
+    # 重複をまとめる（同じURL・ほぼ同じ見出しは、点数の高い方だけ残し、報じた媒体の数を数える）
     pool.sort(key=lambda x: x.score, reverse=True)
-    seen_url, seen_title, picked = set(), set(), []
+    by_url: dict[str, Item] = {}
+    by_title: dict[str, Item] = {}
+    picked: list[Item] = []
+    dropped_sent = 0
     for it in pool:
         u, t = _normalize_url(it.url), _title_key(it.title)
-        if u in seen_url or (t and t in seen_title):
+        if u in excluded:
+            dropped_sent += 1
             continue
-        seen_url.add(u)
-        seen_title.add(t)
+        kept = by_url.get(u) or (by_title.get(t) if t else None)
+        if kept:
+            if kept.source != it.source:
+                kept.coverage += 1
+            continue
+        by_url[u] = it
+        if t:
+            by_title[t] = it
         picked.append(it)
-        if len(picked) >= MAX_CANDIDATES:
-            break
+    if dropped_sent:
+        log.append(f"前回までに出した記事を除外 {dropped_sent}件")
+    # 話題になっているもの（複数の媒体が報じたもの）を上げる
+    for it in picked:
+        it.score = round(it.score * (1 + 0.4 * min(it.coverage - 1, 3)), 3)
+    picked.sort(key=lambda x: x.score, reverse=True)
+    picked = picked[:MAX_CANDIDATES]
     for i, it in enumerate(picked, 1):
         it.id = f"c{i:02d}"
     return [asdict(x) for x in picked], log

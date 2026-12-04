@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -20,6 +21,7 @@ from .collect import collect, window_hours
 from .write import write, WriteError
 
 JST = timezone(timedelta(hours=9))
+DELIVERY_WEEKDAYS = {2, 5}  # 水・土
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -65,6 +67,28 @@ def render_ng(date_s: str, reason: str, cands: list[dict]) -> str:
     return "\n".join(out) + "\n"
 
 
+def previous_issues(date_s: str, days: int = 14) -> tuple[set[str], list[str]]:
+    """前回までの原稿（STATUS: OK のもの）から、出した記事のURLと見出しを集める。"""
+    urls: set[str] = set()
+    heads: list[str] = []
+    today = datetime.strptime(date_s, "%Y-%m-%d").date()
+    for p in sorted((ROOT / "drafts").glob("*.md")):
+        try:
+            d = datetime.strptime(p.stem, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if not (0 < (today - d).days <= days):
+            continue
+        if d.weekday() not in DELIVERY_WEEKDAYS:  # 配信日以外（試運転など）の原稿は数えない
+            continue
+        text = p.read_text(encoding="utf-8")
+        if not text.startswith("STATUS: OK"):
+            continue
+        urls.update(re.findall(r"^- 出典：.* (https?://\S+)$", text, re.M))
+        heads += re.findall(r"^## \d+\. (.+)$", text, re.M)
+    return urls, heads
+
+
 def already_done(date_s: str) -> bool:
     """同じ日の原稿がもう STATUS: OK でできていれば、作り直さない（予備の時刻の実行用）。"""
     p = ROOT / "latest.md"
@@ -80,7 +104,9 @@ def main() -> int:
     if already_done(date_s) and os.environ.get("FORCE") != "1":
         print(f"{date_s} の原稿はもうできています（STATUS: OK）。何もしません。")
         return 0
-    cands, log = collect(now)
+    prev_urls, prev_heads = previous_issues(date_s)
+    cands, log = collect(now, exclude_urls=prev_urls)
+    log.append(f"前回までの原稿：記事URL {len(prev_urls)}件・見出し {len(prev_heads)}件")
     log.append(f"候補 {len(cands)}件")
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -89,7 +115,7 @@ def main() -> int:
         reason = "GEMINI_API_KEY が設定されていません"
     else:
         try:
-            result = write(cands, api_key, log, days=round(window_hours(now) / 24))
+            result = write(cands, api_key, log, days=round(window_hours(now) / 24), previous=prev_heads)
             status = "OK"
         except (WriteError, ValueError) as ex:
             reason = str(ex)

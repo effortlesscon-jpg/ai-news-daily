@@ -50,8 +50,12 @@ PROMPT = """あなたはAIニュースの記者です。読者は日本の会社
 下の「候補」は、前回の配信（{days}日前）以降に出たAI業界のニュースです（英語と日本語が混ざっています）。
 
 やること：
-1. AI業界全般で、読者に伝える価値が高いものを {n_min}〜{n_max} 本選ぶ。
+1. AI業界全般で、いま話題になっている新しいニュースを {n_min}〜{n_max} 本選ぶ。
+   - 「直近でホットな話題」だけを選ぶ。新しいもの（published が新しいもの、特にこの48時間）と、
+     coverage（同じ話題を報じた媒体の数）が多いものを優先する。
    - 新しいモデルや機能の公開、大手企業の動き、規制・ルール、研究の大きな進展、仕事の使い方が変わる話を優先。
+   - 下の「前回までに配信した見出し」と同じ話題は選ばない（大きな新展開があった場合だけ、その新展開として書く）。
+   - 数日前の話の紹介記事・まとめ記事・解説記事・コラム・イベント告知・宣伝は選ばない。
    - 同じ話題が複数あれば1本にまとめ、一次情報（各社の公式発表）の候補を代表に選ぶ。
    - うわさ・宣伝だけの記事・具体的な中身のない記事は選ばない。
 2. 選んだ各ニュースを日本語で書く。
@@ -66,6 +70,9 @@ PROMPT = """あなたはAIニュースの記者です。読者は日本の会社
 出力はJSONだけ。形：
 {{"lead": "...", "items": [{{"headline": "...", "body": "...", "why": "...", "ids": ["c01"]}}]}}
 
+前回までに配信した見出し：
+{previous}
+
 候補：
 {candidates}
 """
@@ -78,7 +85,7 @@ class WriteError(RuntimeError):
 def _candidates_text(cands: list[dict]) -> str:
     lines = []
     for c in cands:
-        lines.append(f"- id={c['id']} | {c['source']} | {c['published']}\n  title: {c['title']}\n  summary: {c['summary']}")
+        lines.append(f"- id={c['id']} | {c['source']} | {c['published']} | coverage={c.get('coverage', 1)}\n  title: {c['title']}\n  summary: {c['summary']}")
     return "\n".join(lines)
 
 
@@ -133,10 +140,13 @@ def call_gemini(prompt: str, api_key: str, log: list[str]) -> tuple[dict, str]:
     raise WriteError(f"Geminiで執筆できませんでした（{last_err}）")
 
 
-def write(cands: list[dict], api_key: str, log: list[str], n_min: int = 6, n_max: int = 8, days: int = 3) -> dict:
+def write(cands: list[dict], api_key: str, log: list[str], n_min: int = 6, n_max: int = 8, days: int = 3,
+          previous: list[str] | None = None) -> dict:
     if len(cands) < 3:
         raise WriteError(f"候補が少なすぎます（{len(cands)}件）")
-    prompt = PROMPT.format(n_min=n_min, n_max=n_max, days=days, candidates=_candidates_text(cands))
+    prev_text = "\n".join(f"- {h}" for h in (previous or [])) or "（なし）"
+    prompt = PROMPT.format(n_min=n_min, n_max=n_max, days=days, previous=prev_text,
+                           candidates=_candidates_text(cands))
     out, model = call_gemini(prompt, api_key, log)
     by_id = {c["id"]: c for c in cands}
     items = []

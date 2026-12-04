@@ -132,3 +132,32 @@ def test_already_done(tmp_path, monkeypatch):
     assert not m.already_done("2026-12-09")
     (tmp_path / "latest.md").write_text("STATUS: NG\nDATE: 2026-12-05\n", encoding="utf-8")
     assert not m.already_done("2026-12-05")
+
+
+def test_coverage_and_exclude(monkeypatch):
+    feeds = {
+        "a": rss([("Big launch today", "https://a.com/1", NOW - timedelta(hours=5)),
+                  ("Small thing", "https://a.com/2", NOW - timedelta(hours=1)),
+                  ("Sent before", "https://a.com/old?utm_source=x", NOW - timedelta(hours=2))]),
+        "b": rss([("Big launch today - Verge", "https://b.com/1", NOW - timedelta(hours=4))]),
+        "c": rss([("Big launch today | ITmedia", "https://c.com/1", NOW - timedelta(hours=3))]),
+    }
+    monkeypatch.setattr(collect_mod, "SOURCES", [{"name": n, "url": n, "weight": 1, "lang": "en"} for n in "abc"])
+    monkeypatch.setattr(collect_mod.requests, "get", lambda url, **kw: FakeResp(feeds[url]))
+    monkeypatch.setattr(collect_mod.time, "sleep", lambda s: None)
+    cands, log = collect_mod.collect(NOW, exclude_urls={"https://a.com/old"})
+    assert cands[0]["title"].startswith("Big launch") and cands[0]["coverage"] == 3  # 3媒体が報じた話題が先頭
+    assert all("Sent before" != c["title"] for c in cands)                            # 前回出した記事は除く
+
+
+def test_previous_issues(tmp_path, monkeypatch):
+    import news.main as m
+    monkeypatch.setattr(m, "ROOT", tmp_path)
+    (tmp_path / "drafts").mkdir()
+    (tmp_path / "drafts" / "2026-12-02.md").write_text(
+        "STATUS: OK\nDATE: 2026-12-02\n\n## 1. 見出しA\n\n本文\n\n- 出典：X「t」 https://x.com/a\n", encoding="utf-8")
+    (tmp_path / "drafts" / "2026-12-04.md").write_text(
+        "STATUS: OK\n## 1. 金曜の試運転\n- 出典：Z「t」 https://z.com/c\n", encoding="utf-8")   # 配信日でない
+    (tmp_path / "drafts" / "2026-11-28.md").write_text("STATUS: NG\n## 1. 出してない\n- 出典：Y「t」 https://y.com/b\n", encoding="utf-8")
+    urls, heads = m.previous_issues("2026-12-05")
+    assert urls == {"https://x.com/a"} and heads == ["見出しA"]
