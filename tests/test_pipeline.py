@@ -76,11 +76,12 @@ def test_write_drops_made_up_ids(monkeypatch):
             return FakeResp(status=404, payload={})
         return FakeResp(payload={"candidates": [{"content": {"parts": [{"text": json.dumps(reply)}]}}]})
     monkeypatch.setattr(write_mod.requests, "post", fake_post)
+    monkeypatch.setattr(write_mod.requests, "get", lambda *a, **k: (_ for _ in ()).throw(ConnectionError()))
     monkeypatch.delenv("GEMINI_MODEL", raising=False)
     log = []
     res = write_mod.write(cands, "k", log)
     assert [i["headline"] for i in res["items"]] == ["h1", "h3", "h4"]
-    assert res["model"] == "gemini-2.5-flash"           # 404なら次のモデルへ
+    assert res["model"] == "gemini-flash-lite-latest"   # 404なら次のモデルへ
     assert res["items"][1]["sources"][1]["url"] == "https://s/3"
     md = render_ok("2026-11-23", res)
     assert md.startswith("STATUS: OK") and "https://s/1" in md and "c99" not in md
@@ -96,3 +97,38 @@ def test_window_by_weekday():
     sat = datetime(2026, 12, 5, 9, 0, tzinfo=timezone.utc)   # 土 18:00 JST
     assert collect_mod.window_hours(wed) == 100
     assert collect_mod.window_hours(sat) == 76
+
+
+def test_model_discovery_and_retry(monkeypatch):
+    listing = {"models": [
+        {"name": "models/gemini-3.1-flash", "supportedGenerationMethods": ["generateContent"]},
+        {"name": "models/gemini-3.1-flash-lite", "supportedGenerationMethods": ["generateContent"]},
+        {"name": "models/gemini-3.2-flash-preview", "supportedGenerationMethods": ["generateContent"]},
+        {"name": "models/gemini-3.1-flash-image", "supportedGenerationMethods": ["generateContent"]},
+        {"name": "models/gemini-3.1-pro", "supportedGenerationMethods": ["generateContent"]},
+    ]}
+    monkeypatch.setattr(write_mod.requests, "get", lambda *a, **k: FakeResp(payload=listing))
+    names = write_mod.available_flash_models("k", [])
+    assert names[0] == "gemini-3.1-flash" and "gemini-3.1-flash-image" not in names and "gemini-3.1-pro" not in names
+
+    reply = {"lead": "l", "items": [{"headline": f"h{i}", "body": "b", "why": "w", "ids": [f"c0{i}"]} for i in range(1, 4)]}
+    def fake_post(url, **kw):
+        if "latest" in url:
+            return FakeResp(status=503, payload={})   # 混雑 → 次へ
+        return FakeResp(payload={"candidates": [{"content": {"parts": [{"text": json.dumps(reply)}]}}]})
+    monkeypatch.setattr(write_mod.requests, "post", fake_post)
+    monkeypatch.setattr(write_mod.time, "sleep", lambda s: None)
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    cands = [{"id": f"c0{i}", "source": "S", "title": "T", "url": f"u{i}", "published": "", "summary": ""} for i in range(1, 6)]
+    res = write_mod.write(cands, "k", [])
+    assert res["model"] == "gemini-3.1-flash"
+
+
+def test_already_done(tmp_path, monkeypatch):
+    import news.main as m
+    monkeypatch.setattr(m, "ROOT", tmp_path)
+    (tmp_path / "latest.md").write_text("STATUS: OK\nDATE: 2026-12-05\n", encoding="utf-8")
+    assert m.already_done("2026-12-05")
+    assert not m.already_done("2026-12-09")
+    (tmp_path / "latest.md").write_text("STATUS: NG\nDATE: 2026-12-05\n", encoding="utf-8")
+    assert not m.already_done("2026-12-05")

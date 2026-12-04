@@ -65,9 +65,21 @@ def render_ng(date_s: str, reason: str, cands: list[dict]) -> str:
     return "\n".join(out) + "\n"
 
 
+def already_done(date_s: str) -> bool:
+    """同じ日の原稿がもう STATUS: OK でできていれば、作り直さない（予備の時刻の実行用）。"""
+    p = ROOT / "latest.md"
+    if not p.exists():
+        return False
+    head = p.read_text(encoding="utf-8").splitlines()[:2]
+    return head == ["STATUS: OK", f"DATE: {date_s}"]
+
+
 def main() -> int:
     now = datetime.now(timezone.utc)
     date_s = now.astimezone(JST).strftime("%Y-%m-%d")
+    if already_done(date_s) and os.environ.get("FORCE") != "1":
+        print(f"{date_s} の原稿はもうできています（STATUS: OK）。何もしません。")
+        return 0
     cands, log = collect(now)
     log.append(f"候補 {len(cands)}件")
 

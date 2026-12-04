@@ -2,10 +2,18 @@ name: AIニュース原稿づくり
 
 on:
   schedule:
-    # 水・土の 18:00 JST（= 09:00 UTC）。GitHubの混雑で数十分遅れることがあるため、
-    # 配信の19時より1時間前に動かす。
-    - cron: "0 9 * * 3,6"
-  workflow_dispatch: {}
+    # 水・土の 17:00 / 17:40 / 18:20 JST（= 08:00 / 08:40 / 09:20 UTC）。
+    # GitHub の定時実行は遅れたり飛んだりする（12/2 は26時間遅れた）ため、
+    # 予備の時刻を2つ置く。原稿ができていれば2回目以降は何もしない。
+    - cron: "0 8 * * 3,6"
+    - cron: "40 8 * * 3,6"
+    - cron: "20 9 * * 3,6"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "できていても作り直す（1）"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -33,6 +41,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          FORCE: ${{ github.event.inputs.force || '0' }}
         run: python -m news.main
 
       - name: 原稿を保存する

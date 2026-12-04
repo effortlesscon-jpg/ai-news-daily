@@ -13,8 +13,38 @@ import time
 import requests
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+LIST_API = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200"
 # 先頭から順に試す。GEMINI_MODEL を設定すればそれを最優先にする。
-DEFAULT_MODELS = ["gemini-flash-latest", "gemini-2.5-flash"]
+# 名前の決め打ちは古くなる（2.5-flash は提供終了で404になった）ので、
+# 足りないときは今使えるモデルの一覧から flash 系を探して足す。
+DEFAULT_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+
+
+def available_flash_models(api_key: str, log: list[str]) -> list[str]:
+    """今このキーで使える flash 系モデルを、新しそうな順に返す。"""
+    try:
+        r = requests.get(LIST_API, headers={"x-goog-api-key": api_key}, timeout=30)
+        r.raise_for_status()
+        models = r.json().get("models", [])
+    except Exception as ex:
+        log.append(f"モデル一覧の取得に失敗: {type(ex).__name__}")
+        return []
+    names = []
+    for m in models:
+        name = m.get("name", "").removeprefix("models/")
+        methods = m.get("supportedGenerationMethods", [])
+        if "generateContent" not in methods or "flash" not in name:
+            continue
+        if any(x in name for x in ("image", "tts", "audio", "live", "embedding", "exp")):
+            continue
+        names.append(name)
+
+    def key(n: str):
+        m = re.search(r"(\d+)(?:\.(\d+))?", n)
+        ver = (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
+        # 正式版 > プレビュー、通常 > lite、新しい版ほど先
+        return ("preview" not in n, "lite" not in n, ver)
+    return sorted(set(names), key=key, reverse=True)[:4]
 
 PROMPT = """あなたはAIニュースの記者です。読者は日本の会社員で、AIを仕事で使い始めた人たちです（専門家ではありません）。
 下の「候補」は、前回の配信（{days}日前）以降に出たAI業界のニュースです（英語と日本語が混ざっています）。
@@ -63,9 +93,11 @@ def _extract_json(text: str) -> dict:
 def call_gemini(prompt: str, api_key: str, log: list[str]) -> tuple[dict, str]:
     models = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []
     models += [m for m in DEFAULT_MODELS if m not in models]
+    models += [m for m in available_flash_models(api_key, log) if m not in models]
+    log.append("試すモデル: " + ", ".join(models))
     last_err = ""
     for model in models:
-        for attempt in range(3):
+        for attempt in range(4):
             try:
                 r = requests.post(
                     API.format(model=model),
@@ -85,7 +117,7 @@ def call_gemini(prompt: str, api_key: str, log: list[str]) -> tuple[dict, str]:
                 break
             if r.status_code in (429, 500, 502, 503, 504):
                 last_err = f"{model}: {r.status_code}"
-                time.sleep(15 * (attempt + 1))
+                time.sleep(20 * (attempt + 1))  # 混雑(503)は少し待てば通ることが多い
                 continue
             if r.status_code != 200:
                 raise WriteError(f"{model}: HTTP {r.status_code} {r.text[:200]}")
