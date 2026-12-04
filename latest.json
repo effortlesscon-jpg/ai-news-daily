@@ -1,632 +1,736 @@
 {
- "status": "NG",
- "date": "2026-12-03",
- "generated_at": "2026-12-03T10:59:59+00:00",
- "reason": "Geminiで執筆できませんでした（gemini-2.5-flash: 404）",
- "result": null,
+ "status": "OK",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T12:37:20+00:00",
+ "reason": "",
+ "result": {
+  "lead": "業務ツールのAI連携や自律型エージェントの展開、安全管理の動きが進んでいます。",
+  "items": [
+   {
+    "headline": "ChatGPTでSalesforce業務を実行可能に",
+    "body": "OpenAIとSalesforceは提携を拡大し、ChatGPTや自律型AIから営業やマーケティングなどの業務フローを実行できるようにしました。音声による顧客情報の確認やAIへの実務の委任が可能になり、権限管理は既存のSalesforce環境を引き継ぎます。",
+    "why": "日常的に使っている顧客管理ツールの操作や商談の準備が、AIとのやり取りで進められるようになるかもしれません。",
+    "sources": [
+     {
+      "name": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+     },
+     {
+      "name": "ITmedia AI+",
+      "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/"
+     }
+    ]
+   },
+   {
+    "headline": "OpenAI、自律型AI「dots」をPlus会員に提供",
+    "body": "OpenAIは、日常の作業を自発的にこなすアシスタント機能「dots」を、有料プランのChatGPT Plus向けに世界で提供開始しました。アプリをまたいで作業を支援し、スマートフォンのChatGPTアプリにも専用タブが追加されます。",
+    "why": "メモや確認作業など、複数のアプリを行き来する日常業務の自動化に役立つ可能性があります。",
+    "sources": [
+     {
+      "name": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+     },
+     {
+      "name": "TechCrunch AI",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+     }
+    ]
+   },
+   {
+    "headline": "AWS、自社施設でClaudeやChatGPTの運用に対応",
+    "body": "米Amazon Web Servicesは、顧客のデータセンター内にAI基盤を置く「AWS AI Factories」で、OpenAIとAnthropicのモデルに対応すると発表しました。自社のデータセンター環境にClaudeなどのモデルを直接導入して運用できるようになります。",
+    "why": "社内規定などの都合でクラウドAIの利用が難しかった企業でも、最新モデルの活用が進むかもしれません。",
+    "sources": [
+     {
+      "name": "ITmedia AI+",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/"
+     },
+     {
+      "name": "TechCrunch AI",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+     }
+    ]
+   },
+   {
+    "headline": "Google、検索等の履歴をAI学習から除外する新設定",
+    "body": "Googleは、検索サービスなどの利用履歴をAIの学習データに使わせないようにする新しい管理設定を公開しました。この設定をオフにしても、検索やマップ、ショッピングの利用履歴自体はそのまま残して管理できます。",
+    "why": "会社の業務で検索を行う際に、データの取り扱いや社内ルールに合わせたプライバシー設定がしやすくなりそうです。",
+    "sources": [
+     {
+      "name": "Google AI Blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+     }
+    ]
+   },
+   {
+    "headline": "GoogleがGemini 4 Live発表、音声応答が高速化",
+    "body": "Googleは音声対応モデル「Gemini 4 Live」と翻訳向けの「Gemini 4 Live Translate」を発表しました。音声モデルにGemini 4の技術が導入され、大幅な処理速度の向上が図られています。",
+    "why": "音声によるAIとのやり取りや外国語の翻訳がより円滑になり、会議や情報収集の補助として使いやすくなるかもしれません。",
+    "sources": [
+     {
+      "name": "Ars Technica AI",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+     }
+    ]
+   },
+   {
+    "headline": "主要テック企業、次世代暗号規格への移行で共同声明",
+    "body": "Amazon、Anthropic、Apple、Google、Microsoft、OpenAIなどの企業が、耐量子暗号規格の迅速な採用を求める米国の呼びかけを支持する共同声明を発表しました。将来の量子コンピュータによる解読リスクに備え、NISTの規格導入を推進します。",
+    "why": "業務で利用している各種クラウドやITサービスのセキュリティ基準の見直しにつながる可能性があります。",
+    "sources": [
+     {
+      "name": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+     }
+    ]
+   },
+   {
+    "headline": "NVIDIA、AIの安全性リスクを評価するツール発表",
+    "body": "NVIDIAは、AIモデルの安全性リスクを特定し緩和するための評価ツール群「Model Risk Bench」を発表しました。Microsoftとの共同研究や業界団体の協力を基にしており、開発者や企業がモデルのリスクを測定できるようにします。",
+    "why": "企業が安全性を確認しながら自社業務にAIを導入・選定する際の指標として使われることが期待されます。",
+    "sources": [
+     {
+      "name": "NVIDIA Blog",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ]
+   }
+  ],
+  "model": "gemini-flash-latest"
+ },
  "candidates": [
   {
    "id": "c01",
-   "source": "Google News (Anthropic/Claude)",
+   "source": "Google AI Blog",
    "lang": "en",
-   "title": "Anthropic's Claude Launches Suite of Interfaces to Build AI Agents with Amazon Bedrock - marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa29MbzVTbU5jLWJENVhfM0VYS3dVQTduTmRFR2tKOGdGZTN3NHR0RHBlbTBFNnN3bFpFbGNYOTdJTXZudWx2YUtkWmlhRDlLaFpJR0VkNkxOSW1mT0t6UUpsTDdmb25vaUpSRlZ3aDRkR1NQZlBROEpCd1RSU0paQjUzRFpVczR0a2NDNVBpMXBkZ0tCdlRGNkdtVGdFdXpVZXZ3UlRseE51Z1ZON0luYWUtRW5MazZ2WHozR21LTnFDSnBBVTZraXkwY2ctM3lCQkE3MXhR?oc=5",
-   "published": "2026-12-02T16:36+00:00",
-   "summary": "Anthropic's Claude Launches Suite of Interfaces to Build AI Agents with Amazon Bedrock marketscreener.com",
-   "score": 3.451
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "published": "2026-12-03T18:00+00:00",
+   "summary": "Mid-conversation instruction and tool changes preview",
+   "score": 4.353
   },
   {
    "id": "c02",
+   "source": "Google AI Blog",
+   "lang": "en",
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "published": "2026-12-03T17:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+   "score": 3.517
+  },
+  {
+   "id": "c03",
+   "source": "Google AI Blog",
+   "lang": "en",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "published": "2026-12-03T14:00+00:00",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "score": 3.459
+  },
+  {
+   "id": "c04",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic Launches Read-Only Personal Finance Beta in Claude - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVZGNEZ2Zk5TUmpLM0xYd1lFYm5jdHI3TWVRamVRU3dCd0VySFgwYnlOaXhMVW8xTmVDZlJaUmlCU2tXdUg3ZFpHeDduRGdfNlZoT1g3YXZ5SEpzS0JHM1gyNHcxUjdUTURQdFoxRHk2X2VlR1JTcnE4cmg0SUpTeGJRMmlfc1Ix?oc=5",
+   "published": "2026-12-04T10:06+00:00",
+   "summary": "Anthropic Launches Read-Only Personal Finance Beta in Claude MLQ.ai",
+   "score": 3.16
+  },
+  {
+   "id": "c05",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
+   "published": "2026-12-04T02:06+00:00",
+   "summary": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code BigGo Finance",
+   "score": 3.032
+  },
+  {
+   "id": "c06",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic launches Claude app for Apple Watch with wrist-based voice control - Wareable",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZpSFg4U2pMUzNFXzNZSFBfRHc2R1BHYWhkeGp1WHoxQnNMX3pGREotbmluWXJ0ZnR6eE1Ram52TFVpVjFEWFpRV1VZX1pjajJSUlA3YXVyQS1leWVBN2I2UTR0QjZzbklqUy1CdmV2OVJMYzEwSHRGWXVVSU42X3dhYnUyallRTWlIRTlqcHdGNm03T2dfMlBldXpZLWs?oc=5",
+   "published": "2026-12-03T19:36+00:00",
+   "summary": "Anthropic launches Claude app for Apple Watch with wrist-based voice control Wareable",
+   "score": 2.928
+  },
+  {
+   "id": "c07",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "AWS, Anthropic Bring Claude Models On Premises via AWS AI Factories - ExecutiveBiz",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmJhVXRfTkE0QXY2WHhwM0ZndTVrajdFeUlLbFpnU2pybHdQeTFoNDc5Y0NxajVnSWhCeHFfTlNqbzFVVk5fNGtJU1dDaTBJeHg4bEw0enB4NG1pX21VMWhwSHh6OTFsYTNyMVQzRjVIaWlkOGhQZVJxNnVJeHQwalZCdzFSRm84WS1GT2xhckFJRWJo?oc=5",
+   "published": "2026-12-03T16:41+00:00",
+   "summary": "AWS, Anthropic Bring Claude Models On Premises via AWS AI Factories ExecutiveBiz",
+   "score": 2.881
+  },
+  {
+   "id": "c08",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3ZaOWhxa0IxRzNaRDVtNkJsZGRlVnFWQUplV1pLemlQS2xVb2Fubk1NY0ZFYUNWTUhIa0JsVXpDRDcwc1FMWDBfY2NJNm4tVmFZQUlOc3RQcEM5QkRBeG5mdkV4cGtUdE8zend5UWNRYkRiYXptU3RwZWMyZHFFT1ZOdXhUcFBOdWFIVEF2dzdYRkhwZTlqMnl1dUhtV1BiQjdkag?oc=5",
+   "published": "2026-12-03T14:03+00:00",
+   "summary": "Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems Yahoo Finance",
+   "score": 2.839
+  },
+  {
+   "id": "c09",
    "source": "OpenAI",
    "lang": "en",
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
    "published": "2026-12-02T01:05+00:00",
    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "score": 3.239
+   "score": 2.739
   },
   {
-   "id": "c03",
+   "id": "c10",
    "source": "OpenAI",
    "lang": "en",
    "title": "Bringing dots to more people in ChatGPT",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "published": "2026-12-02T00:00+00:00",
    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "score": 3.218
+   "score": 2.718
   },
   {
-   "id": "c04",
-   "source": "Google News (Anthropic/Claude)",
+   "id": "c11",
+   "source": "OpenAI",
    "lang": "en",
-   "title": "Claude launches on-premises, AWS puts it in customer data centers - Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR05pdHhSV3dsbElaRHFoU0plSW9STThNTl9sdm1hQmdXa3ctVFR3OW1DcUxzTmd4Vk9OVzhRQi1kb2NkQnRCVXpqOW1iZTlzNlY0aEMtZ0xEbTM1RTByNmIzeU44NXRFNlZoTk9CRXAtQ1U3UXVrbjBWcGlxRVNpTGVMb2g3UQ?oc=5",
-   "published": "2026-12-03T07:54+00:00",
-   "summary": "Claude launches on-premises, AWS puts it in customer data centers Pasquale Pillitteri",
-   "score": 3.151
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03T14:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "score": 2.661
   },
   {
-   "id": "c05",
+   "id": "c12",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
    "title": "Anthropic Claims Claude Models Have Defeated Two Post-Quantum Encryption Standards - CPO Magazine",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3ZkZ25yakVxVnlleFk5YllQUVVzVmN2T3JrNVg2NUV3UkdFM1lrNy1iOTlmZThPRWcxUHlMM2tTZ2VnMGU5aFItOG94ZlNvbGhuaVBSblE2TFlFZ3NLWmZ3blBiUl9aMzJTSl9LR3dKd21aSFU3NmVkU3VGQVRCdTBUVVJOOWlnalpzUEpYNlZhUndHc3JVN1Y0M1B6SVkwQWljWTEydHFsMkZYSFU2aHJBOTlqVTZIc2hmMkdjZWphenVO?oc=5",
    "published": "2026-12-03T02:36+00:00",
    "summary": "Anthropic Claims Claude Models Have Defeated Two Post-Quantum Encryption Standards CPO Magazine",
-   "score": 3.066
+   "score": 2.656
   },
   {
-   "id": "c06",
+   "id": "c13",
+   "source": "OpenAI",
+   "lang": "en",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published": "2026-12-03T12:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "score": 2.631
+  },
+  {
+   "id": "c14",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock - Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE92SjJLLUNaYk5IcnhmNGJwc0pzWUk0ZWhZa2tmMDJXZDZqZE9Hamttby1YaGVqWUg4a01kbnM5X25iQjZjVEQzX3N1d0IzSFFXakU5YkdDR01VaDJaZ0hSV0c0b3dIbTA2dkJsWjZ0dnI3WVVWRUcxT0pqbWcwTjZJSWY2TzU5X3RqNExR?oc=5",
-   "published": "2026-12-01T19:02+00:00",
-   "summary": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock Unite.AI",
-   "score": 3.041
+   "title": "Anthropic: Nearly 10% of Election Day Claude Chats Hit Politics - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVhBelpIRE9MSi1TSEZJXzhyMlhVNmlURWNhcHpCeEV5RDFjWGpjUE0tWmY0aXpwbHFMbEdBTEd0RjcybzNsVDkxUlgzbnFzdThzVnFhcGQ0QXVLaFZ5aE41elNKNVpYdldQdkFGR0hCLXpwS2FvOTIwSjl2WkRVbjBQYXBOZ3N0WXc?oc=5",
+   "published": "2026-12-04T12:02+00:00",
+   "summary": "Anthropic: Nearly 10% of Election Day Claude Chats Hit Politics MLQ.ai",
+   "score": 2.593
   },
   {
-   "id": "c07",
+   "id": "c15",
+   "source": "OpenAI",
+   "lang": "en",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "published": "2026-12-03T08:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "score": 2.571
+  },
+  {
+   "id": "c16",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
    "title": "AWS and Anthropic bring Claude AI models to on-premises data centers - Beinsure",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5",
    "published": "2026-12-02T20:22+00:00",
    "summary": "AWS and Anthropic bring Claude AI models to on-premises data centers Beinsure",
-   "score": 2.966
+   "score": 2.556
   },
   {
-   "id": "c08",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic launches Claude app for Apple Watch across all plans - UkrMedia News",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEFxcm5UVTJUSTlvY01NcUotWWhya0J3b09OdV93WEZyZzhLb01kNElxcUlLYTdfeFVCTWxtWjBxcjFRWjdBWlVCZnZ6akNrZHRCOTBJSzFZVExVa29aSlplR3NqSXZvSFlQRUNjYlhpa0RSQ2EwUUxzUDQyczVYMmdZaHBCVGNwRmdFaEdR?oc=5",
-   "published": "2026-12-02T19:01+00:00",
-   "summary": "Anthropic launches Claude app for Apple Watch across all plans UkrMedia News",
-   "score": 2.944
-  },
-  {
-   "id": "c09",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVREYXRCY2NZYkVsZUpvdUJrejhrajM3anVwZzZvTXY1aHdCWUhlZHUyckJyRm9pdlZFVjVTUlQ1dDJHRkptV1Rfa3JVR3R6Mm9yVC1CN19zS2tCUnl2RFZhenRSQXhGckpJX2wtZzJfZ1lPVXdKMWNmSjdyRjlHNU5jQU15dHRYVDFKdmtYNGtSVEcwQnluMllmRmM4V2tDbjFOQ1FKcFVWSlp6NlpCSndnaDIyVkpud2hFeXdxdnZta3FHckRPbTRWTm1ROTc1YXBV?oc=5",
-   "published": "2026-12-01T13:53+00:00",
-   "summary": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption 24/7 Wall St.",
-   "score": 2.943
-  },
-  {
-   "id": "c10",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "published": "2026-12-02T15:59+00:00",
-   "summary": "",
-   "score": 2.896
-  },
-  {
-   "id": "c11",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
-   "published": "2026-12-02T15:08+00:00",
-   "summary": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) Seeking Alpha",
-   "score": 2.882
-  },
-  {
-   "id": "c12",
-   "source": "NVIDIA Blog",
-   "lang": "en",
-   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-   "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-   "published": "2026-12-01T10:00+00:00",
-   "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-   "score": 2.869
-  },
-  {
-   "id": "c13",
+   "id": "c17",
    "source": "OpenAI",
    "lang": "en",
    "title": "The demand for frontier intelligence",
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
    "published": "2026-12-02T20:00+00:00",
    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "score": 2.775
+   "score": 2.391
   },
   {
-   "id": "c14",
+   "id": "c18",
    "source": "OpenAI",
    "lang": "en",
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
    "url": "https://openai.com/business/customer-stories/leave-a-nest",
    "published": "2026-12-02T20:00+00:00",
    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "score": 2.775
+   "score": 2.391
   },
   {
-   "id": "c15",
-   "source": "Google AI Blog",
+   "id": "c19",
+   "source": "NVIDIA Blog",
    "lang": "en",
-   "title": "How agents are reshaping software engineering",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "published": "2026-11-30T17:00+00:00",
-   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "score": 2.613
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "published": "2026-12-03T16:00+00:00",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
+   "score": 2.332
   },
   {
-   "id": "c16",
+   "id": "c20",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "published": "2026-12-03T15:55+00:00",
+   "summary": "",
+   "score": 2.331
+  },
+  {
+   "id": "c21",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+   "published": "2026-12-04T01:41+00:00",
+   "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
+   "score": 2.269
+  },
+  {
+   "id": "c22",
    "source": "OpenAI",
    "lang": "en",
    "title": "Joint statement on transition to post-quantum cryptography",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "published": "2026-12-02T08:00+00:00",
    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "score": 2.595
+   "score": 2.211
   },
   {
-   "id": "c17",
+   "id": "c23",
+   "source": "Google AI Blog",
+   "lang": "en",
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "published": "2026-11-30T17:00+00:00",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "score": 2.113
+  },
+  {
+   "id": "c24",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "We're rolling out a new model training control for Search Services History.",
    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
    "published": "2026-11-30T15:00+00:00",
    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "score": 2.574
+   "score": 2.074
   },
   {
-   "id": "c18",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "published": "2026-12-02T00:00+00:00",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "score": 2.475
-  },
-  {
-   "id": "c19",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "published": "2026-12-02T00:00+00:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "score": 2.475
-  },
-  {
-   "id": "c20",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "published": "2026-11-30T08:00+00:00",
-   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "score": 2.438
-  },
-  {
-   "id": "c21",
+   "id": "c25",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
    "published": "2026-12-01T10:00+00:00",
    "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-   "score": 2.416
+   "score": 2.006
   },
   {
-   "id": "c22",
+   "id": "c26",
    "source": "Google DeepMind",
    "lang": "en",
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "published": "2026-12-01T17:01+00:00",
    "summary": "",
-   "score": 2.37
+   "score": 1.986
   },
   {
-   "id": "c23",
+   "id": "c27",
    "source": "Google DeepMind",
    "lang": "en",
    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
    "published": "2026-12-01T16:58+00:00",
    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "score": 2.37
+   "score": 1.985
   },
   {
-   "id": "c24",
+   "id": "c28",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "$1,000 in Meta the Day Before LLaMA Launched Is Now $3,766 - FourWeekMBA",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1M2OEJjdm1CamgxLXdWVzk0djNzM0haeXo4RUdVcjFYajhhWFl4Vkk1LWJ1cFc1NGZFTDB1cTlGYThWQW5QLWw5bndDMHpVaTVhc0QxZk8yTmduZnhXcExkd3BxZGZpcVg1MzVkeFc0NDJkLWRldkwzWXBpazJEaWZVb2praHhwQlE?oc=5",
-   "published": "2026-12-02T20:47+00:00",
-   "summary": "$1,000 in Meta the Day Before LLaMA Launched Is Now $3,766 FourWeekMBA",
-   "score": 2.23
+   "title": "Meta AI Agent Helps Houston Man Win $54 Refund - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXUtcUhwbTNfQTdrd05vbmNCc19teUV1UHJPRkZXZ3BGSVdQc3VKVHlpU2o4VGl5VERVVjBZVTVvUVphOFlGSHdET2YxTlZraGNUMGdoSXkzZ0prLWpfS0M2OUQ4cTd0UHpVQTlrUERmOVBNTFRaMnJhZDV6N1pPOFF0YTB6bTh2dmZvVXlJaw?oc=5",
+   "published": "2026-12-04T10:59+00:00",
+   "summary": "Meta AI Agent Helps Houston Man Win $54 Refund Wisevoter",
+   "score": 1.934
   },
   {
-   "id": "c25",
-   "source": "The Verge AI",
+   "id": "c29",
+   "source": "Hugging Face Blog",
    "lang": "en",
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "published": "2026-12-02T19:01+00:00",
-   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
-   "score": 2.208
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04T00:00+00:00",
+   "summary": "",
+   "score": 1.874
   },
   {
-   "id": "c26",
+   "id": "c30",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "published": "2026-12-03T23:53+00:00",
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+   "score": 1.873
+  },
+  {
+   "id": "c31",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "published": "2026-12-03T23:41+00:00",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+   "score": 1.871
+  },
+  {
+   "id": "c32",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Shard: pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC - Adafruit",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQalRMWW54dUoxNlM3X2cxMTU2bVBneFp4SkpZQ3A4WjJMVlMxTG1xTDZSN3B4NDdOUDR3ZkFPTjduOERiQUVYUTVvdnlUN3I5UXNIV2hlSXM1dndXZk9LeUM2Z1BTOS02UHo3VlpRN1hpak5mdXpQaEI5YVdteUNmUThqc3VCNm9zcDFCY2xnZlltZ2JvTkZDU0JCSTlFZllySjBCUWVjOGMwNmtBTTMtYUxWNEI1RWwxQmZXaUpIeVdNWFZLZkNkMXUtM0NPNmNjak1GZm1WaFUtUFU1dERxRjNubC1Cbjh4VXRUcnV1Y05NRmJK?oc=5",
-   "published": "2026-12-02T17:00+00:00",
-   "summary": "Shard: pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC Adafruit",
-   "score": 2.184
+   "title": "Llama survives over 90 days in Wyoming wilderness before rescue near Cody - KTVQ",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeG51bjVnakJCTzhYQUp3azBMSUVZYnpSTHIybmswUVVKS0ZvRHBoSHZXN0ZFTEJqZGMxcS1Jc2FnN1dSV1ZIQ1pDT2otNVRHdjVydm1iX1VQdnU2UWdoUTBkc0NpWVk1U1Y5YTZ2MUpGV29NOUNNRy1heXpuYThabTc5VUJ4eFJfSzBPUVNuMU9IOGl3UW1rdTdyZVJieGRT?oc=5",
+   "published": "2026-12-04T03:48+00:00",
+   "summary": "Llama survives over 90 days in Wyoming wilderness before rescue near Cody KTVQ",
+   "score": 1.864
   },
   {
-   "id": "c27",
+   "id": "c33",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
    "published": "2026-12-02T14:35+00:00",
    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-   "score": 2.155
+   "score": 1.848
   },
   {
-   "id": "c28",
+   "id": "c34",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "'Wonderfully Weird': Breztri's AI-Created Llama Ads Break Pharma Tropes 09/04/2026 - MediaPost",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSV9qeUdBZjBETWZoVkJfSkRjMC1RT3NvNy0tdW8xcDBfS2pEeDdfLXBGejhGeUp6YlNwbUpxSTdLY3FzVHdjSGo1Q1pLdFo5enFqNVlzTFNTUmhBUnlEN0VBRExaMWFuY2JWZXNjd2RzQ0tVa0ZWb0NHaHVkaFV1ajVXNXpZZHAxUjE0dXdmQzdYb21DRU5seUlZMDFqY3ROYW1BX19FcUw?oc=5",
+   "published": "2026-12-04T00:48+00:00",
+   "summary": "'Wonderfully Weird': Breztri's AI-Created Llama Ads Break Pharma Tropes 09/04/2026 MediaPost",
+   "score": 1.835
+  },
+  {
+   "id": "c35",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "published": "2026-12-03T17:43+00:00",
+   "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+   "score": 1.811
+  },
+  {
+   "id": "c36",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+   "published": "2026-12-03T22:00+00:00",
+   "summary": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
+   "score": 1.807
+  },
+  {
+   "id": "c37",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
+   "published": "2026-12-03T22:00+00:00",
+   "summary": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Code」だ。開発用のAIに日常業務の処理を任せる方法を解説する。",
+   "score": 1.807
+  },
+  {
+   "id": "c38",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
    "published": "2026-12-01T23:13+00:00",
    "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-   "score": 2.135
+   "score": 1.802
   },
   {
-   "id": "c29",
+   "id": "c39",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Scikit-llm: 3 Votes to Measure Llama's Confidence - Brief IA",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVVhSS1jQnFMd1VCYzNGNmZqQXE3Q3BKb3pXNWhFYzQ0X2FiLXFabkdZSWNXOU1Ib0g1R0ZXV2RxaUNwTlR6ZUVKbkZEc0JxM2pGM09jNTdDWkQyV2dsU1l3UTRzNHI0RVBqdy04b0Vhd0hoODN3ZEt0eDZaQ0tqMUQ2QU11bV94cUE?oc=5",
+   "published": "2026-12-03T21:21+00:00",
+   "summary": "Scikit-llm: 3 Votes to Measure Llama's Confidence Brief IA",
+   "score": 1.801
+  },
+  {
+   "id": "c40",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Inside Lookout: Caesar the Llama pays Lookout a visit - Lookout Eugene-Springfield",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV2FfWTVlWTgtbjVlZmFzSGpMRkNOQzFFNXpOWUwzTVBBTW0yOEdkQVE5RTNySmc3LXUxMjFsOG5xMXBiUFViUWxZMDFFRGpqeE9UeUhHSzlJVnppS2hRcE1tSThkN054R3E3a0RXSjBnNlRjTUI5WlBWbFJ0V2lETHRTV0VJTWdfVHhURG03UTRnV2dXVHZiSER2cTZIS2llcVB6OFpZQXV0Ml9uQV9CbWk2QklvTHBIZ0FYMm5uUVg?oc=5",
+   "published": "2026-12-03T20:51+00:00",
+   "summary": "Inside Lookout: Caesar the Llama pays Lookout a visit Lookout Eugene-Springfield",
+   "score": 1.796
+  },
+  {
+   "id": "c41",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
    "published": "2026-12-01T22:23+00:00",
    "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-   "score": 2.124
+   "score": 1.791
   },
   {
-   "id": "c30",
+   "id": "c42",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "published": "2026-12-03T19:52+00:00",
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "score": 1.787
+  },
+  {
+   "id": "c43",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Meta’s AI shopping agent Muse hits a wall during Black Friday - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yOW85YXlvWVlJR01GRnZNVUltVUZIWERjVUFRbUFlckNORnVRYTFsQ01wQ0JzYmhtT3ZNLVRGZE1OaWxMX2xJRmZOYTZOT01ZU2RuVHA1UnJTVEJsdW5RRGIzbEtIMHVtdHRXeElmQ2dOcGtoVTBJ?oc=5",
+   "published": "2026-12-03T17:47+00:00",
+   "summary": "Meta’s AI shopping agent Muse hits a wall during Black Friday Crypto Briefing",
+   "score": 1.766
+  },
+  {
+   "id": "c44",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "published": "2026-12-03T17:42+00:00",
+   "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+   "score": 1.766
+  },
+  {
+   "id": "c45",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "published": "2026-12-03T15:48+00:00",
+   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "score": 1.747
+  },
+  {
+   "id": "c46",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "published": "2026-12-03T15:17+00:00",
+   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "score": 1.742
+  },
+  {
+   "id": "c47",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
    "published": "2026-12-01T18:00+00:00",
    "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-   "score": 2.067
+   "score": 1.734
   },
   {
-   "id": "c31",
-   "source": "NVIDIA Blog",
-   "lang": "en",
-   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-   "published": "2026-12-01T10:00+00:00",
-   "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-   "score": 1.963
-  },
-  {
-   "id": "c32",
-   "source": "NVIDIA Blog",
-   "lang": "en",
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "published": "2026-12-01T10:00+00:00",
-   "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
-   "score": 1.963
-  },
-  {
-   "id": "c33",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "published": "2026-12-01T21:31+00:00",
-   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-   "score": 1.95
-  },
-  {
-   "id": "c34",
+   "id": "c48",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "published": "2026-12-03T05:01+00:00",
    "summary": "",
-   "score": 1.94
+   "score": 1.684
   },
   {
-   "id": "c35",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "published": "2026-12-01T17:45+00:00",
-   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-   "score": 1.905
-  },
-  {
-   "id": "c36",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
-   "published": "2026-12-03T04:01+00:00",
-   "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
-   "score": 1.882
-  },
-  {
-   "id": "c37",
-   "source": "NVIDIA Blog",
-   "lang": "en",
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "published": "2026-12-02T21:58+00:00",
-   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-   "score": 1.87
-  },
-  {
-   "id": "c38",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？ 第三者機関が評価を公開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
-   "published": "2026-12-02T23:00+00:00",
-   "summary": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
-   "score": 1.833
-  },
-  {
-   "id": "c39",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "published": "2026-11-30T22:15+00:00",
-   "summary": "",
-   "score": 1.81
-  },
-  {
-   "id": "c40",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "published": "2026-12-02T15:06+00:00",
-   "summary": "",
-   "score": 1.801
-  },
-  {
-   "id": "c41",
+   "id": "c49",
    "source": "Ars Technica AI",
    "lang": "en",
    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
    "published": "2026-12-02T19:21+00:00",
    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "score": 1.798
+   "score": 1.548
   },
   {
-   "id": "c42",
+   "id": "c50",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "published": "2026-12-02T15:06+00:00",
+   "summary": "",
+   "score": 1.545
+  },
+  {
+   "id": "c51",
    "source": "Google News (Meta AI)",
    "lang": "en",
    "title": "Smokey The Llama Rescued In Mountains Near Cody 3 Months After Spooked By Grizzly - Cowboy State Daily",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWxaZURIS291YlNabDVZQm5sU0RCazlPanh0a3pnMWR4X09GRlNxZ1VWVHJId3U4b3V2RUxvUHJMWE5jNXpmbDBGRXYxZHZROFdHS0tYbEpkck9aSDBrYUtYQXB3WnFUZjlwWWNFS3hxSGw0SXRFSEwyNGFkel91NFNNYk9LN0o1a0QwV0doZEh6RGgxbEVDR1pGY1Z2TXpiUVdIVGtPcUI4clg3MzZlTVNCWGVhdVM2dHBn?oc=5",
    "published": "2026-12-02T18:56+00:00",
    "summary": "Smokey The Llama Rescued In Mountains Near Cody 3 Months After Spooked By Grizzly Cowboy State Daily",
-   "score": 1.793
+   "score": 1.544
   },
   {
-   "id": "c43",
+   "id": "c52",
    "source": "Google News (Meta AI)",
    "lang": "en",
    "title": "Meta Opens $299 Muse Charm Orders Through Its AI Agent - Tech My Money",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FUVZIS291Q291VW1vSTg5Mlg0TnVXQ1FZUjJiYzBteTM3NkdaRjZVZTdISjE3bkJYUEVLRFV0UHZNQjRKcHd6bllhdkhyQTUyeEFOa2VuN1UwRWF0V2NHNm45Y2JzLXZic2dXUDR2Z2hNR1BmZkHSAXZBVV95cUxORVFWSEtvdUNvdVVtb0k4OTJYNE51V0NRWVIyYmMwbXkzNzZHWkY2VWU3SEoxN25CWFBFS0RVdFB2TUI0SnB3em5ZYXZIckE1MnhBTmtlbjdVMEVhdFdjRzZuOWNicy12YnNnV1A0dmdoTUdQZmZB?oc=5",
    "published": "2026-12-02T18:22+00:00",
    "summary": "Meta Opens $299 Muse Charm Orders Through Its AI Agent Tech My Money",
-   "score": 1.788
+   "score": 1.538
   },
   {
-   "id": "c44",
+   "id": "c53",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
+   "published": "2026-12-04T02:30+00:00",
+   "summary": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 Business Insider Japan",
+   "score": 1.519
+  },
+  {
+   "id": "c54",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "AWS is making Anthropic Claude available on-premises for the first time",
    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
    "published": "2026-12-02T14:00+00:00",
    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-   "score": 1.745
-  },
-  {
-   "id": "c45",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "published": "2026-12-02T13:00+00:00",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-   "score": 1.736
-  },
-  {
-   "id": "c46",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "published": "2026-11-30T15:10+00:00",
-   "summary": "",
-   "score": 1.718
-  },
-  {
-   "id": "c47",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
-   "published": "2026-12-02T08:30+00:00",
-   "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
-   "score": 1.692
-  },
-  {
-   "id": "c48",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
-   "published": "2026-12-02T07:56+00:00",
-   "summary": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
-   "score": 1.686
-  },
-  {
-   "id": "c49",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "published": "2026-12-02T00:00+00:00",
-   "summary": "",
-   "score": 1.65
-  },
-  {
-   "id": "c50",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Delcy Rodríguez llama al sector privado a sumarse a la recuperación del sistema eléctrico nacional - SSBCrack",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkFYVElPcl9EdTl3NjZXVTJWSmtSOEw1RUJ6RVV0by00ZU82d21MRTNXVGJPS2g0a0Ixd2V5cldZcFRxU3hnMFpVWFRkYmpyS285S3BNc242clNCMWRyQk8tejVKZHBobk1ENmhtSHNyM20xR09zZTNyaU9ISk9tb083WXNCMU1ENkNxRGx4VFhWZmVEU0RpMEZIRTc2UDJiTlZvclVzamFGZkFienpSeFRqWGJCSEVqa2g5SDRIY19ZZEE?oc=5",
-   "published": "2026-12-02T01:05+00:00",
-   "summary": "Delcy Rodríguez llama al sector privado a sumarse a la recuperación del sistema eléctrico nacional SSBCrack",
-   "score": 1.619
-  },
-  {
-   "id": "c51",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Mercedes-Benz is Integrating Meta AI Glasses into 11 MB.OS Models, But There’s a Catch - Man of Many",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZnlMSU9MSkM4NVFzUXRVZGI5R3Y5QXpXZ3YtOFVPYmN5bEs4djdwcWtFdENLeUY1M2JQcExDNEs4TmlvajF5OEdfRlI5LVNfUk5XQU45RzVaRTZLSUNzOU9SMHdmdDhXbGd3amNR?oc=5",
-   "published": "2026-12-02T00:46+00:00",
-   "summary": "Mercedes-Benz is Integrating Meta AI Glasses into 11 MB.OS Models, But There’s a Catch Man of Many",
-   "score": 1.616
-  },
-  {
-   "id": "c52",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "published": "2026-12-01T23:25+00:00",
-   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-   "score": 1.603
-  },
-  {
-   "id": "c53",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "There’s a lot of open-source robotics data all of a sudden",
-   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "published": "2026-12-01T20:50+00:00",
-   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-   "score": 1.578
-  },
-  {
-   "id": "c54",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "published": "2026-12-01T20:16+00:00",
-   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-   "score": 1.572
+   "score": 1.495
   },
   {
    "id": "c55",
-   "source": "Google News (Meta AI)",
+   "source": "The Verge AI",
    "lang": "en",
-   "title": "Mercedes-Benz plans to integrate Meta AI glasses into some models — Engadget - UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEFMQ0lfT3dJYW9RV0RveGdXdzEzS09hay1OVVhhTUJJT0VVNkQzLXhDLTZ2bkhGSFZ4dC1FM1ZkTWJCalBDYk5hS3JfdmM5TlRGUE05S054b3lmcGdXUW01dF9xbGFFSWpDcUlCanY4MWZ5MjF2c1p6aG5sSU1RLXE0aV9ubFRHd2FrV1U5ZXhweG93djNzSFpQYnM5UmxWVWhBdm9tVlExakkxU0E?oc=5",
-   "published": "2026-12-01T19:55+00:00",
-   "summary": "Mercedes-Benz plans to integrate Meta AI glasses into some models — Engadget UA.NEWS",
-   "score": 1.569
+   "title": "Reframing reality",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "published": "2026-12-04T12:00+00:00",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "score": 1.495
   },
   {
    "id": "c56",
    "source": "Hugging Face Blog",
    "lang": "en",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "published": "2026-12-01T15:50+00:00",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "published": "2026-11-30T22:15+00:00",
    "summary": "",
-   "score": 1.568
+   "score": 1.477
   },
   {
    "id": "c57",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Mercedes Is Bringing Meta's AI Glasses Into Its Cars in 2027: Models, Features and Open Questions - https://vr.org/",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTRNU0x3TzFtSFJYTVl5WWhleGNfQ1Q4QmxwV3BwdFJTZllqN09kZlhSZTFBTC0wbnI1dkx2RmFqdlFUWnJtb25tanVGWEZNUDgtdUwtRXBvN2tBaXFjVEFNTHAzemtJYnRhVFhVeEZ0Sjc0ckF6NWJmTENzRTVhLUtTb2wxbUpadTJyYklTVGZSUG5EWHRN?oc=5",
-   "published": "2026-12-01T17:38+00:00",
-   "summary": "Mercedes Is Bringing Meta's AI Glasses Into Its Cars in 2027: Models, Features and Open Questions https://vr.org/",
-   "score": 1.547
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+   "published": "2026-12-04T07:36+00:00",
+   "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+   "score": 1.462
   },
   {
    "id": "c58",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "published": "2026-12-01T17:34+00:00",
-   "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
-   "score": 1.546
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+   "published": "2026-12-04T07:00+00:00",
+   "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+   "score": 1.458
   },
   {
    "id": "c59",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "published": "2026-12-03T10:28+00:00",
-   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-   "score": 1.496
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5",
+   "published": "2026-12-03T18:41+00:00",
+   "summary": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 ビジネス+IT",
+   "score": 1.457
   },
   {
    "id": "c60",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-   "published": "2026-12-03T08:44+00:00",
-   "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "score": 1.483
+   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "published": "2026-12-04T06:00+00:00",
+   "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
+   "score": 1.45
   }
  ],
  "log": [
   "収集の幅 100時間",
   "OK OpenAI: 11件",
-  "OK Google AI Blog: 2件",
+  "OK Google AI Blog: 5件",
   "OK Google DeepMind: 2件",
   "NG Microsoft AI Blog: HTTPError",
-  "OK NVIDIA Blog: 15件",
-  "OK Hugging Face Blog: 9件",
+  "OK NVIDIA Blog: 18件",
+  "OK Hugging Face Blog: 10件",
   "OK Google News (Anthropic/Claude): 100件",
-  "OK Google News (Meta AI): 77件",
+  "OK Google News (Meta AI): 88件",
   "OK TechCrunch AI: 20件",
   "OK The Verge AI: 10件",
-  "OK Ars Technica AI: 7件",
+  "OK Ars Technica AI: 9件",
   "NG VentureBeat AI: HTTPError",
-  "OK MIT Technology Review AI: 8件",
-  "NG Hacker News (AI, 100pt+): HTTPError",
+  "OK MIT Technology Review AI: 10件",
+  "OK Hacker News (AI, 100pt+): 20件",
   "OK ITmedia AI+: 20件",
   "OK Publickey: 9件",
   "OK Google News (生成AI): 100件",
   "候補 60件",
-  "Gemini NG: gemini-flash-latest: 503",
-  "Gemini NG: gemini-2.5-flash: 404"
+  "試すモデル: gemini-flash-latest, gemini-flash-lite-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
+  "Gemini OK: gemini-flash-latest"
  ]
 }

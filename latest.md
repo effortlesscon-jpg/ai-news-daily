@@ -1,29 +1,69 @@
-STATUS: NG
-DATE: 2026-12-03
+STATUS: OK
+DATE: 2026-12-04
+WRITER: Gemini (gemini-flash-latest)
 
-# AIニュース 2026-12-03（原稿なし）
+# AIニュース 2026-12-04
 
-理由：Geminiで執筆できませんでした（gemini-2.5-flash: 404）
+**今回のひとこと：** 業務ツールのAI連携や自律型エージェントの展開、安全管理の動きが進んでいます。
 
-## 集まった候補（参考）
+## 1. ChatGPTでSalesforce業務を実行可能に
 
-- [Google News (Anthropic/Claude)] Anthropic's Claude Launches Suite of Interfaces to Build AI Agents with Amazon Bedrock - marketscreener.com https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa29MbzVTbU5jLWJENVhfM0VYS3dVQTduTmRFR2tKOGdGZTN3NHR0RHBlbTBFNnN3bFpFbGNYOTdJTXZudWx2YUtkWmlhRDlLaFpJR0VkNkxOSW1mT0t6UUpsTDdmb25vaUpSRlZ3aDRkR1NQZlBROEpCd1RSU0paQjUzRFpVczR0a2NDNVBpMXBkZ0tCdlRGNkdtVGdFdXpVZXZ3UlRseE51Z1ZON0luYWUtRW5MazZ2WHozR21LTnFDSnBBVTZraXkwY2ctM3lCQkE3MXhR?oc=5
-- [OpenAI] OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots https://openai.com/index/expanding-our-salesforce-partnership
-- [OpenAI] Bringing dots to more people in ChatGPT https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
-- [Google News (Anthropic/Claude)] Claude launches on-premises, AWS puts it in customer data centers - Pasquale Pillitteri https://news.google.com/rss/articles/CBMihgFBVV95cUxOR05pdHhSV3dsbElaRHFoU0plSW9STThNTl9sdm1hQmdXa3ctVFR3OW1DcUxzTmd4Vk9OVzhRQi1kb2NkQnRCVXpqOW1iZTlzNlY0aEMtZ0xEbTM1RTByNmIzeU44NXRFNlZoTk9CRXAtQ1U3UXVrbjBWcGlxRVNpTGVMb2g3UQ?oc=5
-- [Google News (Anthropic/Claude)] Anthropic Claims Claude Models Have Defeated Two Post-Quantum Encryption Standards - CPO Magazine https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3ZkZ25yakVxVnlleFk5YllQUVVzVmN2T3JrNVg2NUV3UkdFM1lrNy1iOTlmZThPRWcxUHlMM2tTZ2VnMGU5aFItOG94ZlNvbGhuaVBSblE2TFlFZ3NLWmZ3blBiUl9aMzJTSl9LR3dKd21aSFU3NmVkU3VGQVRCdTBUVVJOOWlnalpzUEpYNlZhUndHc3JVN1Y0M1B6SVkwQWljWTEydHFsMkZYSFU2aHJBOTlqVTZIc2hmMkdjZWphenVO?oc=5
-- [Google News (Anthropic/Claude)] Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock - Unite.AI https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE92SjJLLUNaYk5IcnhmNGJwc0pzWUk0ZWhZa2tmMDJXZDZqZE9Hamttby1YaGVqWUg4a01kbnM5X25iQjZjVEQzX3N1d0IzSFFXakU5YkdDR01VaDJaZ0hSV0c0b3dIbTA2dkJsWjZ0dnI3WVVWRUcxT0pqbWcwTjZJSWY2TzU5X3RqNExR?oc=5
-- [Google News (Anthropic/Claude)] AWS and Anthropic bring Claude AI models to on-premises data centers - Beinsure https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5
-- [Google News (Anthropic/Claude)] Anthropic launches Claude app for Apple Watch across all plans - UkrMedia News https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEFxcm5UVTJUSTlvY01NcUotWWhya0J3b09OdV93WEZyZzhLb01kNElxcUlLYTdfeFVCTWxtWjBxcjFRWjdBWlVCZnZ6akNrZHRCOTBJSzFZVExVa29aSlplR3NqSXZvSFlQRUNjYlhpa0RSQ2EwUUxzUDQyczVYMmdZaHBCVGNwRmdFaEdR?oc=5
-- [Google News (Anthropic/Claude)] Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption - 24/7 Wall St. https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVREYXRCY2NZYkVsZUpvdUJrejhrajM3anVwZzZvTXY1aHdCWUhlZHUyckJyRm9pdlZFVjVTUlQ1dDJHRkptV1Rfa3JVR3R6Mm9yVC1CN19zS2tCUnl2RFZhenRSQXhGckpJX2wtZzJfZ1lPVXdKMWNmSjdyRjlHNU5jQU15dHRYVDFKdmtYNGtSVEcwQnluMllmRmM4V2tDbjFOQ1FKcFVWSlp6NlpCSndnaDIyVkpud2hFeXdxdnZta3FHckRPbTRWTm1ROTc1YXBV?oc=5
-- [Hugging Face Blog] Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning https://huggingface.co/blog/allenai/molmoweb2
-- [Google News (Anthropic/Claude)] AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5
-- [NVIDIA Blog] NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/
-- [OpenAI] The demand for frontier intelligence https://openai.com/index/the-demand-for-frontier-intelligence
-- [OpenAI] How Leave a Nest’s CIO caught an outdated slide with his dot https://openai.com/business/customer-stories/leave-a-nest
-- [Google AI Blog] How agents are reshaping software engineering https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
-- [OpenAI] Joint statement on transition to post-quantum cryptography https://openai.com/index/joint-statement-post-quantum-cryptography
-- [Google AI Blog] We're rolling out a new model training control for Search Services History. https://blog.google/products-and-platforms/products/search/search-services-history-controls/
-- [OpenAI] How GoDaddy brings OpenAI Daybreak into everyday security work https://openai.com/business/customer-stories/godaddy
-- [OpenAI] Momentic builds software tests that adapt as products change https://openai.com/business/customer-stories/momentic
-- [OpenAI] Netomi unlocks the agentic web for the enterprise https://openai.com/business/customer-stories/netomi-2026
+OpenAIとSalesforceは提携を拡大し、ChatGPTや自律型AIから営業やマーケティングなどの業務フローを実行できるようにしました。音声による顧客情報の確認やAIへの実務の委任が可能になり、権限管理は既存のSalesforce環境を引き継ぎます。
+
+**仕事との関係：** 日常的に使っている顧客管理ツールの操作や商談の準備が、AIとのやり取りで進められるようになるかもしれません。
+
+- 出典：OpenAI「OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots」 https://openai.com/index/expanding-our-salesforce-partnership
+- 出典：ITmedia AI+「ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？」 https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/
+
+## 2. OpenAI、自律型AI「dots」をPlus会員に提供
+
+OpenAIは、日常の作業を自発的にこなすアシスタント機能「dots」を、有料プランのChatGPT Plus向けに世界で提供開始しました。アプリをまたいで作業を支援し、スマートフォンのChatGPTアプリにも専用タブが追加されます。
+
+**仕事との関係：** メモや確認作業など、複数のアプリを行き来する日常業務の自動化に役立つ可能性があります。
+
+- 出典：OpenAI「Bringing dots to more people in ChatGPT」 https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- 出典：TechCrunch AI「OpenAI rolls out Dots agent to ChatGPT Plus」 https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+
+## 3. AWS、自社施設でClaudeやChatGPTの運用に対応
+
+米Amazon Web Servicesは、顧客のデータセンター内にAI基盤を置く「AWS AI Factories」で、OpenAIとAnthropicのモデルに対応すると発表しました。自社のデータセンター環境にClaudeなどのモデルを直接導入して運用できるようになります。
+
+**仕事との関係：** 社内規定などの都合でクラウドAIの利用が難しかった企業でも、最新モデルの活用が進むかもしれません。
+
+- 出典：ITmedia AI+「自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ」 https://www.itmedia.co.jp/news/article/2612/04/2000003713/
+- 出典：TechCrunch AI「AWS is making Anthropic Claude available on-premises for the first time」 https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+
+## 4. Google、検索等の履歴をAI学習から除外する新設定
+
+Googleは、検索サービスなどの利用履歴をAIの学習データに使わせないようにする新しい管理設定を公開しました。この設定をオフにしても、検索やマップ、ショッピングの利用履歴自体はそのまま残して管理できます。
+
+**仕事との関係：** 会社の業務で検索を行う際に、データの取り扱いや社内ルールに合わせたプライバシー設定がしやすくなりそうです。
+
+- 出典：Google AI Blog「We're rolling out a new model training control for Search Services History.」 https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+
+## 5. GoogleがGemini 4 Live発表、音声応答が高速化
+
+Googleは音声対応モデル「Gemini 4 Live」と翻訳向けの「Gemini 4 Live Translate」を発表しました。音声モデルにGemini 4の技術が導入され、大幅な処理速度の向上が図られています。
+
+**仕事との関係：** 音声によるAIとのやり取りや外国語の翻訳がより円滑になり、会議や情報収集の補助として使いやすくなるかもしれません。
+
+- 出典：Ars Technica AI「Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost」 https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
+
+## 6. 主要テック企業、次世代暗号規格への移行で共同声明
+
+Amazon、Anthropic、Apple、Google、Microsoft、OpenAIなどの企業が、耐量子暗号規格の迅速な採用を求める米国の呼びかけを支持する共同声明を発表しました。将来の量子コンピュータによる解読リスクに備え、NISTの規格導入を推進します。
+
+**仕事との関係：** 業務で利用している各種クラウドやITサービスのセキュリティ基準の見直しにつながる可能性があります。
+
+- 出典：OpenAI「Joint statement on transition to post-quantum cryptography」 https://openai.com/index/joint-statement-post-quantum-cryptography
+
+## 7. NVIDIA、AIの安全性リスクを評価するツール発表
+
+NVIDIAは、AIモデルの安全性リスクを特定し緩和するための評価ツール群「Model Risk Bench」を発表しました。Microsoftとの共同研究や業界団体の協力を基にしており、開発者や企業がモデルのリスクを測定できるようにします。
+
+**仕事との関係：** 企業が安全性を確認しながら自社業務にAIを導入・選定する際の指標として使われることが期待されます。
+
+- 出典：NVIDIA Blog「NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks」 https://blogs.nvidia.com/blog/open-model-risk-management-framework/
+
+---
+※この原稿はAI（Gemini）が各社の発表・報道をもとに要約したものです。内容の正確さは出典でご確認ください。
