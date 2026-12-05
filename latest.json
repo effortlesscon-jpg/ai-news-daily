@@ -1,97 +1,102 @@
 {
  "status": "OK",
- "date": "2026-12-05",
- "generated_at": "2026-12-05T09:35:49+00:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-05T16:50:18+00:00",
  "reason": "",
  "result": {
-  "lead": "主要AIの業務連携やデバイス対応が進み、実務での活用環境が広がっています。",
+  "lead": "音声モデルの刷新やAI生成物の権利見直しなど、実務に関わる変化が相次ぎました。",
   "items": [
    {
-    "headline": "自社データセンターでClaudeやChatGPTが運用可能に",
-    "body": "米AWSは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の拡充を発表しました。これにより、OpenAIとAnthropicが提供するAIモデルへの対応が追加されます。",
-    "why": "機密データを外部に出せない企業でも、最新のAIモデルを社内運用しやすくなる可能性があります。",
+    "headline": "YouTube、AI生成曲をサブスク収益の対象外に",
+    "body": "YouTubeは、AIによって生成された楽曲をサブスクリプション収益の対象外とすることを発表しました。人間のアーティストの声や権利を保護することを目的としています。",
+    "why": "業務での動画制作やBGM選定でAI音源を扱う際、利用規約や収益化の条件確認がより重要になりそうです。",
     "sources": [
      {
-      "name": "ITmedia AI+",
-      "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/"
+      "name": "Google News (生成AI)",
+      "title": "「AI生成楽曲はサブスク収益対象外」とユーチューブ発表 人間の声の権利保護 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNZE9aODlneHZEQkZjeEtKS0pvYkszUlBrc1poeklzY0h0WjV6TzBFQlgxa1RUeWQyUGFLSVRjWlJSU2d6V1FWb1E3VXU1eFMyT2dyN1FNTEFlSzhhVzN4dWJFOGdQU3dTQzF3VGtRNE5vVGZPWGc?oc=5"
      }
     ]
    },
    {
-    "headline": "ChatGPTとSalesforceが連携拡大、業務自動化へ",
-    "body": "OpenAIはSalesforceとの提携拡大を発表しました。音声による顧客情報の確認やAIへの実務委任が可能になり、商談準備や見積もり作成を効率化できます。権限管理は既存のSalesforce環境を引き継ぎます。",
-    "why": "普段使っている営業支援ツール上で、AIによる業務の自動化が進みそうです。",
+    "headline": "富士通、生成AI推論を約10倍高速化する新技術",
+    "body": "富士通は、生成AIの推論処理を約10倍高速化する独自技術を発表しました。この技術により、従来10台必要だったGPUサーバーを1台に削減できる見通しを示しています。",
+    "why": "AI運用のインフラコスト削減が進めば、社内での自社向けAI環境の導入や活用が広がりやすくなるかもしれません。",
     "sources": [
      {
-      "name": "ITmedia AI+",
-      "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/"
+      "name": "Google News (生成AI)",
+      "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5"
      }
     ]
    },
    {
-    "headline": "ClaudeがApple Watchでの音声対話に対応",
-    "body": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応しました。無料プランを含むすべてのプランで利用可能です。",
-    "why": "パソコンを開けない移動中などでも、手元ですぐにAIへ質問や指示ができるようになりそうです。",
+    "headline": "OpenAI、米公的機関向けにChatGPT基本料を無料化",
+    "body": "OpenAIは、米カリフォルニア州および地方自治体の職員向けに「ChatGPT Enterprise」の提供を拡大すると発表しました。対象機関はユーザーごとの月額基本料が無料となり、利用料金も50％割引で利用できます。",
+    "why": "行政機関でのAI導入支援モデルとして、日本国内の公共サービスや調達方針の参考になる可能性があります。",
     "sources": [
      {
-      "name": "ITmedia AI+",
-      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+      "name": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
      }
     ]
    },
    {
-    "headline": "AIツール悪用の不正アクセスでDoorDashの情報流出",
-    "body": "米DoorDashはサイバー攻撃を受け、ユーザーの住所や連絡先情報が流出したことを公表しました。攻撃者は自動化されたAIツールを使ってシステムにアクセスしたと説明されています。",
-    "why": "AIを悪用したサイバー攻撃への警戒が強まり、社内のセキュリティ見直しに関係してくるかもしれません。",
-    "sources": [
-     {
-      "name": "The Verge AI",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-     }
-    ]
-   },
-   {
-    "headline": "アリババ、小型高性能な「Qwen4」新モデルを公開",
-    "body": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」を公開しました。従来モデルの約3分の1のサイズでありながら、同等の性能を発揮するとしています。",
-    "why": "省リソースで動くモデルが増えることで、企業が独自にAIを運用するコストが下がる可能性があります。",
-    "sources": [
-     {
-      "name": "Hugging Face Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4"
-     },
-     {
-      "name": "ITmedia AI+",
-      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
-     }
-    ]
-   },
-   {
-    "headline": "TSMC、米アリゾナ工場に1000億ドルを追加投資へ",
-    "body": "半導体大手のTSMCが、米アリゾナ州の半導体工場に1000億ドルを追加投資すると報じられました。旺盛な半導体需要に対応するための動きとされています。",
-    "why": "AI向け半導体の生産拡大により、今後のAIサービスの利用環境や安定供給に好影響を与えるかもしれません。",
+    "headline": "NVIDIA、報告書遅延や議会証言で経営体制に注目",
+    "body": "NVIDIAのジェンスン・フアンCEOが半導体の追跡や中国向け販売について米議会の公聴会で証言を行いました。また同社はSECへの提出書類で、四半期報告書の提出遅延理由として上層部の課題に言及しています。",
+    "why": "AI向けハードウェアを主導する大手企業の動向は、今後のサーバー導入コストや調達環境に影響を与える可能性があります。",
     "sources": [
      {
       "name": "TechCrunch AI",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+     },
+     {
+      "name": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+     },
+     {
+      "name": "TechCrunch AI",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
      }
     ]
    },
    {
-    "headline": "Google、Gemini APIで会話途中の指示変更に対応",
-    "body": "Googleは、Gemini APIで会話の途中に指示やツールの設定を変更できる機能のプレビューを発表しました。対話の流れを保ったまま、AIの役割や参照ツールを柔軟に切り替えられます。",
-    "why": "社内向けAIシステムを開発する際に、より状況に合わせた柔軟な対話ツールが作りやすくなりそうです。",
+    "headline": "OpenAI、ChatGPT Plusで常駐型「dots」提供",
+    "body": "OpenAIは、日常業務や複数アプリの操作を支援するアシスタント機能「dots」を、世界中のChatGPT Plusユーザー向けに提供開始しました。仕事や私生活における定型タスクを能動的に支援します。",
+    "why": "有料プランを利用中であれば、複数ツールをまたぐ日常的な事務作業の効率化を手軽に試せるようになりそうです。",
     "sources": [
      {
-      "name": "Google AI Blog",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "name": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+     }
+    ]
+   },
+   {
+    "headline": "IntuitとOpenAI、セキュリティ自動化AIを開発",
+    "body": "金融ソフト大手のIntuitとOpenAIは、業務ワークフローを保護する「NightFalcon」を共同構築しました。Intuitの業務データとOpenAIの技術を組み合わせ、脅威の調査や復旧支援の自動化を行います。",
+    "why": "社内システムや機密データを扱う業務において、AIを活用したセキュリティ対策の自動化が進む実例として参考になりそうです。",
+    "sources": [
+     {
+      "name": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
+     }
+    ]
+   },
+   {
+    "headline": "Google、音声モデル「Gemini 4 Live」発表",
+    "body": "Googleは、大幅な処理速度の向上を実現した音声モデル「Gemini 4 Live」および「Gemini 4 Live Translate」を発表しました。音声応答とリアルタイム翻訳の機能が強化されています。",
+    "why": "音声対話や翻訳のレスポンスが改善されることで、外国語での打ち合わせや音声入力作業の効率が向上しそうです。",
+    "sources": [
+     {
+      "name": "Ars Technica AI",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
      }
     ]
    }
@@ -107,84 +112,84 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
    "published": "2026-12-05T02:07+00:00",
    "summary": "Anthropic Model 4: Inside the Unreleased Claude at 178.6 OrcaRouter",
-   "score": 3.576,
+   "score": 3.465,
    "coverage": 1
   },
   {
    "id": "c02",
-   "source": "Google AI Blog",
+   "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "published": "2026-12-03T18:00+00:00",
-   "summary": "Mid-conversation instruction and tool changes preview",
-   "score": 3.299,
+   "title": "Google's Gemini Steals 14% of Claude's Coding Calls in Two Weeks; $200 Monthly Plan Now Offers Better Value - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tU0ZpamVmSUkxRGR4TkhldUh0azhzM1duRUJQSF9WbmdlUGVSelRDWngwZURUaldBOXhDQjdJd0dmWHNPbm1vR2xleEV0VEhYOEsweDB4TUN4czBCczkySUJaOTlfc2tpWnhEeFNGZ21iaGotUUE?oc=5",
+   "published": "2026-12-05T10:36+00:00",
+   "summary": "Google's Gemini Steals 14% of Claude's Coding Calls in Two Weeks; $200 Monthly Plan Now Offers Better Value BigGo Finance",
+   "score": 3.08,
    "coverage": 1
   },
   {
    "id": "c03",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "GPT-6.2 Cyber vs Claude Opus 5 Security: Two Gates, Two Risks - OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QaFMzdGxyRlp0NEVzRmFBZVlUT3N3VVk5M3AyVThGei1OUXFON0RYUloxWDk1WkFWdDlfZFRGZDNUME1LcktnVkRfcmVJZXFDWHE1U1VBYmZzQ3h2SGxqTTU2cUtwaDNzRENNUVU3UFhIcHF2elZDYUdR?oc=5",
-   "published": "2026-12-05T03:17+00:00",
-   "summary": "GPT-6.2 Cyber vs Claude Opus 5 Security: Two Gates, Two Risks OrcaRouter",
-   "score": 3.041,
+   "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
+   "published": "2026-12-05T02:15+00:00",
+   "summary": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means OrcaRouter",
+   "score": 2.92,
    "coverage": 1
   },
   {
    "id": "c04",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
-   "published": "2026-12-05T02:15+00:00",
-   "summary": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means OrcaRouter",
-   "score": 3.015,
-   "coverage": 1
-  },
-  {
-   "id": "c05",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
    "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
    "published": "2026-12-04T21:45+00:00",
    "summary": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute Business Insider",
-   "score": 2.901,
+   "score": 2.834,
    "coverage": 1
   },
   {
-   "id": "c06",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic co-founder: Most 2026 Claude models fall below AI law's cutoff - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVDlFT1pvNXJBN1BqdGNzVEJKYlNyWGE1UlJYWkc5d1h2MXFVcXBBd1ZmdjdncnlxQUFuVU52RGlFMHJjUVIwbXBLUVlXci1NMlY0SWdMeFp4OXNSbE1PZDdfRk9TLTlBYjd2d2pVQXM3MmZrRDM5TENueEo2YWRPRUdqWi1Kazc0ZmFEOFdJMk9lLW91X2c?oc=5",
-   "published": "2026-12-04T20:06+00:00",
-   "summary": "Anthropic co-founder: Most 2026 Claude models fall below AI law's cutoff MLQ.ai",
-   "score": 2.859,
-   "coverage": 1
-  },
-  {
-   "id": "c07",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNiUmt4X0ptMXhRMWRXVTFQZk5TNm5aR2pUTURRbDIxakphVXlZMkljVDNIbGxHVm43b0FfVjRXd1FuQnJZTHdjVzFqUzJKUTlOd1hMNEVxUWtfUmZMSjEtejdiM3lQMWtOTmZxUzdGbTVzejFPZVZkSjdEcnFIc25ITjB0ajFiSno1dGh0Q3VEV2dIcUFBZklSTnpWdVVRVnN3Q3lvcGJQemtqeU9LaUYzRQ?oc=5",
-   "published": "2026-12-04T18:03+00:00",
-   "summary": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors FF News",
-   "score": 2.808,
-   "coverage": 1
-  },
-  {
-   "id": "c08",
+   "id": "c05",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "The latest AI news we announced in November 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
    "published": "2026-12-03T17:00+00:00",
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-   "score": 2.65,
+   "score": 2.781,
+   "coverage": 1
+  },
+  {
+   "id": "c06",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNiUmt4X0ptMXhRMWRXVTFQZk5TNm5aR2pUTURRbDIxakphVXlZMkljVDNIbGxHVm43b0FfVjRXd1FuQnJZTHdjVzFqUzJKUTlOd1hMNEVxUWtfUmZMSjEtejdiM3lQMWtOTmZxUzdGbTVzejFPZVZkSjdEcnFIc25ITjB0ajFiSno1dGh0Q3VEV2dIcUFBZklSTnpWdVVRVnN3Q3lvcGJQemtqeU9LaUYzRQ?oc=5",
+   "published": "2026-12-04T18:03+00:00",
+   "summary": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors FF News",
+   "score": 2.763,
+   "coverage": 1
+  },
+  {
+   "id": "c07",
+   "source": "Google AI Blog",
+   "lang": "en",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "published": "2026-12-03T14:00+00:00",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "score": 2.71,
+   "coverage": 1
+  },
+  {
+   "id": "c08",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why - The New Stack",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JU0VmeXNPR3dGNHpKTXZaWU53NWpER1UyYm42TzFVUzM3enI4eVBjaldLMkc2UHUxbGlfYVhoODB3N1JaaldWREFEYkVSWVJiX3paUDlKUV92c0ZCb0E?oc=5",
+   "published": "2026-12-05T15:30+00:00",
+   "summary": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why The New Stack",
+   "score": 2.579,
    "coverage": 1
   },
   {
@@ -195,40 +200,40 @@
    "url": "https://openai.com/index/expanding-ai-access-california-government",
    "published": "2026-12-04T16:00+00:00",
    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "score": 2.583,
+   "score": 2.553,
    "coverage": 1
   },
   {
    "id": "c10",
-   "source": "Google AI Blog",
+   "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "published": "2026-12-03T14:00+00:00",
-   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-   "score": 2.558,
+   "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts. - Vox",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
+   "published": "2026-12-05T12:30+00:00",
+   "summary": "Anthropic wants to teach Claude morality. Religious scholars have doubts. Vox",
+   "score": 2.532,
    "coverage": 1
   },
   {
    "id": "c11",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Claude Fable 5.2 and Mythos 5.2: Benchmarks and Pricing - Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeElxa0JKY3NHc1ljYXpMNHBtc1F6bk9rTUZSS2x0b3U4YnM3TW9nR0RHckZ5RmFSSmxiUi04MTJlWGpLSTlpaG96YXZRQQ?oc=5",
-   "published": "2026-12-05T07:28+00:00",
-   "summary": "Claude Fable 5.2 and Mythos 5.2: Benchmarks and Pricing Fello AI",
-   "score": 2.556,
+   "title": "What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa28tTl93WVB4VlNSanNWbTJpaFFyVzFqV1poNkFtRkc2cG93ZDVmaTZkdDhNSTcxdzNTZml3NW9NLXNuc3ViZlZPTkZTc0tGZmFCRGkwOXpYb0g0aG1zVzRuRVJFYTFDWmROQm5LSmlfd0Zrd19kblFBczMySkJ3RFNNekRicWlDcXNZc1NvcVZvOFZ1Tk93clhBYVF4dw?oc=5",
+   "published": "2026-12-05T11:50+00:00",
+   "summary": "What you Need to Know AboutClaude's Maker, Anthropic IPO TradingKey",
+   "score": 2.522,
    "coverage": 1
   },
   {
    "id": "c12",
-   "source": "Google News (Anthropic/Claude)",
+   "source": "OpenAI",
    "lang": "en",
-   "title": "Claude for Education: Price, Schools and vs Claude Pro - Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tNDB1NmhhUzNEeUNfR2ZoWXhRR1Z1Q0k4MGJBSk9wbEFhX2RmcVhPRzFuUF9sOFJMUGVsc19xQWpfSUlJWmJqR3QtdWhSX2w0a2pB?oc=5",
-   "published": "2026-12-05T07:10+00:00",
-   "summary": "Claude for Education: Price, Schools and vs Claude Pro Fello AI",
-   "score": 2.55,
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04T00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "score": 2.265,
    "coverage": 1
   },
   {
@@ -239,117 +244,117 @@
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "published": "2026-12-04T15:30+00:00",
    "summary": "",
-   "score": 2.229,
+   "score": 2.205,
    "coverage": 1
   },
   {
    "id": "c14",
    "source": "OpenAI",
    "lang": "en",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published": "2026-12-04T00:00+00:00",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "score": 2.204,
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "published": "2026-12-03T14:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "score": 2.085,
    "coverage": 1
   },
   {
    "id": "c15",
    "source": "OpenAI",
    "lang": "en",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "published": "2026-12-03T14:00+00:00",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "score": 1.967,
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "published": "2026-12-03T12:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "score": 2.049,
    "coverage": 1
   },
   {
    "id": "c16",
    "source": "OpenAI",
    "lang": "en",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "published": "2026-12-03T12:00+00:00",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "score": 1.92,
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "published": "2026-12-03T08:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "score": 1.977,
    "coverage": 1
   },
   {
    "id": "c17",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Wish Upon a Llama News and Videos - TrueAchievements",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwcW50dFVVRENTWVlmRWlYczJsem92Yk5sTTlYVC0yMEIwT0hsdnlRb1I2NE1VbnYwVVJEVzN4VWp3WV9ncG9malhLbE9XNVpMd0ZBbmJwR2t1eVBMcnFtZGxWaVR4dw?oc=5",
-   "published": "2026-12-05T06:11+00:00",
-   "summary": "Wish Upon a Llama News and Videos TrueAchievements",
-   "score": 1.898,
+   "title": "Photos: Lovable little llama born in Saanich - Vancouver Sun",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05X0JzTHBpTmxEOVdPMDN2N2UxYjc0ODhQTkItcW50WDdqOHZSTmotbGdIWU5SQkMtZDN6QzdYRHJCcVo2a0JvTlVFcTFTWHAyTzBSMzFqbkJFMUVUTWNFVDJwWXNXVVN3Tjl2dXdiTFVvcmxzV3N5bGVBZG1WMTg?oc=5",
+   "published": "2026-12-05T10:53+00:00",
+   "summary": "Photos: Lovable little llama born in Saanich Vancouver Sun",
+   "score": 1.88,
    "coverage": 1
   },
   {
    "id": "c18",
    "source": "OpenAI",
    "lang": "en",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "published": "2026-12-03T08:00+00:00",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "score": 1.825,
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published": "2026-12-02T01:05+00:00",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "score": 1.847,
    "coverage": 1
   },
   {
    "id": "c19",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-   "published": "2026-12-04T01:41+00:00",
-   "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
-   "score": 1.795,
-   "coverage": 1
-  },
-  {
-   "id": "c20",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "published": "2026-12-04T22:07+00:00",
-   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-   "score": 1.773,
-   "coverage": 1
-  },
-  {
-   "id": "c21",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-   "published": "2026-12-04T22:00+00:00",
-   "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-   "score": 1.771,
-   "coverage": 1
-  },
-  {
-   "id": "c22",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "published": "2026-12-03T16:00+00:00",
    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-   "score": 1.746,
+   "score": 1.838,
    "coverage": 1
   },
   {
-   "id": "c23",
+   "id": "c20",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "url": "https://huggingface.co/blog/allenai/molmo3",
    "published": "2026-12-03T15:55+00:00",
    "summary": "",
-   "score": 1.745,
+   "score": 1.837,
+   "coverage": 1
+  },
+  {
+   "id": "c21",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Wish Upon a Llama News and Videos - TrueAchievements",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwcW50dFVVRENTWVlmRWlYczJsem92Yk5sTTlYVC0yMEIwT0hsdnlRb1I2NE1VbnYwVVJEVzN4VWp3WV9ncG9malhLbE9XNVpMd0ZBbmJwR2t1eVBMcnFtZGxWaVR4dw?oc=5",
+   "published": "2026-12-05T06:11+00:00",
+   "summary": "Wish Upon a Llama News and Videos TrueAchievements",
+   "score": 1.825,
+   "coverage": 1
+  },
+  {
+   "id": "c22",
+   "source": "OpenAI",
+   "lang": "en",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "published": "2026-12-02T00:00+00:00",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "score": 1.821,
+   "coverage": 1
+  },
+  {
+   "id": "c23",
+   "source": "OpenAI",
+   "lang": "en",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02T20:00+00:00",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "score": 1.761,
    "coverage": 1
   },
   {
@@ -360,7 +365,7 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90RkVuM29icjdXbFBvMVVRTnVxdUY1X2FOX2NKVGpBeC1uWkFBb2VBMUlmd2xWQm82Wl90UWZ2azU2SzBQdE9YTnVWdkRSU19hYkI0V3dKOTlKNW9QX0VQWjNZZnFQWmZhWm9hR2twMmtwcjZ2Yl9DWQ?oc=5",
    "published": "2026-12-04T16:14+00:00",
    "summary": "Meta's Llama Predicts DOGE Beats XRP by 2027 Cryptonews",
-   "score": 1.683,
+   "score": 1.662,
    "coverage": 1
   },
   {
@@ -371,7 +376,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSV9qeUdBZjBETWZoVkJfSkRjMC1RT3NvNy0tdW8xcDBfS2pEeDdfLXBGejhGeUp6YlNwbUpxSTdLY3FzVHdjSGo1Q1pLdFo5enFqNVlzTFNTUmhBUnlEN0VBRExaMWFuY2JWZXNjd2RzQ0tVa0ZWb0NHaHVkaFV1ajVXNXpZZHAxUjE0dXdmQzdYb21DRU5seUlZMDFqY3ROYW1BX19FcUw?oc=5",
    "published": "2026-12-04T15:45+00:00",
    "summary": "'Wonderfully Weird': Breztri's AI-Created Llama Ads Break Pharma Tropes 09/04/2026 MediaPost",
-   "score": 1.675,
+   "score": 1.657,
    "coverage": 1
   },
   {
@@ -387,399 +392,400 @@
   },
   {
    "id": "c27",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "published": "2026-12-02T20:00+00:00",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "score": 1.541,
-   "coverage": 1
-  },
-  {
-   "id": "c28",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "published": "2026-12-02T20:00+00:00",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "score": 1.541,
-   "coverage": 1
-  },
-  {
-   "id": "c29",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "【資料を無料公開】「画像生成AI 業務プロンプト集 50」を公開。バナー・資料の図・商品写真・SNS の画像を頼む50本のうち、10本は Gemini で実際に試した画像を載せました - PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTGlqM0J5WDMxeHc4cDJtUVJvak45UjQ4aTAxVFdjYXFBRHhwa09QdFpzdUk0RkZmRmljM0ZGZDA5RGlxb0RLeWpfS1ZVRU9ZTTZORk8yQ1VOZEtPUXQwYTc5Z2FrTFYybWc?oc=5",
-   "published": "2026-12-05T02:00+00:00",
-   "summary": "【資料を無料公開】「画像生成AI 業務プロンプト集 50」を公開。バナー・資料の図・商品写真・SNS の画像を頼む50本のうち、10本は Gemini で実際に試した画像を載せました PR TIMES",
-   "score": 1.504,
-   "coverage": 1
-  },
-  {
-   "id": "c30",
    "source": "Google News (Meta AI)",
    "lang": "en",
    "title": "Llama survives over 90 days in Wyoming wilderness before rescue near Cody - KTVQ",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeG51bjVnakJCTzhYQUp3azBMSUVZYnpSTHIybmswUVVKS0ZvRHBoSHZXN0ZFTEJqZGMxcS1Jc2FnN1dSV1ZIQ1pDT2otNVRHdjVydm1iX1VQdnU2UWdoUTBkc0NpWVk1U1Y5YTZ2MUpGV29NOUNNRy1heXpuYThabTc5VUJ4eFJfSzBPUVNuMU9IOGl3UW1rdTdyZVJieGRT?oc=5",
    "published": "2026-12-04T03:42+00:00",
    "summary": "Llama survives over 90 days in Wyoming wilderness before rescue near Cody KTVQ",
-   "score": 1.49,
+   "score": 1.516,
    "coverage": 1
   },
   {
-   "id": "c31",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "published": "2026-12-04T00:00+00:00",
-   "summary": "",
-   "score": 1.47,
-   "coverage": 1
-  },
-  {
-   "id": "c32",
+   "id": "c28",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
    "published": "2026-12-03T23:53+00:00",
    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-   "score": 1.468,
+   "score": 1.509,
    "coverage": 1
   },
   {
-   "id": "c33",
+   "id": "c29",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
    "published": "2026-12-03T23:41+00:00",
    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-   "score": 1.465,
+   "score": 1.506,
    "coverage": 1
   },
   {
-   "id": "c34",
+   "id": "c30",
    "source": "TechCrunch AI",
    "lang": "en",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "published": "2026-12-05T01:29+00:00",
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "score": 1.404,
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "published": "2026-12-05T16:45+00:00",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "score": 1.499,
    "coverage": 1
   },
   {
-   "id": "c35",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
-   "published": "2026-12-03T22:00+00:00",
-   "summary": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
-   "score": 1.402,
+   "id": "c31",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "published": "2026-12-05T15:00+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "score": 1.483,
    "coverage": 1
   },
   {
-   "id": "c36",
+   "id": "c32",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？",
    "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
    "published": "2026-12-03T22:00+00:00",
    "summary": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Code」だ。開発用のAIに日常業務の処理を任せる方法を解説する。",
-   "score": 1.402,
+   "score": 1.449,
    "coverage": 1
   },
   {
-   "id": "c37",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Scikit-llm: 3 Votes to Measure Llama's Confidence - Brief IA",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVVhSS1jQnFMd1VCYzNGNmZqQXE3Q3BKb3pXNWhFYzQ0X2FiLXFabkdZSWNXOU1Ib0g1R0ZXV2RxaUNwTlR6ZUVKbkZEc0JxM2pGM09jNTdDWkQyV2dsU1l3UTRzNHI0RVBqdy04b0Vhd0hoODN3ZEt0eDZaQ0tqMUQ2QU11bV94cUE?oc=5",
-   "published": "2026-12-03T21:21+00:00",
-   "summary": "Scikit-llm: 3 Votes to Measure Llama's Confidence Brief IA",
-   "score": 1.392,
-   "coverage": 1
-  },
-  {
-   "id": "c38",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "published": "2026-12-05T00:14+00:00",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "score": 1.389,
-   "coverage": 1
-  },
-  {
-   "id": "c39",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-   "published": "2026-12-04T23:00+00:00",
-   "summary": "ローソンはロボットを使用して調理したラーメンを販売する。",
-   "score": 1.375,
-   "coverage": 1
-  },
-  {
-   "id": "c40",
+   "id": "c33",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
    "published": "2026-12-03T17:43+00:00",
    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
-   "score": 1.371,
+   "score": 1.435,
    "coverage": 1
   },
   {
-   "id": "c41",
+   "id": "c34",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
    "published": "2026-12-03T19:52+00:00",
    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "score": 1.369,
+   "score": 1.424,
    "coverage": 1
   },
   {
-   "id": "c42",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "published": "2026-12-04T21:02+00:00",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "score": 1.351,
-   "coverage": 1
-  },
-  {
-   "id": "c43",
-   "source": "Ars Technica AI",
-   "lang": "en",
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-   "published": "2026-12-04T20:37+00:00",
-   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-   "score": 1.346,
-   "coverage": 1
-  },
-  {
-   "id": "c44",
-   "source": "Ars Technica AI",
-   "lang": "en",
-   "title": "Ars Live: How to make sure AI benefits society",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "published": "2026-12-04T19:48+00:00",
-   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-   "score": 1.337,
-   "coverage": 1
-  },
-  {
-   "id": "c45",
+   "id": "c35",
    "source": "The Verge AI",
    "lang": "en",
    "title": "My AI shopping agent failed me on Black Friday",
    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
    "published": "2026-12-03T17:42+00:00",
    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-   "score": 1.336,
+   "score": 1.399,
    "coverage": 1
   },
   {
-   "id": "c46",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "published": "2026-12-04T18:52+00:00",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-   "score": 1.326,
-   "coverage": 1
-  },
-  {
-   "id": "c47",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "published": "2026-12-04T18:45+00:00",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-   "score": 1.324,
-   "coverage": 1
-  },
-  {
-   "id": "c48",
+   "id": "c36",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
    "published": "2026-12-03T15:48+00:00",
    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-   "score": 1.307,
+   "score": 1.376,
    "coverage": 1
   },
   {
-   "id": "c49",
+   "id": "c37",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "Dew’s new web browser is an Arc alternative with AI agents",
    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
    "published": "2026-12-03T15:17+00:00",
    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-   "score": 1.299,
+   "score": 1.37,
    "coverage": 1
   },
   {
-   "id": "c50",
-   "source": "Google News (生成AI)",
+   "id": "c38",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "published": "2026-12-05T01:29+00:00",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "score": 1.362,
+   "coverage": 1
+  },
+  {
+   "id": "c39",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "published": "2026-12-05T00:14+00:00",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "score": 1.351,
+   "coverage": 1
+  },
+  {
+   "id": "c40",
+   "source": "ITmedia AI+",
    "lang": "ja",
-   "title": "新潟日報、複数年の新聞記事を横断検索できるAIツールを提供開始 - au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxQjJrcEIzWXdtSWxwWHBjbnRQdHFsVlFya2tvRWVkaGZSWlVfeXpWQ1ZJVmtBTlJxU2VvZGVFMEVEWERhQk1DWFo0ZkVjTjJNRmI4MWhudkl6MGVkZDZEOXlqbk9jVXdRQmNZaFpn?oc=5",
-   "published": "2026-12-05T08:18+00:00",
-   "summary": "新潟日報、複数年の新聞記事を横断検索できるAIツールを提供開始 au Webポータル",
-   "score": 1.287,
+   "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+   "published": "2026-12-04T23:00+00:00",
+   "summary": "ローソンはロボットを使用して調理したラーメンを販売する。",
+   "score": 1.339,
    "coverage": 1
   },
   {
-   "id": "c51",
+   "id": "c41",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "published": "2026-12-04T21:02+00:00",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "score": 1.322,
+   "coverage": 1
+  },
+  {
+   "id": "c42",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "published": "2026-12-04T20:37+00:00",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "score": 1.318,
+   "coverage": 1
+  },
+  {
+   "id": "c43",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "published": "2026-12-04T19:48+00:00",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "score": 1.311,
+   "coverage": 1
+  },
+  {
+   "id": "c44",
    "source": "The Verge AI",
    "lang": "en",
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "published": "2026-12-04T13:57+00:00",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-   "score": 1.267,
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "published": "2026-12-04T18:45+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "score": 1.301,
    "coverage": 1
   },
   {
-   "id": "c52",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "published": "2026-12-02T08:00+00:00",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "score": 1.257,
-   "coverage": 1
-  },
-  {
-   "id": "c53",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "published": "2026-12-04T12:00+00:00",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-   "score": 1.244,
-   "coverage": 1
-  },
-  {
-   "id": "c54",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "【PDFダウンロード】OpenAIの「dots」を優秀なAI秘書に、ChatGPT「dots」実践ガイド - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRE5zZDZSS3ZpZHppalpPUlhNbmxHTUZVdlR0QlVieTBfSjlEOXBhQjF3cVRqYW5DQ1E1dlJxbi1ib1BPeTE1Slg4TQ?oc=5",
-   "published": "2026-12-05T01:48+00:00",
-   "summary": "【PDFダウンロード】OpenAIの「dots」を優秀なAI秘書に、ChatGPT「dots」実践ガイド ビジネス+IT",
-   "score": 1.22,
-   "coverage": 1
-  },
-  {
-   "id": "c55",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
-   "published": "2026-12-04T02:30+00:00",
-   "summary": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 Business Insider Japan",
-   "score": 1.207,
-   "coverage": 1
-  },
-  {
-   "id": "c56",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5",
-   "published": "2026-12-05T00:32+00:00",
-   "summary": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） Yahoo!ニュース",
-   "score": 1.207,
-   "coverage": 1
-  },
-  {
-   "id": "c57",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-   "published": "2026-12-04T07:36+00:00",
-   "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
-   "score": 1.192,
-   "coverage": 1
-  },
-  {
-   "id": "c58",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-   "published": "2026-12-04T07:00+00:00",
-   "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
-   "score": 1.185,
-   "coverage": 1
-  },
-  {
-   "id": "c59",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-   "published": "2026-12-04T06:00+00:00",
-   "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
-   "score": 1.173,
-   "coverage": 1
-  },
-  {
-   "id": "c60",
+   "id": "c45",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "published": "2026-12-03T05:01+00:00",
    "summary": "",
-   "score": 1.17,
+   "score": 1.282,
+   "coverage": 1
+  },
+  {
+   "id": "c46",
+   "source": "Google DeepMind",
+   "lang": "en",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "published": "2026-12-01T17:01+00:00",
+   "summary": "",
+   "score": 1.275,
+   "coverage": 1
+  },
+  {
+   "id": "c47",
+   "source": "Google DeepMind",
+   "lang": "en",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "published": "2026-12-01T16:58+00:00",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "score": 1.274,
+   "coverage": 1
+  },
+  {
+   "id": "c48",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "「AI生成楽曲はサブスク収益対象外」とユーチューブ発表 人間の声の権利保護 - 産経ニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNZE9aODlneHZEQkZjeEtKS0pvYkszUlBrc1poeklzY0h0WjV6TzBFQlgxa1RUeWQyUGFLSVRjWlJSU2d6V1FWb1E3VXU1eFMyT2dyN1FNTEFlSzhhVzN4dWJFOGdQU3dTQzF3VGtRNE5vVGZPWGc?oc=5",
+   "published": "2026-12-05T13:24+00:00",
+   "summary": "「AI生成楽曲はサブスク収益対象外」とユーチューブ発表 人間の声の権利保護 産経ニュース",
+   "score": 1.273,
+   "coverage": 1
+  },
+  {
+   "id": "c49",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "子どもたちが生成AIを使って夢を発表 うまく言葉にできない思い伝える - 徳島新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaW84RlBSQzlDdnBtenA4ODZReXBaZ2VfTVRvcEE2WVNtbUR2NGR6M1dTd2t1YnJYVXIyejFNQlloRUQwSklGSU9aWm5HUk9TVE1sem1n?oc=5",
+   "published": "2026-12-05T11:00+00:00",
+   "summary": "子どもたちが生成AIを使って夢を発表 うまく言葉にできない思い伝える 徳島新聞デジタル",
+   "score": 1.254,
+   "coverage": 1
+  },
+  {
+   "id": "c50",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "published": "2026-12-04T12:00+00:00",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "score": 1.24,
+   "coverage": 1
+  },
+  {
+   "id": "c51",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "新潟日報、複数年の新聞記事を横断検索できるAIツールを提供開始 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxQjJrcEIzWXdtSWxwWHBjbnRQdHFsVlFya2tvRWVkaGZSWlVfeXpWQ1ZJVmtBTlJxU2VvZGVFMEVEWERhQk1DWFo0ZkVjTjJNRmI4MWhudkl6MGVkZDZEOXlqbk9jVXdRQmNZaFpn?oc=5",
+   "published": "2026-12-05T08:18+00:00",
+   "summary": "新潟日報、複数年の新聞記事を横断検索できるAIツールを提供開始 au Webポータル",
+   "score": 1.233,
+   "coverage": 1
+  },
+  {
+   "id": "c52",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 - Business Insider Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTJlREZLU2kydG4wemNxckZRaG9ZMlItazVFUVJ3dk9xbHVaVkZkdVhnQTNlREJMWGVtLVdndW85SGR3SkN5eXp5b3FMQ2taNHZqZ3lXb0M4dnZOTWFsbHNyUzJMbmhEbkNuVzdtZ0xIbkFtdUloaWQzemh1RkZKY3pqbzFETVM1T1kyMkktMWRMalR6?oc=5",
+   "published": "2026-12-04T02:30+00:00",
+   "summary": "【2026年12月版】生成AI主要8サービス料金早見表 ―― Gemini 4 Neonなど新モデル登場やプランの整理が加速 Business Insider Japan",
+   "score": 1.232,
+   "coverage": 1
+  },
+  {
+   "id": "c53",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "published": "2026-12-01T23:13+00:00",
+   "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+   "score": 1.202,
+   "coverage": 1
+  },
+  {
+   "id": "c54",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "published": "2026-12-02T21:58+00:00",
+   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+   "score": 1.198,
+   "coverage": 1
+  },
+  {
+   "id": "c55",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+   "published": "2026-12-04T07:00+00:00",
+   "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+   "score": 1.195,
+   "coverage": 1
+  },
+  {
+   "id": "c56",
+   "source": "NVIDIA Blog",
+   "lang": "en",
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "published": "2026-12-01T22:23+00:00",
+   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+   "score": 1.189,
+   "coverage": 1
+  },
+  {
+   "id": "c57",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "published": "2026-12-04T06:00+00:00",
+   "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
+   "score": 1.186,
+   "coverage": 1
+  },
+  {
+   "id": "c58",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5",
+   "published": "2026-12-05T00:32+00:00",
+   "summary": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） Yahoo!ニュース",
+   "score": 1.173,
+   "coverage": 1
+  },
+  {
+   "id": "c59",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 - ビジネス+IT",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5",
+   "published": "2026-12-03T18:41+00:00",
+   "summary": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 ビジネス+IT",
+   "score": 1.157,
+   "coverage": 1
+  },
+  {
+   "id": "c60",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "published": "2026-12-02T19:21+00:00",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "score": 1.137,
    "coverage": 1
   }
  ],
  "log": [
-  "収集の幅 76時間",
-  "OK OpenAI: 8件",
+  "収集の幅 100時間",
+  "OK OpenAI: 13件",
   "OK Google AI Blog: 3件",
-  "OK Google DeepMind: 0件",
+  "OK Google DeepMind: 2件",
   "NG Microsoft AI Blog: HTTPError",
-  "OK NVIDIA Blog: 5件",
-  "OK Hugging Face Blog: 5件",
-  "OK Google News (Anthropic/Claude): 94件",
-  "OK Google News (Meta AI): 66件",
+  "OK NVIDIA Blog: 10件",
+  "OK Hugging Face Blog: 7件",
+  "OK Google News (Anthropic/Claude): 100件",
+  "OK Google News (Meta AI): 87件",
   "OK TechCrunch AI: 20件",
   "OK The Verge AI: 10件",
-  "OK Ars Technica AI: 5件",
+  "OK Ars Technica AI: 6件",
   "NG VentureBeat AI: HTTPError",
-  "OK MIT Technology Review AI: 2件",
-  "NG Hacker News (AI, 100pt+): HTTPError",
+  "OK MIT Technology Review AI: 4件",
+  "OK Hacker News (AI, 100pt+): 20件",
   "OK ITmedia AI+: 20件",
-  "OK Publickey: 4件",
-  "OK Google News (生成AI): 99件",
-  "前回までの原稿：記事URL 0件・見出し 0件",
+  "OK Publickey: 7件",
+  "OK Google News (生成AI): 100件",
+  "前回までに出した記事を除外 8件",
+  "前回までの原稿：記事URL 8件・見出し 7件",
   "候補 60件",
   "試すモデル: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-lite-latest",
   "Gemini OK: gemini-flash-latest"
