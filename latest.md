@@ -1,74 +1,68 @@
 STATUS: OK
-DATE: 2026-12-12
+DATE: 2026-12-13
 WRITER: Gemini (gemini-flash-latest)
 
-# AIニュース 2026-12-12
+# AIニュース 2026-12-13
 
-**今回のひとこと：** 新モデル公開や、実務向けAIエージェントの提供開始が活発化しています。
+**今回のひとこと：** 安全性懸念による開発延期や低コスト化、実務への組み込みが進んだ数日でした。
 
-## 1. OpenAI、旗艦AI「GPT-6.3 Astra」を発表
+## 1. Anthropic、安全性懸念で次期モデルの学習を延期
 
-OpenAIは最新の最上位モデル「GPT-6.3 Astra」を発表しました。動画や音声の直接理解に対応し、前世代と同じ料金枠内で約3倍利用できるほか、1日以上自律稼働するモードも備えています。
+AnthropicはAI研究開発の自動化に伴うリスク評価を引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表しました。あわせてAIが後継AIを作ることで、2028年末までに能力が急加速するとの予測論文も公開しています。
 
-**仕事との関係：** 長時間の作業や、動画や音声を交えた業務指示がより効率化しそうです。
+**仕事との関係：** 最先端モデルの進化ペースや安全基準が見直されることで、今後のAI機能の導入計画に影響を与えるかもしれません。
 
-- 出典：OpenAI「Introducing GPT‑6.3 Astra」 https://openai.com/index/introducing-gpt-6-3-astra
-- 出典：ITmedia AI+「OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える」 https://www.itmedia.co.jp/news/article/2612/12/2000003979/
-- 出典：The Verge AI「OpenAI says GPT-6.3 Astra now natively understands video and audio」 https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+- 出典：Google News (Anthropic/Claude)「Citing safety concerns, Anthropic delays its next Claude model - Mashable」 https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5
+- 出典：ITmedia AI+「Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開」 https://www.itmedia.co.jp/news/article/2612/13/2000003981/
 
-## 2. Anthropic、常時稼働AI「Claude Duet」を一般公開
+## 2. MSのコーディングAI、競合匹敵の性能でコスト10分1
 
-Anthropicは常時稼働型AIエージェント「Claude Duet」のプレビューを終了し、順番待ちを撤廃しました。日本を含む150以上の国と地域で有料プラン向けに提供が始まっており、ユーザーへの確認頻度を約3分の1に減らしています。
+調査会社の報告によると、マイクロソフトの「MAI Code 2.1」はコーディング性能で「GPT-6.2 Astra」並みに達しました。同等水準の性能を維持しながら、利用コストを約10分の1に抑えられるとされています。
 
-**仕事との関係：** AIにバックグラウンドで自律的に業務を進めてもらう使い方が広がりそうです。
+**仕事との関係：** 開発業務やプログラミング作業の自動化にかかるコストが下がり、手軽に導入しやすくなりそうです。
 
-- 出典：ITmedia AI+「Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に」 https://www.itmedia.co.jp/news/article/2612/11/2000003939/
-- 出典：Google News (Anthropic/Claude)「Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar」 https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5
-- 出典：Google News (Anthropic/Claude)「Anthropic Drops the Waitlist for Claude Duet AI Agent and Expands Access to Over 150 Countries - Android Headlines」 https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVlGMnVabm8wTVpXV2pCN0diUzAzeUJUVUpLUnJGd2VYOE5TVmlBbFJQb3ItR0p4WkI2dmU2QWIybFFEUzZDVDN0al9vS1QxM25WQ2ZPRWg3bm9TcXRJM3lGMW96aVp4U09pSTFDWTVXdE52N3Y0TDVfT0oyZU9OTzVRQ3JIcEdWRWEyaDNmZGhUX0dlOGVvZHZmbk4?oc=5
-- 出典：Google News (Anthropic/Claude)「Anthropic’s Claude Duet Leaves Preview As AI Work Agent Expands - Dataconomy」 https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDFmT1hraWc0d2F5Y2pnckdFWDB3X3padkR1VlZsSGlOUzNtODl3cFpsU2tOQVkxM1RwY3lzZDJkV2s0X0ROUU5MU1ZPLVRMczVnYmpGS2VQTy1jSnU5eW1KM3N5Tzk4YlBmLXA3NlFmd0dSYlh0c3hUVkhKNXNxTlJmT0F4UU95bmgwMnpQQnVmazg?oc=5
+- 出典：ITmedia AI+「MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1」 https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/
 
-## 3. Google、文字起こし特化AI「Gemini Transcribe」発表
+## 3. OpenAI、ChatGPTの電力消費「テレビ15秒分」と公表
 
-Googleは音声の文字起こしに特化した「Gemini Transcribe 1」と、リアルタイム対応版を発表しました。精度向上と低価格化を実現しており、GeminiアプリやYouTubeの自動字幕などに順次導入されます。
+OpenAIは、ChatGPTやCodexの利用に伴う環境負荷データを自ら算出して公表しました。1回の質問につき中央値で0.33ワット時（テレビ約15秒分）の電力を消費し、水消費量はゴマ1粒大としています。
 
-**仕事との関係：** 会議の録音や動画からの文字起こし作業の精度向上が期待できそうです。
+**仕事との関係：** 業務でAIを日常的に使う企業にとって、環境負荷やサステナビリティの観点から利用を説明しやすくなりそうです。
 
-- 出典：ITmedia AI+「Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に」 https://www.itmedia.co.jp/news/article/2612/11/2000003953/
-- 出典：The Verge AI「Google’s new Gemini transcription models are built right into the app」 https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+- 出典：The Verge AI「OpenAI’s new water and power numbers are missing the big picture」 https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+- 出典：ITmedia AI+「ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出」 https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/
 
-## 4. Google Cloud、業務向けAIエージェントを世界提供
+## 4. ChromeのGemini、保存したAIスキルの自動適用に対応
 
-Google Cloudは「Geminiエージェント」を日本を含む世界で提供開始しました。最新モデルへの最適化や特化型AIの利用に加え、Microsoftの認証機能との連携など企業向け管理機能を備えています。
+ブラウザ「Chrome」内のGeminiで、保存したAIスキルが自動適用できるようになりました。チャット上でスキルを作成できるほか、指示文と合わせて参照ファイルを添付することも可能です。
 
-**仕事との関係：** 社内システムと連携した本格的な業務自動化を導入しやすくなりそうです。
+**仕事との関係：** ブラウザでの調べ物や定型作業の自動化が進み、日々のデスクワークの時短につながるかもしれません。
 
-- 出典：ITmedia AI+「もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？」 https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html
+- 出典：TechCrunch AI「Gemini in Chrome can now automatically apply saved AI skills」 https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
 
-## 5. Google、AI判定ツールで業界規格C2PAに対応
+## 5. Google、Gemini Notebookの誤情報を93％削減
 
-Googleは透かし検出ツール「SynthID Detector」を更新し、業界規格であるC2PAメタデータの判定に対応しました。AIで作成または編集されたメディアの識別精度を高め、開発者向けに検証用APIも提供します。
+Googleは「Gemini Notebook」のモデルを改良し、回答速度と精度の向上を発表しました。AIが誤った回答を出力するハルシネーションが93％少なくなると説明しています。
 
-**仕事との関係：** 業務で扱う画像やコンテンツがAI生成物かどうかを判別しやすくなりそうです。
+**仕事との関係：** 社内リサーチや文書作成の際に、AIが提示する情報の確認作業を効率化できる可能性があります。
 
-- 出典：Google AI Blog「New updates to SynthID Detector」 https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
-- 出典：The Verge AI「Google’s SynthID Detector is checking for C2PA metadata now」 https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+- 出典：Ars Technica AI「Gemini Notebook upgrade promises 93% fewer hallucinations」 https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
 
-## 6. Appleの画面端末、ChatGPTなど外部AIに対応
+## 6. Mozilla、AIを活用しFirefoxのバグ146件を発見
 
-Appleはスマートディスプレイ「HomeView」の大型アップデートを配信しました。端末上でChatGPTやClaude、Geminiといった他社製の音声対話AIを利用できるようになります。
+Mozillaは「GPT-6 Cyber」を使った約3週間のテストで、ブラウザ「Firefox」のバグを146件発見したと発表しました。検出された問題は人間のエンジニアが確認した上で修正されます。
 
-**仕事との関係：** 据え置き端末を通じて主要な対話AIを手軽に利用できるようになりそうです。
+**仕事との関係：** 自社システムの品質点検やセキュリティ対策において、AIを使った検査の導入が進むきっかけになりそうです。
 
-- 出典：The Verge AI「The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude」 https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+- 出典：OpenAI「How Mozilla used GPT-6 Cyber to find 146 Firefox bugs」 https://openai.com/business/customer-stories/mozilla-firefox-security
 
-## 7. NVIDIA、密輸対策でAIシステムの所有権保持へ
+## 7. アリババ、最長45秒の動画を生成できる新AI公開
 
-NVIDIAのジェンスン・フアンCEOは、半導体の密輸や不正転売への対策として新たな方針を発表しました。地域のクラウド事業者に供給するAIコンピューターシステムの所有権を同社が自社で保持し続けます。
+アリババは、1回の指示で最長45秒の動画を生成できるAI「HappyWan」を公開しました。長尺の動画生成に対応することで、コンテンツ制作などへの活用が見込まれます。
 
-**仕事との関係：** クラウド事業者の基盤提供体制や半導体の調達環境に影響を与える可能性があります。
+**仕事との関係：** プレゼン資料や社内広報用の動画素材を、専門知識がなくても短時間で作成できるようになるかもしれません。
 
-- 出典：The Verge AI「Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling」 https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-- 出典：TechCrunch AI「Here is Jensen Huang’s plan to stop Nvidia chip diversion」 https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+- 出典：Google News (生成AI)「Alibaba、1回で最長45秒の動画を生成するAI「HappyWan」を公開（ビジネス＋IT） - Yahoo!ニュース」 https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbTVka01KX09jLVgtNFY5dldSYXpfclQwd0xuaWlHU2RiSVdYdm1ybUp2a2oxNnIzQ1ZoVXpOTU5iTEEzZ05RdXNtMVN0VjVLVTFfSVVubGIzQ25EVHZiQjc4ZEJXMWlOdGs2Wjk1M3c1VXUxY2VlWmZoVmJqSG8?oc=5
 
 ---
 ※この原稿はAI（Gemini）が各社の発表・報道をもとに要約したものです。内容の正確さは出典でご確認ください。

@@ -1,132 +1,102 @@
 {
  "status": "OK",
- "date": "2026-12-12",
- "generated_at": "2026-12-12T09:35:52+00:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-12T23:44:25+00:00",
  "reason": "",
  "result": {
-  "lead": "新モデル公開や、実務向けAIエージェントの提供開始が活発化しています。",
+  "lead": "安全性懸念による開発延期や低コスト化、実務への組み込みが進んだ数日でした。",
   "items": [
    {
-    "headline": "OpenAI、旗艦AI「GPT-6.3 Astra」を発表",
-    "body": "OpenAIは最新の最上位モデル「GPT-6.3 Astra」を発表しました。動画や音声の直接理解に対応し、前世代と同じ料金枠内で約3倍利用できるほか、1日以上自律稼働するモードも備えています。",
-    "why": "長時間の作業や、動画や音声を交えた業務指示がより効率化しそうです。",
+    "headline": "Anthropic、安全性懸念で次期モデルの学習を延期",
+    "body": "AnthropicはAI研究開発の自動化に伴うリスク評価を引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表しました。あわせてAIが後継AIを作ることで、2028年末までに能力が急加速するとの予測論文も公開しています。",
+    "why": "最先端モデルの進化ペースや安全基準が見直されることで、今後のAI機能の導入計画に影響を与えるかもしれません。",
+    "sources": [
+     {
+      "name": "Google News (Anthropic/Claude)",
+      "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+     },
+     {
+      "name": "ITmedia AI+",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+     }
+    ]
+   },
+   {
+    "headline": "MSのコーディングAI、競合匹敵の性能でコスト10分1",
+    "body": "調査会社の報告によると、マイクロソフトの「MAI Code 2.1」はコーディング性能で「GPT-6.2 Astra」並みに達しました。同等水準の性能を維持しながら、利用コストを約10分の1に抑えられるとされています。",
+    "why": "開発業務やプログラミング作業の自動化にかかるコストが下がり、手軽に導入しやすくなりそうです。",
+    "sources": [
+     {
+      "name": "ITmedia AI+",
+      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+     }
+    ]
+   },
+   {
+    "headline": "OpenAI、ChatGPTの電力消費「テレビ15秒分」と公表",
+    "body": "OpenAIは、ChatGPTやCodexの利用に伴う環境負荷データを自ら算出して公表しました。1回の質問につき中央値で0.33ワット時（テレビ約15秒分）の電力を消費し、水消費量はゴマ1粒大としています。",
+    "why": "業務でAIを日常的に使う企業にとって、環境負荷やサステナビリティの観点から利用を説明しやすくなりそうです。",
+    "sources": [
+     {
+      "name": "The Verge AI",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+     },
+     {
+      "name": "ITmedia AI+",
+      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/"
+     }
+    ]
+   },
+   {
+    "headline": "ChromeのGemini、保存したAIスキルの自動適用に対応",
+    "body": "ブラウザ「Chrome」内のGeminiで、保存したAIスキルが自動適用できるようになりました。チャット上でスキルを作成できるほか、指示文と合わせて参照ファイルを添付することも可能です。",
+    "why": "ブラウザでの調べ物や定型作業の自動化が進み、日々のデスクワークの時短につながるかもしれません。",
+    "sources": [
+     {
+      "name": "TechCrunch AI",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+     }
+    ]
+   },
+   {
+    "headline": "Google、Gemini Notebookの誤情報を93％削減",
+    "body": "Googleは「Gemini Notebook」のモデルを改良し、回答速度と精度の向上を発表しました。AIが誤った回答を出力するハルシネーションが93％少なくなると説明しています。",
+    "why": "社内リサーチや文書作成の際に、AIが提示する情報の確認作業を効率化できる可能性があります。",
+    "sources": [
+     {
+      "name": "Ars Technica AI",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+     }
+    ]
+   },
+   {
+    "headline": "Mozilla、AIを活用しFirefoxのバグ146件を発見",
+    "body": "Mozillaは「GPT-6 Cyber」を使った約3週間のテストで、ブラウザ「Firefox」のバグを146件発見したと発表しました。検出された問題は人間のエンジニアが確認した上で修正されます。",
+    "why": "自社システムの品質点検やセキュリティ対策において、AIを使った検査の導入が進むきっかけになりそうです。",
     "sources": [
      {
       "name": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-     },
-     {
-      "name": "ITmedia AI+",
-      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
-     },
-     {
-      "name": "The Verge AI",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
      }
     ]
    },
    {
-    "headline": "Anthropic、常時稼働AI「Claude Duet」を一般公開",
-    "body": "Anthropicは常時稼働型AIエージェント「Claude Duet」のプレビューを終了し、順番待ちを撤廃しました。日本を含む150以上の国と地域で有料プラン向けに提供が始まっており、ユーザーへの確認頻度を約3分の1に減らしています。",
-    "why": "AIにバックグラウンドで自律的に業務を進めてもらう使い方が広がりそうです。",
+    "headline": "アリババ、最長45秒の動画を生成できる新AI公開",
+    "body": "アリババは、1回の指示で最長45秒の動画を生成できるAI「HappyWan」を公開しました。長尺の動画生成に対応することで、コンテンツ制作などへの活用が見込まれます。",
+    "why": "プレゼン資料や社内広報用の動画素材を、専門知識がなくても短時間で作成できるようになるかもしれません。",
     "sources": [
      {
-      "name": "ITmedia AI+",
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
-     },
-     {
-      "name": "Google News (Anthropic/Claude)",
-      "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5"
-     },
-     {
-      "name": "Google News (Anthropic/Claude)",
-      "title": "Anthropic Drops the Waitlist for Claude Duet AI Agent and Expands Access to Over 150 Countries - Android Headlines",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVlGMnVabm8wTVpXV2pCN0diUzAzeUJUVUpLUnJGd2VYOE5TVmlBbFJQb3ItR0p4WkI2dmU2QWIybFFEUzZDVDN0al9vS1QxM25WQ2ZPRWg3bm9TcXRJM3lGMW96aVp4U09pSTFDWTVXdE52N3Y0TDVfT0oyZU9OTzVRQ3JIcEdWRWEyaDNmZGhUX0dlOGVvZHZmbk4?oc=5"
-     },
-     {
-      "name": "Google News (Anthropic/Claude)",
-      "title": "Anthropic’s Claude Duet Leaves Preview As AI Work Agent Expands - Dataconomy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDFmT1hraWc0d2F5Y2pnckdFWDB3X3padkR1VlZsSGlOUzNtODl3cFpsU2tOQVkxM1RwY3lzZDJkV2s0X0ROUU5MU1ZPLVRMczVnYmpGS2VQTy1jSnU5eW1KM3N5Tzk4YlBmLXA3NlFmd0dSYlh0c3hUVkhKNXNxTlJmT0F4UU95bmgwMnpQQnVmazg?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Google、文字起こし特化AI「Gemini Transcribe」発表",
-    "body": "Googleは音声の文字起こしに特化した「Gemini Transcribe 1」と、リアルタイム対応版を発表しました。精度向上と低価格化を実現しており、GeminiアプリやYouTubeの自動字幕などに順次導入されます。",
-    "why": "会議の録音や動画からの文字起こし作業の精度向上が期待できそうです。",
-    "sources": [
-     {
-      "name": "ITmedia AI+",
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
-     },
-     {
-      "name": "The Verge AI",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-     }
-    ]
-   },
-   {
-    "headline": "Google Cloud、業務向けAIエージェントを世界提供",
-    "body": "Google Cloudは「Geminiエージェント」を日本を含む世界で提供開始しました。最新モデルへの最適化や特化型AIの利用に加え、Microsoftの認証機能との連携など企業向け管理機能を備えています。",
-    "why": "社内システムと連携した本格的な業務自動化を導入しやすくなりそうです。",
-    "sources": [
-     {
-      "name": "ITmedia AI+",
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
-     }
-    ]
-   },
-   {
-    "headline": "Google、AI判定ツールで業界規格C2PAに対応",
-    "body": "Googleは透かし検出ツール「SynthID Detector」を更新し、業界規格であるC2PAメタデータの判定に対応しました。AIで作成または編集されたメディアの識別精度を高め、開発者向けに検証用APIも提供します。",
-    "why": "業務で扱う画像やコンテンツがAI生成物かどうかを判別しやすくなりそうです。",
-    "sources": [
-     {
-      "name": "Google AI Blog",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-     },
-     {
-      "name": "The Verge AI",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-     }
-    ]
-   },
-   {
-    "headline": "Appleの画面端末、ChatGPTなど外部AIに対応",
-    "body": "Appleはスマートディスプレイ「HomeView」の大型アップデートを配信しました。端末上でChatGPTやClaude、Geminiといった他社製の音声対話AIを利用できるようになります。",
-    "why": "据え置き端末を通じて主要な対話AIを手軽に利用できるようになりそうです。",
-    "sources": [
-     {
-      "name": "The Verge AI",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-     }
-    ]
-   },
-   {
-    "headline": "NVIDIA、密輸対策でAIシステムの所有権保持へ",
-    "body": "NVIDIAのジェンスン・フアンCEOは、半導体の密輸や不正転売への対策として新たな方針を発表しました。地域のクラウド事業者に供給するAIコンピューターシステムの所有権を同社が自社で保持し続けます。",
-    "why": "クラウド事業者の基盤提供体制や半導体の調達環境に影響を与える可能性があります。",
-    "sources": [
-     {
-      "name": "The Verge AI",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-     },
-     {
-      "name": "TechCrunch AI",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      "name": "Google News (生成AI)",
+      "title": "Alibaba、1回で最長45秒の動画を生成するAI「HappyWan」を公開（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbTVka01KX09jLVgtNFY5dldSYXpfclQwd0xuaWlHU2RiSVdYdm1ybUp2a2oxNnIzQ1ZoVXpOTU5iTEEzZ05RdXNtMVN0VjVLVTFfSVVubGIzQ25EVHZiQjc4ZEJXMWlOdGs2Wjk1M3c1VXUxY2VlWmZoVmJqSG8?oc=5"
      }
     ]
    }
@@ -136,123 +106,123 @@
  "candidates": [
   {
    "id": "c01",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published": "2026-12-11T19:00+00:00",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "score": 4.247,
-   "coverage": 1
-  },
-  {
-   "id": "c02",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services - Amazon Web Services (AWS)",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
    "published": "2026-12-11T16:12+00:00",
    "summary": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Amazon Web Services Amazon Web Services (AWS)",
-   "score": 3.278,
+   "score": 3.081,
+   "coverage": 1
+  },
+  {
+   "id": "c02",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+   "published": "2026-12-12T13:51+00:00",
+   "summary": "Citing safety concerns, Anthropic delays its next Claude model Mashable",
+   "score": 3.01,
    "coverage": 1
   },
   {
    "id": "c03",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Urgently Halted Model 7: Claude Forced to Revert After Full Memory Deletion – I’m Absolutely Furious - 36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrUEpHQVplX25LdDAzV0tzdDVFbDdOVHMxUVZoUktfVkI2cHVrZW1Vd2xaWXpSdzZ6ZTBMRk1aX201cGNUS3VncmNvZ1M5Y0J3aldr?oc=5",
-   "published": "2026-12-12T09:24+00:00",
-   "summary": "Anthropic Urgently Halted Model 7: Claude Forced to Revert After Full Memory Deletion – I’m Absolutely Furious 36Kr",
-   "score": 3.195,
+   "title": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlVBcVpRMEJnVlpyampEUzFDblk0OTRZWWxGYlh5Q1l1SVBuZk8tMjh2QmV3Rm9YUEU4UG8ySjJvUFVNbkpsMTNwR0lQd0tSemMtNmhFblNYVXNYeXE1MTV3YklsblNTLWdfenFuVHFWOThFN2w3aFd5emIzUVctSURJeHNyZm9BWGxfSnZBSkJUWk1VSXR6OUZhUWxsaXJyb0pCaGgxb0NvVUU5M2hKaGNvN2E0a1psX0JKam5reGNwQTV6YzNaWloycGQ4MWVCQnlEd0VZc1hVT0tqaUhHbDlDd0JmRms?oc=5",
+   "published": "2026-12-11T10:00+00:00",
+   "summary": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts Tech Times",
+   "score": 2.94,
    "coverage": 1
   },
   {
    "id": "c04",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlVBcVpRMEJnVlpyampEUzFDblk0OTRZWWxGYlh5Q1l1SVBuZk8tMjh2QmV3Rm9YUEU4UG8ySjJvUFVNbkpsMTNwR0lQd0tSemMtNmhFblNYVXNYeXE1MTV3YklsblNTLWdfenFuVHFWOThFN2w3aFd5emIzUVctSURJeHNyZm9BWGxfSnZBSkJUWk1VSXR6OUZhUWxsaXJyb0pCaGgxb0NvVUU5M2hKaGNvN2E0a1psX0JKam5reGNwQTV6YzNaWloycGQ4MWVCQnlEd0VZc1hVT0tqaUhHbDlDd0JmRms?oc=5",
-   "published": "2026-12-11T10:00+00:00",
-   "summary": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts Tech Times",
-   "score": 3.093,
+   "title": "Anthropic Urgently Halted Model 7: Claude Forced to Revert After Full Memory Deletion – I’m Absolutely Furious - 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrUEpHQVplX25LdDAzV0tzdDVFbDdOVHMxUVZoUktfVkI2cHVrZW1Vd2xaWXpSdzZ6ZTBMRk1aX201cGNUS3VncmNvZ1M5Y0J3aldr?oc=5",
+   "published": "2026-12-12T09:24+00:00",
+   "summary": "Anthropic Urgently Halted Model 7: Claude Forced to Revert After Full Memory Deletion – I’m Absolutely Furious 36Kr",
+   "score": 2.925,
    "coverage": 1
   },
   {
    "id": "c05",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic Launches Claude Explore to Discover Artifacts - Brief IA",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdzFqQzIwb0hSVnk2bzhIa1hfaE1kWFNpR3IxbHdmMUZHUnZhaG1qdmlqTU5OQk01aEJYeE9QM0ZWVXB5aUJpQVMybzBRcXR4aGJDaWN1b04wVmNFSTk1bDF1ZnFEN1BxTzNxVjdSQVVKdnhsY2haSEFKSnVUbHRwOXY2OUZNbWFwQzgzcktTZFFFZ3B2MnJzWA?oc=5",
-   "published": "2026-12-11T21:11+00:00",
-   "summary": "Anthropic Launches Claude Explore to Discover Artifacts Brief IA",
-   "score": 2.886,
-   "coverage": 1
-  },
-  {
-   "id": "c06",
    "source": "OpenAI",
    "lang": "en",
    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "published": "2026-12-11T00:00+00:00",
    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "score": 2.866,
+   "score": 2.783,
+   "coverage": 1
+  },
+  {
+   "id": "c06",
+   "source": "Google News (Anthropic/Claude)",
+   "lang": "en",
+   "title": "Anthropic's $200 Claude Ultra plan lists 10x Pro usage, not 20x - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1AydzVJZFVVbm80WjJSLU45MFRaYzNXejktMWxjS2tVX3lkWVlrQThIU2Y1QlM1UDdqekhhYWNxNVJhcC03eHF5M2JuQTBQNTEzRnFPRE44UmxOSHRTRmRqTXpsSnFmZ2dlY3lreGNyQU1WM1NzRnpEWUE3cFNDN2ItQ3VVazlT?oc=5",
+   "published": "2026-12-12T22:17+00:00",
+   "summary": "Anthropic's $200 Claude Ultra plan lists 10x Pro usage, not 20x MLQ.ai",
+   "score": 2.577,
    "coverage": 1
   },
   {
    "id": "c07",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "AWS Runs Claude’s Agent Loop in Amazon Bedrock Preview - The Defiant",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1VIelY5WWc2cXNnTkpRVGhrbkt5bGk2RzExdEJrVERQR01ubzdyc3U0NGk1S1E2dGVSYy1GOFdBVWdlU3BtTEgtOWlqVjhxeDItRTZEMk14a3BPazNNS3U5b0xYMExHQWQwam1pdVlnQ0laYWV0YzBiWHM1RVFuOTEtS1BTZ0pRWDFIVHEzNDctZw?oc=5",
-   "published": "2026-12-11T17:31+00:00",
-   "summary": "AWS Runs Claude’s Agent Loop in Amazon Bedrock Preview The Defiant",
-   "score": 2.794,
+   "title": "OpenAI drops 12 math proofs five days after Anthropic researcher's Claude-assisted claims - RuntimeWire",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMy13a0RhckVqLVN3cXk1SWJrWm91S3FvY0lXR291cFRWQnI4eHJrR1VEZ1Y3TWQtWkpNbnItQ0NqNkw2OElNV1IzZGY0Z1U1bUFrZFhaa3lDOG9uQVJsVF9MUUdfLXA3RnFYSk1SX05fZTMtRFZ0SlN0WTFoRzBwZG1ITGNJWVkya0ZLRDBLSkY5d2pyOW5Pb2pxMVdiWnNCV3dRQU13?oc=5",
+   "published": "2026-12-12T19:06+00:00",
+   "summary": "OpenAI drops 12 math proofs five days after Anthropic researcher's Claude-assisted claims RuntimeWire",
+   "score": 2.528,
    "coverage": 1
   },
   {
    "id": "c08",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
-   "published": "2026-12-11T17:24+00:00",
-   "summary": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app TechRadar",
-   "score": 2.791,
+   "title": "My Bet on Claude Sonnet 5.6 and Opus 5.6 Before Anyone Has Seen Them - Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0ZiQnBGTktucEJzem9zb3R0UmtfTWZYNEM1elJFT0NLNkFNM2RSVDZkZnFUTFhGTjlmVzRLTm4tcExlTUxXSlJ1WUcxX1MyaEJVa3JFa3V6Q2RhbUZVR0JwSUlWM1RkU0dPa0hJRDVWZjFocUlxa0xXSkZXMXpkNTBlbXJIZE1sYnVsU1Zlc01KUkZoT2NyM01n?oc=5",
+   "published": "2026-12-12T18:50+00:00",
+   "summary": "My Bet on Claude Sonnet 5.6 and Opus 5.6 Before Anyone Has Seen Them Startup Fortune",
+   "score": 2.523,
    "coverage": 1
   },
   {
    "id": "c09",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic Drops the Waitlist for Claude Duet AI Agent and Expands Access to Over 150 Countries - Android Headlines",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVlGMnVabm8wTVpXV2pCN0diUzAzeUJUVUpLUnJGd2VYOE5TVmlBbFJQb3ItR0p4WkI2dmU2QWIybFFEUzZDVDN0al9vS1QxM25WQ2ZPRWg3bm9TcXRJM3lGMW96aVp4U09pSTFDWTVXdE52N3Y0TDVfT0oyZU9OTzVRQ3JIcEdWRWEyaDNmZGhUX0dlOGVvZHZmbk4?oc=5",
-   "published": "2026-12-11T14:37+00:00",
-   "summary": "Anthropic Drops the Waitlist for Claude Duet AI Agent and Expands Access to Over 150 Countries Android Headlines",
-   "score": 2.721,
-   "coverage": 1
-  },
-  {
-   "id": "c10",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic’s Claude Duet Leaves Preview As AI Work Agent Expands - Dataconomy",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDFmT1hraWc0d2F5Y2pnckdFWDB3X3padkR1VlZsSGlOUzNtODl3cFpsU2tOQVkxM1RwY3lzZDJkV2s0X0ROUU5MU1ZPLVRMczVnYmpGS2VQTy1jSnU5eW1KM3N5Tzk4YlBmLXA3NlFmd0dSYlh0c3hUVkhKNXNxTlJmT0F4UU95bmgwMnpQQnVmazg?oc=5",
-   "published": "2026-12-11T11:42+00:00",
-   "summary": "Anthropic’s Claude Duet Leaves Preview As AI Work Agent Expands Dataconomy",
-   "score": 2.647,
-   "coverage": 1
-  },
-  {
-   "id": "c11",
    "source": "Google DeepMind",
    "lang": "en",
    "title": "Easing power grid congestion",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "published": "2026-12-11T14:59+00:00",
    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "score": 2.559,
+   "score": 2.411,
+   "coverage": 1
+  },
+  {
+   "id": "c10",
+   "source": "Google AI Blog",
+   "lang": "en",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published": "2026-12-09T22:30+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "score": 2.186,
+   "coverage": 1
+  },
+  {
+   "id": "c11",
+   "source": "OpenAI",
+   "lang": "en",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "score": 2.081,
    "coverage": 1
   },
   {
@@ -263,558 +233,559 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ2tKdV9JVVp1SzM2UHVZTXFfb2FQTUhVc0pZdnFUdW5HdV9xeGg3Sng0eGF3NUp1b2R5cEgyeTlSUDFnX2RMaW0xbjJpQlpvcUJsWXJlVnpNb2wzdFEtdDg0NEs3TDc1NUNRWFV0eFlVWTRHTHpvcEIzOGtMVlFCdzJranc0TDVOaHJmMWl4dlQxSmxZY0JPSDZfVkRob0lMdW5QR3JMZ1UxR0NROHVzeUY2emtOeGpzSnZ0RDcyOHNkRXhVdklGZUF2eU9ETlJqN0U4MTA3cw?oc=5",
    "published": "2026-12-12T00:04+00:00",
    "summary": "JeffyG Qwen4-35B-A3B llama.cpp agent speed ServeTheHome",
-   "score": 2.22,
+   "score": 2.059,
    "coverage": 1
   },
   {
    "id": "c13",
-   "source": "Google AI Blog",
-   "lang": "en",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "published": "2026-12-09T22:30+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "score": 2.08,
-   "coverage": 1
-  },
-  {
-   "id": "c14",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Millionhare and Whitethorn Release Wish Upon A Llama for PC and Mac With Steam Discount - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15SFQyMWdoRGoteGpyd01kandHMVZyMzB0bjlrWWdOampPVDN4ZFVsRWxxb09HSVdYNWtkVTJhSTM0endoNFNMcXpwWDc3QUlxRUgyeFRDU3ZzTGpOTDFrYXVaMUdHMlBWdmNQWUVZYlloRmpMbjdST1kzeDk?oc=5",
-   "published": "2026-12-11T16:14+00:00",
-   "summary": "Millionhare and Whitethorn Release Wish Upon A Llama for PC and Mac With Steam Discount Wisevoter",
-   "score": 2.071,
-   "coverage": 1
-  },
-  {
-   "id": "c15",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Wish Upon A Llama Released - GameSpace.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yVWhLUjNRbkpjbmt2Z1diWkpjS3FhN0VRZE10bEVpZUUwQXgxYmR3OF9TVzBKRGtkM184RUNKQ1hGYU1HNmN0ZFdVa2xMd01STTdmOHN5RlczLUxpUWZIZUF0bkNVWmZraFlyN2VLVlVqWDlvMHc?oc=5",
-   "published": "2026-12-11T15:30+00:00",
-   "summary": "Wish Upon A Llama Released GameSpace.com",
-   "score": 2.057,
-   "coverage": 1
-  },
-  {
-   "id": "c16",
    "source": "Google DeepMind",
    "lang": "en",
    "title": "Accurate, robust transcription for real-world audio",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "published": "2026-12-10T17:06+00:00",
    "summary": "",
-   "score": 2.041,
+   "score": 2.017,
    "coverage": 1
   },
   {
-   "id": "c17",
-   "source": "Google AI Blog",
-   "lang": "en",
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "published": "2026-12-10T17:00+00:00",
-   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "score": 2.038,
-   "coverage": 1
-  },
-  {
-   "id": "c18",
+   "id": "c14",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "Playground is expanding to more countries and languages around the world.",
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "published": "2026-12-10T17:00+00:00",
    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-   "score": 2.038,
+   "score": 2.015,
    "coverage": 1
   },
   {
-   "id": "c19",
+   "id": "c15",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "Search Live adds new visual responses for your voice conversations.",
    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
    "published": "2026-12-10T17:00+00:00",
    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "score": 2.038,
+   "score": 2.015,
    "coverage": 1
   },
   {
-   "id": "c20",
+   "id": "c16",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "Our work with the Farm Bureau to support U.S. farmers",
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
    "published": "2026-12-10T16:00+00:00",
    "summary": "A barn in a grass field",
-   "score": 2.015,
+   "score": 1.997,
    "coverage": 1
   },
   {
-   "id": "c21",
+   "id": "c17",
    "source": "OpenAI",
    "lang": "en",
    "title": "Investing in San Francisco",
    "url": "https://openai.com/index/investing-in-san-francisco-housing",
    "published": "2026-12-10T15:00+00:00",
    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "score": 1.991,
+   "score": 1.979,
    "coverage": 1
   },
   {
-   "id": "c22",
+   "id": "c18",
    "source": "OpenAI",
    "lang": "en",
    "title": "Honoring human rights defenders",
    "url": "https://openai.com/index/honoring-human-rights-defenders",
    "published": "2026-12-10T14:00+00:00",
    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-   "score": 1.967,
+   "score": 1.961,
    "coverage": 1
   },
   {
-   "id": "c23",
+   "id": "c19",
    "source": "Google DeepMind",
    "lang": "en",
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "published": "2026-12-10T13:59+00:00",
    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-   "score": 1.967,
+   "score": 1.96,
    "coverage": 1
   },
   {
-   "id": "c24",
-   "source": "OpenAI",
+   "id": "c20",
+   "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published": "2026-12-09T18:00+00:00",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "score": 1.942,
+   "title": "Millionhare and Whitethorn Release Wish Upon A Llama for PC and Mac With Steam Discount - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15SFQyMWdoRGoteGpyd01kandHMVZyMzB0bjlrWWdOampPVDN4ZFVsRWxxb09HSVdYNWtkVTJhSTM0endoNFNMcXpwWDc3QUlxRUgyeFRDU3ZzTGpOTDFrYXVaMUdHMlBWdmNQWUVZYlloRmpMbjdST1kzeDk?oc=5",
+   "published": "2026-12-11T16:14+00:00",
+   "summary": "Millionhare and Whitethorn Release Wish Upon A Llama for PC and Mac With Steam Discount Wisevoter",
+   "score": 1.946,
    "coverage": 1
   },
   {
-   "id": "c25",
+   "id": "c21",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-   "published": "2026-12-11T09:00+00:00",
-   "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
-   "score": 1.934,
+   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "published": "2026-12-12T22:57+00:00",
+   "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+   "score": 1.941,
    "coverage": 1
   },
   {
-   "id": "c26",
+   "id": "c22",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Wish Upon A Llama Released - GameSpace.com",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yVWhLUjNRbkpjbmt2Z1diWkpjS3FhN0VRZE10bEVpZUUwQXgxYmR3OF9TVzBKRGtkM184RUNKQ1hGYU1HNmN0ZFdVa2xMd01STTdmOHN5RlczLUxpUWZIZUF0bkNVWmZraFlyN2VLVlVqWDlvMHc?oc=5",
+   "published": "2026-12-11T15:30+00:00",
+   "summary": "Wish Upon A Llama Released GameSpace.com",
+   "score": 1.936,
+   "coverage": 1
+  },
+  {
+   "id": "c23",
    "source": "OpenAI",
    "lang": "en",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
    "published": "2026-12-10T12:00+00:00",
    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-   "score": 1.92,
+   "score": 1.925,
    "coverage": 1
   },
   {
-   "id": "c27",
+   "id": "c24",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Meta’s AI Agent Muse Tops the App Charts Across Europe - www.trendingtopics.eu",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EUEc2RmFQS24yVUNycW1MSjA3WC1zS2MycGxXZzZuTFd2MUw3LVl6TWRVLVQ3NFFveHdUd2p2Q3hlOXdibkdNeEc3MTQtQWRjZ2cyZjkyMEpVTEE1VDl1NGd1TUZoTGtfTEE?oc=5",
-   "published": "2026-12-12T05:43+00:00",
-   "summary": "Meta’s AI Agent Muse Tops the App Charts Across Europe www.trendingtopics.eu",
-   "score": 1.89,
+   "title": "Meta AI assistant Muse triggers fears after multiple accounts hijacked in Taiwan following Asia-Pacific launch - Dimsum Daily",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWdDUnlPMFQzX1dLRXFGSEduN3RYa2FCNVZzTW1MSnFwbVV3dnhyOXBmWWY5VU5aUDZRYlpEdG5WWVVyREthQTJNTC00ZFJkQW5oS2pVUHpSUGhILUVtVFBoMzdubjdUelNoczRaRGdqc3k5UFNiYzhQZE1vUTFVMVBEcngxWU1DREp3ZC1kbjJpVlFpYmdEbklJUl8wXzliQUhwX3ZKUDdtMGRjdUhnOGw0R1pZN0hMcjVyMzRMWUNlNFdtSHZ1S0ZCRVJLMmF2emZQRQ?oc=5",
+   "published": "2026-12-12T20:40+00:00",
+   "summary": "Meta AI assistant Muse triggers fears after multiple accounts hijacked in Taiwan following Asia-Pacific launch Dimsum Daily",
+   "score": 1.914,
    "coverage": 1
   },
   {
-   "id": "c28",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-   "published": "2026-12-11T03:32+00:00",
-   "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
-   "score": 1.831,
-   "coverage": 1
-  },
-  {
-   "id": "c29",
+   "id": "c25",
    "source": "OpenAI",
    "lang": "en",
    "title": "Reconstructing molecular structures with AI",
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "published": "2026-12-10T08:00+00:00",
    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "score": 1.825,
+   "score": 1.853,
    "coverage": 1
   },
   {
-   "id": "c30",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Lost llama located after long walkabout in backcountry - WyomingNews.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcHJGbkt3Yjlfa0RYZDZOc09CSFY1VVhKNnlMLVVJYmNOdm5CQjY2d1E1Ykc4ODhwc21QMEtKVVJpamFRWGRMOTFLbkNHS3VSTUswMl9XRS1RYUFZVzNlXzA5TkxDRjJPdUxKUVp6a1phMUlzTDhSU3Fxcl91aDJvZ1ZYcjlPUEphLWYwSlJNMkVRSXpSQVNtcmpCWWRMM0JVRmJfMFNHQzVDS2JjR0dMbklkU0hPN3duTUxibFJSUlEyMVpha1NkNDI2d09CMndwV0RhNnhXRkRVY1JvZWV6VHNn?oc=5",
-   "published": "2026-12-12T00:53+00:00",
-   "summary": "Lost llama located after long walkabout in backcountry WyomingNews.com",
-   "score": 1.816,
-   "coverage": 1
-  },
-  {
-   "id": "c31",
+   "id": "c26",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "The Open Data Behind Nemotron Models",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "published": "2026-12-10T19:15+00:00",
    "summary": "",
-   "score": 1.813,
+   "score": 1.781,
    "coverage": 1
   },
   {
-   "id": "c32",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-   "published": "2026-12-12T00:26+00:00",
-   "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
-   "score": 1.809,
-   "coverage": 1
-  },
-  {
-   "id": "c33",
+   "id": "c27",
    "source": "NVIDIA Blog",
    "lang": "en",
    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "published": "2026-12-10T17:00+00:00",
    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-   "score": 1.767,
+   "score": 1.746,
    "coverage": 1
   },
   {
-   "id": "c34",
+   "id": "c28",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Unique gift ideas from Llama Butterfly and Rocket Fizz - KUTV",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0lYVjhyLXpRTDd3a3Bod05TTGZJWGZMazRsQXZaaExhWDJ2M201dU9YUGRkcUN2SzMwRDNtTE1CYy0wVzNnSHdzYm9LM1hHc3d1OEIwZUgxamQ0bE9zU29qTGdVMjNvekpQc3BLZ0M0ZlAwd0h3NmN4cGE3MjhQZkZfNDlncHIzNWxKOFY5QlJfODVva1Z0dk1fekl4X0pwdG9R?oc=5",
-   "published": "2026-12-11T19:23+00:00",
-   "summary": "Unique gift ideas from Llama Butterfly and Rocket Fizz KUTV",
-   "score": 1.731,
+   "title": "Meta’s AI Agent Muse Tops the App Charts Across Europe - www.trendingtopics.eu",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EUEc2RmFQS24yVUNycW1MSjA3WC1zS2MycGxXZzZuTFd2MUw3LVl6TWRVLVQ3NFFveHdUd2p2Q3hlOXdibkdNeEc3MTQtQWRjZ2cyZjkyMEpVTEE1VDl1NGd1TUZoTGtfTEE?oc=5",
+   "published": "2026-12-12T05:43+00:00",
+   "summary": "Meta’s AI Agent Muse Tops the App Charts Across Europe www.trendingtopics.eu",
+   "score": 1.739,
    "coverage": 1
   },
   {
-   "id": "c35",
-   "source": "The Verge AI",
+   "id": "c29",
+   "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "published": "2026-12-11T19:00+00:00",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-   "score": 1.725,
+   "title": "Lost llama located after long walkabout in backcountry - WyomingNews.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcHJGbkt3Yjlfa0RYZDZOc09CSFY1VVhKNnlMLVVJYmNOdm5CQjY2d1E1Ykc4ODhwc21QMEtKVVJpamFRWGRMOTFLbkNHS3VSTUswMl9XRS1RYUFZVzNlXzA5TkxDRjJPdUxKUVp6a1phMUlzTDhSU3Fxcl91aDJvZ1ZYcjlPUEphLWYwSlJNMkVRSXpSQVNtcmpCWWRMM0JVRmJfMFNHQzVDS2JjR0dMbklkU0hPN3duTUxibFJSUlEyMVpha1NkNDI2d09CMndwV0RhNnhXRkRVY1JvZWV6VHNn?oc=5",
+   "published": "2026-12-12T00:53+00:00",
+   "summary": "Lost llama located after long walkabout in backcountry WyomingNews.com",
+   "score": 1.683,
    "coverage": 1
   },
   {
-   "id": "c36",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "published": "2026-12-10T21:59+00:00",
-   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-   "score": 1.725,
-   "coverage": 1
-  },
-  {
-   "id": "c37",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "published": "2026-12-10T19:29+00:00",
-   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-   "score": 1.678,
-   "coverage": 1
-  },
-  {
-   "id": "c38",
+   "id": "c30",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "published": "2026-12-10T09:18+00:00",
    "summary": "",
-   "score": 1.609,
+   "score": 1.626,
    "coverage": 1
   },
   {
-   "id": "c39",
+   "id": "c31",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "‘Pickle’ Expands to PC on the Day Meta’s AI Agent Lands in South Korea - Businesskorea",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cXoxWHYwaEpsNXptdDdGZXdsRHRteUZOMng3cUxSdFVoU3pveUxPWE96d2JySUVBazl3ZERvc0g5Z01IQ2gyTlVHZjdBdndqYW1kZWJRQ0NwSFZxRlJGTzdkYnZ1d3FUd05raVVmRHJQLXpx?oc=5",
-   "published": "2026-12-11T08:17+00:00",
-   "summary": "‘Pickle’ Expands to PC on the Day Meta’s AI Agent Lands in South Korea Businesskorea",
-   "score": 1.561,
+   "title": "Unique gift ideas from Llama Butterfly and Rocket Fizz - KUTV",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0lYVjhyLXpRTDd3a3Bod05TTGZJWGZMazRsQXZaaExhWDJ2M201dU9YUGRkcUN2SzMwRDNtTE1CYy0wVzNnSHdzYm9LM1hHc3d1OEIwZUgxamQ0bE9zU29qTGdVMjNvekpQc3BLZ0M0ZlAwd0h3NmN4cGE3MjhQZkZfNDlncHIzNWxKOFY5QlJfODVva1Z0dk1fekl4X0pwdG9R?oc=5",
+   "published": "2026-12-11T19:23+00:00",
+   "summary": "Unique gift ideas from Llama Butterfly and Rocket Fizz KUTV",
+   "score": 1.618,
    "coverage": 1
   },
   {
-   "id": "c40",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "published": "2026-12-11T07:41+00:00",
-   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-   "score": 1.551,
-   "coverage": 1
-  },
-  {
-   "id": "c41",
+   "id": "c32",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "We’re co-designing an AI research assistant for policymakers.",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "published": "2026-12-09T17:00+00:00",
    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-   "score": 1.47,
+   "score": 1.583,
    "coverage": 1
   },
   {
-   "id": "c42",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "published": "2026-12-11T00:00+00:00",
-   "summary": "",
-   "score": 1.47,
-   "coverage": 1
-  },
-  {
-   "id": "c43",
-   "source": "Hugging Face Blog",
-   "lang": "en",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "published": "2026-12-11T00:00+00:00",
-   "summary": "",
-   "score": 1.47,
-   "coverage": 1
-  },
-  {
-   "id": "c44",
+   "id": "c33",
    "source": "OpenAI",
    "lang": "en",
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
    "published": "2026-12-09T16:00+00:00",
    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "score": 1.446,
+   "score": 1.565,
    "coverage": 1
   },
   {
-   "id": "c45",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-   "published": "2026-12-11T00:38+00:00",
-   "summary": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
-   "score": 1.443,
-   "coverage": 1
-  },
-  {
-   "id": "c46",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-   "published": "2026-12-10T23:27+00:00",
-   "summary": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
-   "score": 1.424,
-   "coverage": 1
-  },
-  {
-   "id": "c47",
+   "id": "c34",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "Accelerating Color’s beta development with open models",
    "url": "https://huggingface.co/blog/color-speech",
    "published": "2026-12-10T00:00+00:00",
    "summary": "",
-   "score": 1.418,
+   "score": 1.481,
    "coverage": 1
   },
   {
-   "id": "c48",
-   "source": "ITmedia AI+",
-   "lang": "ja",
-   "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-   "published": "2026-12-10T22:00+00:00",
-   "summary": "OpenAIが「ChatGPT」と「Codex」の1回当たりの電力・水消費を自ら算出して公表した。",
-   "score": 1.402,
+   "id": "c35",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published": "2026-12-11T07:41+00:00",
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "score": 1.481,
    "coverage": 1
   },
   {
-   "id": "c49",
+   "id": "c36",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "published": "2026-12-12T20:50+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "score": 1.474,
+   "coverage": 1
+  },
+  {
+   "id": "c37",
    "source": "The Verge AI",
    "lang": "en",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "published": "2026-12-10T21:28+00:00",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-   "score": 1.394,
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "published": "2026-12-12T19:13+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "score": 1.459,
    "coverage": 1
   },
   {
-   "id": "c50",
+   "id": "c38",
    "source": "TechCrunch AI",
    "lang": "en",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "published": "2026-12-10T21:20+00:00",
-   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "score": 1.392,
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "published": "2026-12-12T18:00+00:00",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "score": 1.448,
    "coverage": 1
   },
   {
-   "id": "c51",
+   "id": "c39",
    "source": "TechCrunch AI",
    "lang": "en",
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "published": "2026-12-12T00:11+00:00",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "score": 1.389,
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published": "2026-12-12T17:27+00:00",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "score": 1.444,
    "coverage": 1
   },
   {
-   "id": "c52",
+   "id": "c40",
    "source": "The Verge AI",
    "lang": "en",
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "published": "2026-12-11T23:13+00:00",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-   "score": 1.377,
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published": "2026-12-12T17:24+00:00",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "score": 1.443,
    "coverage": 1
   },
   {
-   "id": "c53",
-   "source": "Ars Technica AI",
-   "lang": "en",
-   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "published": "2026-12-10T19:48+00:00",
-   "summary": "Panos Panay hints at smart glasses and various form factors.",
-   "score": 1.368,
-   "coverage": 1
-  },
-  {
-   "id": "c54",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "published": "2026-12-10T18:49+00:00",
-   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "score": 1.353,
-   "coverage": 1
-  },
-  {
-   "id": "c55",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "published": "2026-12-11T20:57+00:00",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "score": 1.35,
-   "coverage": 1
-  },
-  {
-   "id": "c56",
-   "source": "Ars Technica AI",
-   "lang": "en",
-   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "published": "2026-12-10T17:25+00:00",
-   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-   "score": 1.332,
-   "coverage": 1
-  },
-  {
-   "id": "c57",
+   "id": "c41",
    "source": "Hugging Face Blog",
    "lang": "en",
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "published": "2026-12-10T15:05+00:00",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11T00:00+00:00",
    "summary": "",
-   "score": 1.329,
+   "score": 1.427,
    "coverage": 1
   },
   {
-   "id": "c58",
+   "id": "c42",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11T00:00+00:00",
+   "summary": "",
+   "score": 1.427,
+   "coverage": 1
+  },
+  {
+   "id": "c43",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
    "published": "2026-12-09T19:14+00:00",
    "summary": "",
-   "score": 1.32,
+   "score": 1.407,
    "coverage": 1
   },
   {
-   "id": "c59",
+   "id": "c44",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+   "published": "2026-12-11T00:38+00:00",
+   "summary": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+   "score": 1.399,
+   "coverage": 1
+  },
+  {
+   "id": "c45",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "published": "2026-12-12T12:00+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+   "score": 1.394,
+   "coverage": 1
+  },
+  {
+   "id": "c46",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "published": "2026-12-09T17:04+00:00",
+   "summary": "",
+   "score": 1.373,
+   "coverage": 1
+  },
+  {
+   "id": "c47",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+   "published": "2026-12-10T22:00+00:00",
+   "summary": "OpenAIが「ChatGPT」と「Codex」の1回当たりの電力・水消費を自ら算出して公表した。",
+   "score": 1.368,
+   "coverage": 1
+  },
+  {
+   "id": "c48",
+   "source": "Hugging Face Blog",
+   "lang": "en",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "published": "2026-12-09T00:00+00:00",
+   "summary": "",
+   "score": 1.362,
+   "coverage": 1
+  },
+  {
+   "id": "c49",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "published": "2026-12-10T19:48+00:00",
+   "summary": "Panos Panay hints at smart glasses and various form factors.",
+   "score": 1.342,
+   "coverage": 1
+  },
+  {
+   "id": "c50",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "published": "2026-12-10T18:49+00:00",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "score": 1.331,
+   "coverage": 1
+  },
+  {
+   "id": "c51",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "published": "2026-12-10T17:25+00:00",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "score": 1.315,
+   "coverage": 1
+  },
+  {
+   "id": "c52",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "Instinct brings its AI agent to Google Messages with RCS support",
    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
    "published": "2026-12-10T16:39+00:00",
    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-   "score": 1.32,
+   "score": 1.306,
    "coverage": 1
   },
   {
-   "id": "c60",
+   "id": "c53",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "published": "2026-12-12T00:11+00:00",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "score": 1.288,
+   "coverage": 1
+  },
+  {
+   "id": "c54",
    "source": "MIT Technology Review AI",
    "lang": "en",
    "title": "Why dim software factories are the way forward",
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
    "published": "2026-12-11T18:23+00:00",
    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-   "score": 1.32,
+   "score": 1.236,
+   "coverage": 1
+  },
+  {
+   "id": "c55",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "The minimalist phones are starting to figure it out",
+   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "published": "2026-12-11T15:00+00:00",
+   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+   "score": 1.205,
+   "coverage": 1
+  },
+  {
+   "id": "c56",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "published": "2026-12-11T13:00+00:00",
+   "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+   "score": 1.187,
+   "coverage": 1
+  },
+  {
+   "id": "c57",
+   "source": "ITmedia AI+",
+   "lang": "ja",
+   "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+   "published": "2026-12-11T10:05+00:00",
+   "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+   "score": 1.161,
+   "coverage": 1
+  },
+  {
+   "id": "c58",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "published": "2026-12-09T21:15+00:00",
+   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+   "score": 1.079,
+   "coverage": 1
+  },
+  {
+   "id": "c59",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "Alibaba、1回で最長45秒の動画を生成するAI「HappyWan」を公開（ビジネス＋IT） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbTVka01KX09jLVgtNFY5dldSYXpfclQwd0xuaWlHU2RiSVdYdm1ybUp2a2oxNnIzQ1ZoVXpOTU5iTEEzZ05RdXNtMVN0VjVLVTFfSVVubGIzQ25EVHZiQjc4ZEJXMWlOdGs2Wjk1M3c1VXUxY2VlWmZoVmJqSG8?oc=5",
+   "published": "2026-12-11T13:25+00:00",
+   "summary": "Alibaba、1回で最長45秒の動画を生成するAI「HappyWan」を公開（ビジネス＋IT） Yahoo!ニュース",
+   "score": 1.032,
+   "coverage": 1
+  },
+  {
+   "id": "c60",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "株式会社AXが生成AI導入後の課題を4社の公開事例から分析 - とれまがニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zcDZRcHJaYzhlQUh4U21iYTNiZE1iSlA0amNEdml3YzRxSDh6WmNzVFlIMEc5MEZ2eElWenFkY01GU1hjdW1ucUZPZ2p6SkFaREZJWHJsbFZ4VGI1UGQ0?oc=5",
+   "published": "2026-12-11T12:50+00:00",
+   "summary": "株式会社AXが生成AI導入後の課題を4社の公開事例から分析 とれまがニュース",
+   "score": 1.028,
    "coverage": 1
   }
  ],
  "log": [
-  "収集の幅 76時間",
+  "収集の幅 100時間",
   "OK OpenAI: 9件",
   "OK Google AI Blog: 6件",
   "OK Google DeepMind: 3件",
   "NG Microsoft AI Blog: HTTPError",
   "OK NVIDIA Blog: 1件",
-  "OK Hugging Face Blog: 10件",
-  "OK Google News (Anthropic/Claude): 73件",
-  "OK Google News (Meta AI): 68件",
+  "OK Hugging Face Blog: 11件",
+  "OK Google News (Anthropic/Claude): 100件",
+  "OK Google News (Meta AI): 79件",
   "OK TechCrunch AI: 20件",
   "OK The Verge AI: 10件",
-  "OK Ars Technica AI: 3件",
+  "OK Ars Technica AI: 5件",
   "NG VentureBeat AI: HTTPError",
   "OK MIT Technology Review AI: 3件",
   "NG Hacker News (AI, 100pt+): HTTPError",
   "OK ITmedia AI+: 20件",
   "OK Publickey: 1件",
-  "OK Google News (生成AI): 91件",
-  "前回までの原稿：記事URL 24件・見出し 14件",
+  "OK Google News (生成AI): 100件",
+  "前回までに出した記事を除外 12件",
+  "前回までの原稿：記事URL 39件・見出し 21件",
   "候補 60件",
   "試すモデル: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-lite-latest",
   "Gemini OK: gemini-flash-latest"
