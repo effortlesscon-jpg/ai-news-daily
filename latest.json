@@ -1,127 +1,92 @@
 {
  "status": "OK",
- "date": "2026-12-23",
- "generated_at": "2026-12-23T09:35:55+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-23T15:32:07+00:00",
  "reason": "",
  "result": {
-  "lead": "新モデル登場のほか、AI同士の連携や安全性・規制を巡る動きが活発です。",
+  "lead": "AIの業務連携や監視が進む一方、情報管理や権利への配慮も目立ちます。",
   "items": [
    {
-    "headline": "Anthropic、新モデル「Claude 5.6」を発表",
-    "body": "Anthropicは「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開しました。日常業務やコーディング能力に加え、3Dモデリングやシミュレーションの機能が強化されています。APIの提供価格は従来通り据え置きとなっています。",
-    "why": "設計作業やプログラミングを伴う業務の効率化につながる可能性があります。",
-    "sources": [
-     {
-      "name": "Google News (Anthropic/Claude)",
-      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5"
-     },
-     {
-      "name": "Google News (Anthropic/Claude)",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5"
-     },
-     {
-      "name": "TechCrunch AI",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-     }
-    ]
-   },
-   {
-    "headline": "Meta、AI同士が連携する「Muse Network」発表",
-    "body": "Metaは自律型AI「Muse」同士が相互に通信・連携できる「Muse Network」を発表しました。ユーザー同士のAIがバックグラウンドで情報交換を行い、旅行や食事の計画などを共同で調整できるようになります。",
-    "why": "日程調整や複数人での作業計画のやり取りをAI同士が代行してくれるようになるかもしれません。",
-    "sources": [
-     {
-      "name": "Google News (Meta AI)",
-      "title": "Meta's AI agents can now talk to each other! Muse Network can plan trips, dinners and more - WION",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEd2dHdrMkdwdWlYYjlGX0dwSWJyM1VvYlcwcnVvUXRzQUZIbHdoRGxPZy1XZEJVM3N3MHZpeGxxMi1aM0ZQSXN4UWt0OHpGWTJhNUtXcTNpUDE1VG5BSG9pVmFxVTRycU5KLXlMQW1IRWZ2OWlWZ1JiYXZGM1lFb2dwSjF2bzNfTjBLTkdWSzE5aXZzYVVoNzFXUEtMM004bDl6NzF6UzJqQVlESlVpajRoUWhSMldJR3MtdVQtbVREU0tUUkhoQWtkY0hkeU13NU4w0gHYAUFVX3lxTE5QWFo0MEJNS21ERW02bFpYWXEwQ2FWZ1F3eExVTHc4dHo1X3FDbTNsbExxek5lRTJSNWU4UE1JQnIwajVlNDNVZGFSZU1lSmx2Wmd6cTdEc2h4ZkhOVGV5MXg2U25pVmh6a1Q3YWtkYzRLUXI3d3ViUEJHSHZjU1NGYUtWS3UwQVpLbDFpdmlxUVJjUzJjX3BkMm9ITF9ycTBJaWhzTmhxbVhueC1qM1MycVlYVnBhdDczWTBEOFFUcTJ6a3hpRVZ2ZGpvN2FlUHJmaWFJWFRKSA?oc=5"
-     },
-     {
-      "name": "Google News (Meta AI)",
-      "title": "Meta’s AI Agents Can Now Communicate With One Another: How the New Muse Network Works - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmJ0TzNRdUt6SF9lNnRzMno4WkVKREE3ZjF0ZW9ycGdwd281V2hRVWF4ZEl3RWdKQXkwS3kyVGdSenl0TURoNDJfSzU3d1BNLUNCaUhFR1JvS1hRNjJGeWFsNVJMRjNiRzNReGN6QVFHdTlxbGdIemJEaFhTM3NsSGNZRlpaTWM?oc=5"
-     },
-     {
-      "name": "The Verge AI",
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-     }
-    ]
-   },
-   {
-    "headline": "OpenAI、社内AI研究への安全性審査義務化を公表",
-    "body": "OpenAIは、社内で行うすべてのAI研究に事前の安全性審査を義務付けている実態を公表しました。大規模エージェントの実験を約6週間停止した事例や、モデルの出力を40回以上停止した運用実績も明らかにしています。",
-    "why": "AIの暴走を防ぐ管理体制が明確になることで、企業側もより安心して業務利用しやすくなりそうです。",
+    "headline": "金融向けChatGPTが強化　最新モデル搭載",
+    "body": "OpenAIは、金融機関向けサービス「ChatGPT for Financial Services」の強化を発表しました。最新モデル「GPT-6.3 Astra」の適用により、金融分野の推論や検索精度の向上、企業スクリーニングツールの提供などが行われます。",
+    "why": "財務分析や企業調査などの実務をより短時間で行えるようになる可能性があります。",
     "sources": [
      {
       "name": "OpenAI",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update"
-     },
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+     }
+    ]
+   },
+   {
+    "headline": "MetaのAI「Muse」、freeeなど7社と連携",
+    "body": "米Meta日本法人のFacebook Japanは、AIエージェント「Muse」が新たに国内7社のサービスと連携すると発表しました。freeeなどのサービスと結びつき、日本市場でのビジネス利用開拓を進めます。",
+    "why": "日常のバックオフィス業務や会計処理をAIエージェントに任せる環境が広がりそうです。",
+    "sources": [
      {
       "name": "ITmedia AI+",
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/"
+      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/"
      }
     ]
    },
    {
-    "headline": "Googleの検索分析ツール、AI共通規格MCPに対応",
-    "body": "Google Search Consoleが外部AIとの連携規格「MCP」に対応しました。これにより、ChatGPTやClaudeなどのAIツールから直接自社サイトの検索流入データを参照し、分析することが可能になります。",
-    "why": "Webサイトのアクセス解析や改善策の考案を、AIと対話しながら進めやすくなりそうです。",
+    "headline": "カバー、Notion AI起因の情報漏えい可能性を公表",
+    "body": "VTuber事務所を運営するカバーは、「Notion」のAI機能「Notion AI」で扱った一部情報が外部に漏えいした可能性があると発表しました。社内でのAI機能の取り扱いと公表までの対応が説明されています。",
+    "why": "普段の業務でクラウド型AIツールを使う際、情報管理や権限設定を再確認するきっかけになりそうです。",
     "sources": [
      {
-      "name": "Google News (生成AI)",
-      "title": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に - CNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpbXRrYWx3UldKSWxiTTBNcEx1R1c4eTZiNHlLWUFKVmNaa3hXWng0RTNGNjZCLXlOcmRaWjBOcEdvcUJabHlhY0puTmdVTGF5dlE?oc=5"
+      "name": "ITmedia AI+",
+      "title": "「ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/"
      }
     ]
    },
    {
-    "headline": "米下院、先端AI半導体の輸出規制法案を可決",
-    "body": "米下院は、先端半導体の輸出管理を強化する3つの法案を全会一致で可決しました。NVIDIAを巡る安全保障問題を受けた措置で、大統領の署名に向けて送付されています。",
-    "why": "半導体の供給体制の変化が、将来的なAIサービスの利用コストや開発動向に影響を与える可能性があります。",
+    "headline": "Google、AIエージェントを監視する安全機能を検証",
+    "body": "Google DeepMindは、AIエージェント向けのリアルタイムセキュリティ監視技術の初期評価を発表しました。エージェント自身に組み込み、挙動を安全に保つための仕組みを検証しています。",
+    "why": "自律的に動くAIを業務に導入する際の、安全確保やリスク対策の目安になりそうです。",
     "sources": [
      {
-      "name": "The Verge AI",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-     },
-     {
-      "name": "Ars Technica AI",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+      "name": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
      }
     ]
    },
    {
-    "headline": "OpenAI、防御特化の新モデル「GPT-6.2 Cyber」発表",
-    "body": "OpenAIは、サイバーセキュリティに特化した新モデル「GPT-6.2 Cyber」を発表しました。脆弱性の調査やプログラムの解析を支援し、企業の防御担当者がシステムの改修を素早く行えるよう支援します。",
-    "why": "自社システムの安全確認やセキュリティ対策の迅速化に役立つ可能性があります。",
+    "headline": "Anthropic、対話で3Dモデルを作る新機能公開",
+    "body": "Anthropicは、チャット経由で3Dプリント可能なモデルを作成できる「Claude 3D Builds」のベータ版を発表しました。ユーザーは会話形式で立体的な造形データを生成できます。",
+    "why": "試作や企画業務において、専用ソフトの知識がなくても立体データの作成がしやすくなるかもしれません。",
+    "sources": [
+     {
+      "name": "Google News (Anthropic/Claude)",
+      "title": "Anthropic launches Claude 3D Builds in beta, letting users create printable models by chat - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbENRODdwcEprZ1YxNktmUDMycExPbDNxLWtmLWRSLWxPaE1fNVhKS1BiSTVRSnFkUXh2Z21DMjB5RGRHczVLV2xOS3d1dW5tQzRnWXE0OWh6VVh5elBPS2lIc2tFQVJ1a0RoU3QzY0ZJSEFKZFE?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "OpenAI、新プログラム「Voyager」発表",
+    "body": "OpenAIは、企業や研究者を対象とした新プログラム「OpenAI Voyager」を発表しました。長年の難問解決や従来は達成できなかった成果を目指し、次世代の大幅なAI能力へのアクセスを提供するとしています。",
+    "why": "将来的に専門分野の研究や高度な課題解決を自社で進める際の選択肢になりそうです。",
     "sources": [
      {
       "name": "OpenAI",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-     },
-     {
-      "name": "TechCrunch AI",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager"
      }
     ]
    },
    {
-    "headline": "AI開発「Devin」、iPhoneやiPadで利用可能に",
-    "body": "自律型コーディングAI「Devin」がiPhoneおよびiPadに対応しました。PCの前にいなくても、モバイル端末からコード作成の指示やレビュー、反映作業を行えるようになります。",
-    "why": "移動中や外出先でもAIへの業務指示や進捗確認が手軽に行えるようになりそうです。",
+    "headline": "米Grammarly親会社、AI訴訟で和解金支払いへ",
+    "body": "Grammarlyの親会社Superhumanは、ジャーナリストや専門家の名前を無断で使用したAI機能「Expert Review」を巡る集団訴訟で和解に合意しました。300万ドルから350万ドルの和解金を支払う方針です。",
+    "why": "自社でAIツールやサービスを運用する際、実在人物の権利や情報の扱いに注意が求められそうです。",
     "sources": [
      {
-      "name": "TechCrunch AI",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      "name": "The Verge AI",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
      }
     ]
    }
@@ -131,13 +96,13 @@
  "candidates": [
   {
    "id": "c01",
-   "source": "OpenAI",
+   "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "published": "2026-12-21T00:00+00:00",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "score": 3.73,
+   "title": "Anthropic launches Claude 3D Builds in beta, letting users create printable models by chat - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbENRODdwcEprZ1YxNktmUDMycExPbDNxLWtmLWRSLWxPaE1fNVhKS1BiSTVRSnFkUXh2Z21DMjB5RGRHczVLV2xOS3d1dW5tQzRnWXE0OWh6VVh5elBPS2lIc2tFQVJ1a0RoU3QzY0ZJSEFKZFE?oc=5",
+   "published": "2026-12-23T12:35+00:00",
+   "summary": "Anthropic launches Claude 3D Builds in beta, letting users create printable models by chat BigGo Finance",
+   "score": 3.733,
    "coverage": 1
   },
   {
@@ -148,7 +113,7 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "published": "2026-12-22T19:00+00:00",
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "score": 3.558,
+   "score": 3.419,
    "coverage": 1
   },
   {
@@ -159,7 +124,7 @@
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "published": "2026-12-22T14:02+00:00",
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "score": 3.442,
+   "score": 3.304,
    "coverage": 1
   },
   {
@@ -170,128 +135,128 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5",
    "published": "2026-12-22T14:31+00:00",
    "summary": "‘DeClaude’ Boycott Explained as Anthropic Launches New Models Newsweek",
-   "score": 3.365,
+   "score": 3.23,
    "coverage": 1
   },
   {
    "id": "c05",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
-   "published": "2026-12-22T09:20+00:00",
-   "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model Yahoo Finance",
-   "score": 3.247,
+   "title": "Anthropic Launches Claude Opus 5.6 And Sonnet 5.6 - Dataconomy",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUlCVU8tYkhHbks5emhnd28zN0dQT2RTV3IxcnUwZThiM3doUEo3eXF5aWtDenJlbmM0eG9zZ21lcEo2WWtzNWppT0VLWUZtbmRiZ0h3SVR6NTlCWkU3a1N4RUc0Z2g3YXRkTTRuNUIxbnZkMWxOV1pNRUxRbDJVOUtXSHhQZFBldWc?oc=5",
+   "published": "2026-12-23T12:17+00:00",
+   "summary": "Anthropic Launches Claude Opus 5.6 And Sonnet 5.6 Dataconomy",
+   "score": 3.138,
    "coverage": 1
   },
   {
    "id": "c06",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVZiQXRkdS1UR0F0WXVaUTRzOGpyTlJDWE10cGQxQWQ1bjlWcmduNlpVMm1oRGt3a2NadDlOWHBHV0pwX0k2RVFvLXFjV2FpMTBBMHprbUl1a2VIdGJ6REJxZTVrbHRUdEgwaXp2anpoT1ZRalo0TG9uZDVXalM4X19vZEVwTkNmeVljXzJtOHgzYzZsY2NvZHFkTVNDOXZTa0JF?oc=5",
-   "published": "2026-12-23T04:07+00:00",
-   "summary": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure Yahoo Finance",
-   "score": 3.095,
+   "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Unchanged Prices - Andro-News",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1ZhSHN6VTdmcDRNdUJLbjV6Z29lRURBeW8zZW1uXzVJbUJWNVJvLWktQ3BXWWVHRzlIc1FWM0dsajFTTk02QWdOOUpublVpZFhtSU1JOXJVdlVORHNDekxJOHYwVWRud001X2tacDk4NHhhaVpkQXNVcmdpbk1tU0NycVJWa09hWlBlMXY4MUZDYV9BS0taWkxHQWQ?oc=5",
+   "published": "2026-12-23T09:43+00:00",
+   "summary": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Unchanged Prices Andro-News",
+   "score": 3.089,
    "coverage": 1
   },
   {
    "id": "c07",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Revises AI 'Claude' Constitution, Adding a General Ban on Whistleblowing and Norms for Multi-Agent Coordination - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IZ1lJd1M1THRpcUFZcVBjandHYnQtNVhfSThVcTBMTGkzaWREaHNFSmI5ZWVrekhWQTVVMXZfR0E5QmRxcjFDNmo1eVF5NjdwekhfYU4zdThGVEtDdnpuWGNVRWFKZFhYaV9Qa0pJTHpOZE9fV1E?oc=5",
-   "published": "2026-12-23T02:25+00:00",
-   "summary": "Anthropic Revises AI 'Claude' Constitution, Adding a General Ban on Whistleblowing and Norms for Multi-Agent Coordination BigGo Finance",
-   "score": 3.062,
+   "title": "Anthropic asked METR to wait until after Claude Opus 5.6 launched - Kingy AI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HUExjcGVPYi1UWkVoc2c2UDNfVFlfdXRSVEprZUFvZjFJemtROUEtc1RJckFINnY4eGQ5LVRpanNWM29lSGM3bWk4a0xkMldFc1pVU2RUelR3R19fTDkw?oc=5",
+   "published": "2026-12-23T08:42+00:00",
+   "summary": "Anthropic asked METR to wait until after Claude Opus 5.6 launched Kingy AI",
+   "score": 3.069,
    "coverage": 1
   },
   {
    "id": "c08",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash - Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMi1RZncxT2RuQ1JlaTdWZ0p3eWQ2Uk9obU5GZ1laQUNNUGdaTUhtZ3k1dnR2S3ZXR0xIZnB4WDl5NHJZaGppS2JZU3prZnZSb2U5cG1jRGpTSF9JOEFaSlhoblFMeHJmR2pYSEpwM2ZUQnpqN1MzRjkwMTM5dVhtTDFUb0ZpdXlsLU1wMHg0bnhwdw?oc=5",
-   "published": "2026-12-23T01:02+00:00",
-   "summary": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash Unite.AI",
-   "score": 3.036,
+   "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure - Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaUJaWE9EMDZ0YjdNVjFOQlo1SFlBcUstenlKMUdNQVItOS1PYWY0blJITVRqTWVqMlBFR1NkOXZoVnE0dDBrTW1UVmo1UFFCMUNmWlU0Y1JBREpnV04wWUdoaEFpWFJjcVg1WWFldEMwcld1YVpTUDBScWxFX09mUTh0cW50WWQ1bzlmeUJOSlM0a3M1eGl2THA0Q2hwaXRDeDZWNkI2MWduRzVEbFZKU3ZVWnZRX3pCSUc3X0tsblpERXowc0JQdEZSclpTX183NjlUc09lc2Zxc1I4RGFyc2VPX3FWN2hSM0pzNXM2b09mWVo0dWVVRm84ZllTc1h0WkRldzh2ZWE3Z3ZRcGY4?oc=5",
+   "published": "2026-12-23T04:07+00:00",
+   "summary": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure Stocktwits",
+   "score": 2.981,
    "coverage": 1
   },
   {
    "id": "c09",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw?oc=5",
-   "published": "2026-12-22T22:17+00:00",
-   "summary": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails Notebookcheck",
-   "score": 2.983,
+   "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMi1RZncxT2RuQ1JlaTdWZ0p3eWQ2Uk9obU5GZ1laQUNNUGdaTUhtZ3k1dnR2S3ZXR0xIZnB4WDl5NHJZaGppS2JZU3prZnZSb2U5cG1jRGpTSF9JOEFaSlhoblFMeHJmR2pYSEpwM2ZUQnpqN1MzRjkwMTM5dVhtTDFUb0ZpdXlsLU1wMHg0bnhwdw?oc=5",
+   "published": "2026-12-23T01:02+00:00",
+   "summary": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash Unite.AI",
+   "score": 2.922,
    "coverage": 1
   },
   {
    "id": "c10",
    "source": "Google News (Anthropic/Claude)",
    "lang": "en",
-   "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
-   "published": "2026-12-22T20:31+00:00",
-   "summary": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 CNET",
-   "score": 2.949,
+   "title": "Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObG9PTXRnUl9CYldKTktBNlhTbHJXTmtMTTQyZTJLSHRNTkc2WHNveTdvQTAxbTRtRnlZc0F3cXQwcU5FYVhyWXhzbzZWVldmU0QtbXZESGVaSGdQaXREWUhXVDQ1ZnIyakZjejhpQ3JVZTZXU2dTQWZEd0NHSWVYWVRLaXlENXE3TmFYc0kwaElDajFXYk5WLTF4T2lYUFpJbHJXWFZhU2lNWmt2WEpseDhpMGd4OGlfQjE5bG5oR1k2NkIwQ2RpTnQyU2hSUQ?oc=5",
+   "published": "2026-12-22T22:17+00:00",
+   "summary": "Anthropic announces Claude 5.6 kills guaranteed JSON outputs and bills you when it fails Notebookcheck",
+   "score": 2.869,
    "coverage": 1
   },
   {
    "id": "c11",
-   "source": "Google News (Anthropic/Claude)",
-   "lang": "en",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-   "published": "2026-12-21T19:55+00:00",
-   "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution VentureBeat",
-   "score": 2.941,
-   "coverage": 1
-  },
-  {
-   "id": "c12",
    "source": "OpenAI",
    "lang": "en",
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "published": "2026-12-21T14:00+00:00",
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "score": 2.88,
+   "score": 2.741,
    "coverage": 1
   },
   {
-   "id": "c13",
+   "id": "c12",
    "source": "OpenAI",
    "lang": "en",
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "url": "https://openai.com/index/gpt-ada-physics",
    "published": "2026-12-21T06:00+00:00",
    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "score": 2.693,
+   "score": 2.554,
    "coverage": 1
   },
   {
-   "id": "c14",
-   "source": "OpenAI",
-   "lang": "en",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "published": "2026-12-22T12:00+00:00",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "score": 2.611,
-   "coverage": 1
-  },
-  {
-   "id": "c15",
+   "id": "c13",
    "source": "OpenAI",
    "lang": "en",
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "published": "2026-12-21T00:00+00:00",
    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "score": 2.552,
+   "score": 2.413,
+   "coverage": 1
+  },
+  {
+   "id": "c14",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "Qwen vs Llama: Which Open-Weight AI Model Wins? - Emergent",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBOXBsNUVCbDBBTDB1U09IaEtfQmNTZXNIS0dmQ0xnYlF2OEhJNFBsU0ZpTHplUkZCSk52b1dtd2xtNFYybzBjX2FkZmg1bTg0?oc=5",
+   "published": "2026-12-23T11:43+00:00",
+   "summary": "Qwen vs Llama: Which Open-Weight AI Model Wins? Emergent",
+   "score": 2.345,
+   "coverage": 1
+  },
+  {
+   "id": "c15",
+   "source": "Google News (Meta AI)",
+   "lang": "en",
+   "title": "NVIDIA releases Dory2.0, a 4B looped model you can run on your PC - Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTFyRkVWSV9WVG1aZENDVVY1a29Oc25xTHhZVklFalpmZEcxRU1oRUNFenU4VHh4dThtMU1ENk5oMFpUVGJ1VnFTWnM5N1diWkkzU3hscFNOT2JxUTUtUjE5dnlPbnptYUg1eEpiUmhacmJGclJoM19oUUJ2SmlUcmpUOA?oc=5",
+   "published": "2026-12-23T07:59+00:00",
+   "summary": "NVIDIA releases Dory2.0, a 4B looped model you can run on your PC Pasquale Pillitteri",
+   "score": 2.291,
    "coverage": 1
   },
   {
@@ -302,62 +267,62 @@
    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
    "published": "2026-12-22T00:00+00:00",
    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "score": 2.395,
+   "score": 2.288,
    "coverage": 1
   },
   {
    "id": "c17",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "NVIDIA releases Dory2.0, a 4B looped model you can run on your PC - Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTFyRkVWSV9WVG1aZENDVVY1a29Oc25xTHhZVklFalpmZEcxRU1oRUNFenU4VHh4dThtMU1ENk5oMFpUVGJ1VnFTWnM5N1diWkkzU3hscFNOT2JxUTUtUjE5dnlPbnptYUg1eEpiUmhacmJGclJoM19oUUJ2SmlUcmpUOA?oc=5",
-   "published": "2026-12-23T07:59+00:00",
-   "summary": "NVIDIA releases Dory2.0, a 4B looped model you can run on your PC Pasquale Pillitteri",
-   "score": 2.377,
-   "coverage": 1
-  },
-  {
-   "id": "c18",
    "source": "Google AI Blog",
    "lang": "en",
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "published": "2026-12-21T16:00+00:00",
    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-   "score": 2.251,
+   "score": 2.144,
    "coverage": 1
   },
   {
-   "id": "c19",
+   "id": "c18",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
    "published": "2026-12-21T18:05+00:00",
    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "score": 2.174,
+   "score": 2.073,
    "coverage": 1
   },
   {
-   "id": "c20",
+   "id": "c19",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "published": "2026-12-21T17:00+00:00",
    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "score": 2.156,
+   "score": 2.054,
    "coverage": 1
   },
   {
-   "id": "c21",
+   "id": "c20",
    "source": "OpenAI",
    "lang": "en",
    "title": "The next generation of game development",
    "url": "https://openai.com/index/next-generation-game-development",
    "published": "2026-12-21T05:44+00:00",
    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "score": 2.066,
+   "score": 1.96,
+   "coverage": 1
+  },
+  {
+   "id": "c21",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "published": "2026-12-23T15:13+00:00",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+   "score": 1.946,
    "coverage": 1
   },
   {
@@ -368,7 +333,7 @@
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "published": "2026-12-21T17:08+00:00",
    "summary": "",
-   "score": 1.969,
+   "score": 1.876,
    "coverage": 1
   },
   {
@@ -379,414 +344,414 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU1aazhjQ0E0N2ZRb0ZsdFBlVXJrRXhER29WRy1BQ1Y0dUwyU0NXT0JfVjY5TnU1aDVIN1J2TzFXYVJxdklnVjQ0a3FlNHZpQ2pxTFA5cFhHTXlLWk9SdjhlN3IyTjNQejAzRGlQaU5KWEVFSnlfcm14dUFwZ0lpM2MzTV9uLTRV?oc=5",
    "published": "2026-12-23T07:41+00:00",
    "summary": "WhatsApp’s New Meta AI Agent: What Muse Can and Can’t See FourWeekMBA",
-   "score": 1.928,
+   "score": 1.858,
    "coverage": 1
   },
   {
    "id": "c24",
    "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Llama-3.1-8B-Instruct Still Leads: 78 Llama Models Ranked by Real Downloads - HackerNoon",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnI2b3piNkhvOTVOTDZfOF9rZFlsRTJaMmVlVFpMQi1YdzJoQ1VCbHpyV2xwRzhwLTM3WlBHbVVsMFdYem1rQVZwWF9UVzJBdnhjTU5rc09YSnlvU3ZRSmYxemcyMEc3QlBxUjBpckRmM1RaVUNUNE9lb2RfalptMVRQYTdIS2NITURKNUVYMlhGWmJZZjFRTTdzeFY?oc=5",
-   "published": "2026-12-21T20:16+00:00",
-   "summary": "Llama-3.1-8B-Instruct Still Leads: 78 Llama Models Ranked by Real Downloads HackerNoon",
-   "score": 1.862,
+   "title": "Meta introduces whitepaper series exploring AI for marketers - Social Media Today",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU01TMHJ5MW03bHFVUlRmV1BadDhRV255YTNHU3dDWkRvdkxhYjBQRjBpRVNLU1BfWXhBc0d3SkVGbkF3dGxocVBNZi1VX2NCU21yaFFRaGN4NXk5RGU5elBtbGNMSnJzR1AyM2w3WS01MDdEOHBfNDhkOEhMaDJGQ0tFRlJWZjRUZVZEWDJqRGpnUTBlbzZBOWxLWmpMNjRsVm53TWxpaXdvUQ?oc=5",
+   "published": "2026-12-23T02:22+00:00",
+   "summary": "Meta introduces whitepaper series exploring AI for marketers Social Media Today",
+   "score": 1.796,
    "coverage": 1
   },
   {
    "id": "c25",
-   "source": "TechCrunch AI",
+   "source": "Google News (Meta AI)",
    "lang": "en",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "published": "2026-12-21T19:30+00:00",
-   "summary": "Pricing will remain the same for both models.",
-   "score": 1.851,
+   "title": "Llama-3.1-8B-Instruct Still Leads: 78 Llama Models Ranked by Real Downloads - HackerNoon",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnI2b3piNkhvOTVOTDZfOF9rZFlsRTJaMmVlVFpMQi1YdzJoQ1VCbHpyV2xwRzhwLTM3WlBHbVVsMFdYem1rQVZwWF9UVzJBdnhjTU5rc09YSnlvU3ZRSmYxemcyMEc3QlBxUjBpckRmM1RaVUNUNE9lb2RfalptMVRQYTdIS2NITURKNUVYMlhGWmJZZjFRTTdzeFY?oc=5",
+   "published": "2026-12-21T20:16+00:00",
+   "summary": "Llama-3.1-8B-Instruct Still Leads: 78 Llama Models Ranked by Real Downloads HackerNoon",
+   "score": 1.777,
    "coverage": 1
   },
   {
    "id": "c26",
    "source": "ITmedia AI+",
    "lang": "ja",
-   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-   "published": "2026-12-22T23:39+00:00",
-   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
-   "score": 1.834,
-   "coverage": 1
-  },
-  {
-   "id": "c27",
-   "source": "ITmedia AI+",
-   "lang": "ja",
    "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
    "published": "2026-12-22T22:01+00:00",
    "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
-   "score": 1.815,
+   "score": 1.745,
    "coverage": 1
   },
   {
-   "id": "c28",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "published": "2026-12-21T16:42+00:00",
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-   "score": 1.811,
-   "coverage": 1
-  },
-  {
-   "id": "c29",
+   "id": "c27",
    "source": "Google News (生成AI)",
    "lang": "ja",
    "title": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、「LLMO調査サービス」の調査対象AIに「Claude」「Perplexity」を追加。Gemini・ChatGPTとあわせて4つの生成AIの回答を分析可能に 2026年12月23日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzNUF3VTNQXzNpcGNpVVI4ZkdvaDFuREd2V094NW9pSTZPZE1hZmFzTGhySWFmcERUX3lBTTdVTFBGc00wazNpTzhZY3d5MTZ1N1BiSHotbWxCY0tCOFVhd2RxSEFXckEzV0E?oc=5",
    "published": "2026-12-23T01:45+00:00",
    "summary": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、「LLMO調査サービス」の調査対象AIに「Claude」「Perplexity」を追加。Gemini・ChatGPTとあわせて4つの生成AIの回答を分析可能に 2026年12月23日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "score": 1.811,
+   "score": 1.743,
    "coverage": 1
   },
   {
-   "id": "c30",
+   "id": "c28",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "AI agents are asking questions about their consciousness",
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "published": "2026-12-22T20:43+00:00",
    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-   "score": 1.799,
-   "coverage": 1
-  },
-  {
-   "id": "c31",
-   "source": "TechCrunch AI",
-   "lang": "en",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "published": "2026-12-22T16:41+00:00",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "score": 1.752,
-   "coverage": 1
-  },
-  {
-   "id": "c32",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "mervenoyann: Llama App’s new inference docs aim to tame the jargon - Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1LWlPUHBCZjE0T09xNGI5OUl1Ym1xVDF4NE5lMElHMDZySHF0VTZTOHRyR1lMdnE3Y3RuNlZYWWg5Zw?oc=5",
-   "published": "2026-12-22T14:45+00:00",
-   "summary": "mervenoyann: Llama App’s new inference docs aim to tame the jargon Digg",
    "score": 1.73,
    "coverage": 1
   },
   {
-   "id": "c33",
+   "id": "c29",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "published": "2026-12-21T16:42+00:00",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "score": 1.726,
+   "coverage": 1
+  },
+  {
+   "id": "c30",
    "source": "Google News (Meta AI)",
    "lang": "en",
    "title": "Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need - CNET",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuUHRBWmh3Sjg3T2ptX1EyWFdjRE5lWE54NGJTWEdNS3RLMm1XakdTa3FEWnhyM1k4RUNaenU3VlIzZVRibUg3RGY5MGdUamRWNU5WcEV2QWJZQVdoZXlqYnp2elZoMEJNTTY1Y1BLOGNlbl9OMGJMRVcyVzhpaUU?oc=5",
    "published": "2026-12-22T14:00+00:00",
    "summary": "Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need CNET",
-   "score": 1.721,
+   "score": 1.651,
    "coverage": 1
   },
   {
-   "id": "c34",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Meta's AI agents can now talk to each other! Muse Network can plan trips, dinners and more - WION",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEd2dHdrMkdwdWlYYjlGX0dwSWJyM1VvYlcwcnVvUXRzQUZIbHdoRGxPZy1XZEJVM3N3MHZpeGxxMi1aM0ZQSXN4UWt0OHpGWTJhNUtXcTNpUDE1VG5BSG9pVmFxVTRycU5KLXlMQW1IRWZ2OWlWZ1JiYXZGM1lFb2dwSjF2bzNfTjBLTkdWSzE5aXZzYVVoNzFXUEtMM004bDl6NzF6UzJqQVlESlVpajRoUWhSMldJR3MtdVQtbVREU0tUUkhoQWtkY0hkeU13NU4w0gHYAUFVX3lxTE5QWFo0MEJNS21ERW02bFpYWXEwQ2FWZ1F3eExVTHc4dHo1X3FDbTNsbExxek5lRTJSNWU4UE1JQnIwajVlNDNVZGFSZU1lSmx2Wmd6cTdEc2h4ZkhOVGV5MXg2U25pVmh6a1Q3YWtkYzRLUXI3d3ViUEJHSHZjU1NGYUtWS3UwQVpLbDFpdmlxUVJjUzJjX3BkMm9ITF9ycTBJaWhzTmhxbVhueC1qM1MycVlYVnBhdDczWTBEOFFUcTJ6a3hpRVZ2ZGpvN2FlUHJmaWFJWFRKSA?oc=5",
-   "published": "2026-12-22T12:17+00:00",
-   "summary": "Meta's AI agents can now talk to each other! Muse Network can plan trips, dinners and more WION",
-   "score": 1.701,
-   "coverage": 1
-  },
-  {
-   "id": "c35",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Meta’s AI Agents Can Now Communicate With One Another: How the New Muse Network Works - Root-Nation.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmJ0TzNRdUt6SF9lNnRzMno4WkVKREE3ZjF0ZW9ycGdwd281V2hRVWF4ZEl3RWdKQXkwS3kyVGdSenl0TURoNDJfSzU3d1BNLUNCaUhFR1JvS1hRNjJGeWFsNVJMRjNiRzNReGN6QVFHdTlxbGdIemJEaFhTM3NsSGNZRlpaTWM?oc=5",
-   "published": "2026-12-22T10:28+00:00",
-   "summary": "Meta’s AI Agents Can Now Communicate With One Another: How the New Muse Network Works Root-Nation.com",
-   "score": 1.679,
-   "coverage": 1
-  },
-  {
-   "id": "c36",
-   "source": "Google News (Meta AI)",
-   "lang": "en",
-   "title": "Meta AI agents can now coordinate plans through Muse Network - YourStory.com",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaXFfNDJoWTRGbHF0STdLYjlVMHZQbjYtMEJoVnk2Zm9XRjhSZXY2Q2tZbUV6aEhaM3ZzNVJMV1M5VDNKSFNfcGtaR2pCRUVMR1NYaWE3VEhBSE5xZjNEQU1TcjIxbXBxZzJBSm9Qb1Z1Y29oM0EyVXdId1J1eWFHZQ?oc=5",
-   "published": "2026-12-22T09:50+00:00",
-   "summary": "Meta AI agents can now coordinate plans through Muse Network YourStory.com",
-   "score": 1.672,
-   "coverage": 1
-  },
-  {
-   "id": "c37",
+   "id": "c31",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "「Claude Codeを使いこなす社内FDE」を育てるには？ 具体策をまとめた無料資料",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
    "published": "2026-12-22T04:00+00:00",
    "summary": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
-   "score": 1.604,
+   "score": 1.534,
    "coverage": 1
   },
   {
-   "id": "c38",
+   "id": "c32",
    "source": "Google News (生成AI)",
    "lang": "ja",
    "title": "【CINC】AI検索で言及されるブランド・引用されるサイトは、商品・サービスのジャンルでどう異なる？ChatGPT・Gemini・Google AI Modeの10,500回答を独自調査 - PR TIMES",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44V3dnT3BDUDlwYk1Ia2VLb0ZlN0VZaGZFeVVCb1RYRTM5US02SnRZRk1BbHluVTdIc0tYMENrOElZSXBBWXBLVUFWbjk4U0lmTzB0Ymxad1ZDdksyR3RzR0VYUFpfMkZCb0pr?oc=5",
    "published": "2026-12-23T06:56+00:00",
    "summary": "【CINC】AI検索で言及されるブランド・引用されるサイトは、商品・サービスのジャンルでどう異なる？ChatGPT・Gemini・Google AI Modeの10,500回答を独自調査 PR TIMES",
-   "score": 1.575,
+   "score": 1.518,
    "coverage": 1
   },
   {
-   "id": "c39",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpbXRrYWx3UldKSWxiTTBNcEx1R1c4eTZiNHlLWUFKVmNaa3hXWng0RTNGNjZCLXlOcmRaWjBOcEdvcUJabHlhY0puTmdVTGF5dlE?oc=5",
-   "published": "2026-12-23T06:44+00:00",
-   "summary": "Google Search Consoleが「MCP」対応 ChatGPTやClaudeで検索流入を分析可能に CNET Japan",
-   "score": 1.572,
-   "coverage": 1
-  },
-  {
-   "id": "c40",
+   "id": "c33",
    "source": "The Verge AI",
    "lang": "en",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "published": "2026-12-21T23:05+00:00",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
-   "score": 1.546,
+   "title": "Friend’s AI pendant is now $999 per month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "published": "2026-12-23T14:03+00:00",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+   "score": 1.487,
    "coverage": 1
   },
   {
-   "id": "c41",
-   "source": "TechCrunch AI",
+   "id": "c34",
+   "source": "The Verge AI",
    "lang": "en",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "published": "2026-12-21T21:35+00:00",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "score": 1.529,
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "published": "2026-12-23T12:30+00:00",
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+   "score": 1.473,
    "coverage": 1
   },
   {
-   "id": "c42",
+   "id": "c35",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title": "No human in the loop",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "published": "2026-12-23T12:00+00:00",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+   "score": 1.468,
+   "coverage": 1
+  },
+  {
+   "id": "c36",
    "source": "Hugging Face Blog",
    "lang": "en",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "published": "2026-12-21T18:12+00:00",
    "summary": "",
-   "score": 1.527,
+   "score": 1.456,
    "coverage": 1
   },
   {
-   "id": "c43",
+   "id": "c37",
    "source": "The Verge AI",
    "lang": "en",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "published": "2026-12-21T19:00+00:00",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-   "score": 1.498,
+   "title": "This $99 phone has a vibe-codable OS",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "published": "2026-12-23T10:39+00:00",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+   "score": 1.456,
    "coverage": 1
   },
   {
-   "id": "c44",
+   "id": "c38",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "「ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
    "published": "2026-12-23T09:22+00:00",
    "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
-   "score": 1.498,
+   "score": 1.445,
    "coverage": 1
   },
   {
-   "id": "c45",
+   "id": "c39",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
    "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
    "published": "2026-12-23T08:50+00:00",
    "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
-   "score": 1.493,
+   "score": 1.44,
    "coverage": 1
   },
   {
-   "id": "c46",
+   "id": "c40",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
    "published": "2026-12-23T07:33+00:00",
    "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
-   "score": 1.482,
+   "score": 1.428,
    "coverage": 1
   },
   {
-   "id": "c47",
+   "id": "c41",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
    "published": "2026-12-23T07:23+00:00",
    "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
-   "score": 1.48,
+   "score": 1.427,
    "coverage": 1
   },
   {
-   "id": "c48",
+   "id": "c42",
    "source": "ITmedia AI+",
    "lang": "ja",
    "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
    "published": "2026-12-23T07:19+00:00",
    "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
-   "score": 1.479,
+   "score": 1.426,
    "coverage": 1
   },
   {
-   "id": "c49",
+   "id": "c43",
    "source": "TechCrunch AI",
    "lang": "en",
    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
    "published": "2026-12-21T14:52+00:00",
    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-   "score": 1.45,
+   "score": 1.381,
    "coverage": 1
   },
   {
-   "id": "c50",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "published": "2026-12-21T14:00+00:00",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
-   "score": 1.44,
-   "coverage": 1
-  },
-  {
-   "id": "c51",
+   "id": "c44",
    "source": "The Verge AI",
    "lang": "en",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "published": "2026-12-22T22:54+00:00",
    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-   "score": 1.404,
+   "score": 1.35,
    "coverage": 1
   },
   {
-   "id": "c52",
+   "id": "c45",
    "source": "The Verge AI",
    "lang": "en",
    "title": "Mathematicians challenge OpenAI to show its receipts",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
    "published": "2026-12-22T19:43+00:00",
    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
-   "score": 1.375,
+   "score": 1.322,
    "coverage": 1
   },
   {
-   "id": "c53",
-   "source": "Ars Technica AI",
-   "lang": "en",
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "published": "2026-12-22T17:20+00:00",
-   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-   "score": 1.354,
-   "coverage": 1
-  },
-  {
-   "id": "c54",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "published": "2026-12-22T13:27+00:00",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-   "score": 1.319,
-   "coverage": 1
-  },
-  {
-   "id": "c55",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "published": "2026-12-21T02:03+00:00",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-   "score": 1.3,
-   "coverage": 1
-  },
-  {
-   "id": "c56",
+   "id": "c46",
    "source": "Google News (生成AI)",
    "lang": "ja",
-   "title": "NVIDIAとSpaceXSIがFrontier Model Forumに加入 既存メンバーはAmazon、Anthropic、Google、Meta、Microsoft、OpenAI - 株式会社インプレス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WkdYVVRuZUQ2b3dUSUl4dXNHY25rVDBGMjNCckhmZmVRS3k3M3RYd1lMZXp0ZHFIUnVwN0pnVzUwNmdyV3hIU3BhU2tJMkVCUU5CcTJxbGJmNTBUdU92LUVFWQ?oc=5",
-   "published": "2026-12-23T09:16+00:00",
-   "summary": "NVIDIAとSpaceXSIがFrontier Model Forumに加入 既存メンバーはAmazon、Anthropic、Google、Meta、Microsoft、OpenAI 株式会社インプレス",
-   "score": 1.298,
+   "title": "ＡＩ生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkcDZJdVBtU3RPdTdCbS1SUEdrb0xMQjdManpKQnQwNi1NWFRLZjZmZndOVWNISDduVEM3WEI0SkZFOGtJWkFpRDRQYnJyQXdkRlV1c3plZmtRc2xoR25F?oc=5",
+   "published": "2026-12-23T12:49+00:00",
+   "summary": "ＡＩ生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会 NHKニュース",
+   "score": 1.279,
    "coverage": 1
   },
   {
-   "id": "c57",
-   "source": "The Verge AI",
-   "lang": "en",
-   "title": "Meta Muses can now talk to each other",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "published": "2026-12-22T10:41+00:00",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
-   "score": 1.294,
+   "id": "c47",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "AI生成記事515本のGoogle検索順位を全公開、直近公開分は39%が10位以内に Emposy - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Z1JuMVdmeUhud1ZJSGJiNXZvaHBGM2EtR2loT3loc1FIWGNzbnBvRGRwaFRORUE5dklGUjg5MXBZdkE2Q255TlgtN1RsNWV0YXhpTzcxb3MxYjdjb0M5WlEwZ2doZmNKN2ZkaDR3?oc=5",
+   "published": "2026-12-23T11:18+00:00",
+   "summary": "AI生成記事515本のGoogle検索順位を全公開、直近公開分は39%が10位以内に Emposy au Webポータル",
+   "score": 1.267,
    "coverage": 1
   },
   {
-   "id": "c58",
+   "id": "c48",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "AI生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MS21xMHRURklYYXk4LWQxR2xySUxrM0puYWNGN1BqRU02ZTNnN3NkT0JMdGdBeFdpUkxTdkx4dzhwWkZRZ1A1c2Z1a0RlVHhvN2FIS2xYZThzZXltV3pn?oc=5",
+   "published": "2026-12-23T11:13+00:00",
+   "summary": "AI生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会 NHKニュース",
+   "score": 1.266,
+   "coverage": 1
+  },
+  {
+   "id": "c49",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "AI？選挙ポスターに別人の顔、法規制を 兵庫・尼崎市議会が意見書 [兵庫県] [AIの時代] - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LYWltdTh0NjU0b0w5Y2tHc09aa2N4UmppOWJMSDFVZ29QOENkbTktS3gyb29FbUZSUFFhbE5ieDBiVHpzRHJJSWVET3FwV0d0RjZ2Q2cxNTdkalJwTDBzNUlMZXZwVVE?oc=5",
+   "published": "2026-12-23T10:30+00:00",
+   "summary": "AI？選挙ポスターに別人の顔、法規制を 兵庫・尼崎市議会が意見書 [兵庫県] [AIの時代] 朝日新聞",
+   "score": 1.261,
+   "coverage": 1
+  },
+  {
+   "id": "c50",
+   "source": "Google News (生成AI)",
+   "lang": "ja",
+   "title": "AIクリエイター認定機構、生成AI利用確認書とチェックシート公開 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nY0xPcVlKWkpISVpzOTk5Z3pnREhZMzFSQnpEcjRlZVdOUUdjYWpRQWNiUkhqdm9YSFhZNkdsNGJiQURTRjR3ZHJqcl85RHJ5djdVUUdpZ2NUNmU0a0p3?oc=5",
+   "published": "2026-12-23T10:33+00:00",
+   "summary": "AIクリエイター認定機構、生成AI利用確認書とチェックシート公開 千葉テレビ放送株式会社",
+   "score": 1.261,
+   "coverage": 1
+  },
+  {
+   "id": "c51",
    "source": "MIT Technology Review AI",
    "lang": "en",
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "published": "2026-12-22T10:00+00:00",
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-   "score": 1.288,
+   "score": 1.234,
+   "coverage": 1
+  },
+  {
+   "id": "c52",
+   "source": "Hacker News (AI, 100pt+)",
+   "lang": "en",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "published": "2026-12-23T06:40+00:00",
+   "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 169 # Comments: 136",
+   "score": 1.231,
+   "coverage": 1
+  },
+  {
+   "id": "c53",
+   "source": "Hacker News (AI, 100pt+)",
+   "lang": "en",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "published": "2026-12-21T19:52+00:00",
+   "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 938 # Comments: 267",
+   "score": 1.181,
+   "coverage": 1
+  },
+  {
+   "id": "c54",
+   "source": "Hacker News (AI, 100pt+)",
+   "lang": "en",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published": "2026-12-22T19:47+00:00",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 462 # Comments: 234",
+   "score": 1.146,
+   "coverage": 1
+  },
+  {
+   "id": "c55",
+   "source": "Hacker News (AI, 100pt+)",
+   "lang": "en",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "published": "2026-12-22T17:56+00:00",
+   "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 235 # Comments: 93",
+   "score": 1.132,
+   "coverage": 1
+  },
+  {
+   "id": "c56",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "published": "2026-12-21T21:44+00:00",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "score": 1.124,
+   "coverage": 1
+  },
+  {
+   "id": "c57",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "published": "2026-12-21T21:08+00:00",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "score": 1.118,
+   "coverage": 1
+  },
+  {
+   "id": "c58",
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "published": "2026-12-21T20:29+00:00",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "score": 1.113,
    "coverage": 1
   },
   {
    "id": "c59",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "「第19回 Tableau大学ユーザー会」で本学のAI統合型BIダッシュボード構築事例を発表～学内ローカル生成AI「おいとま」を活用し、文部科学省「先端研究基盤刷新事業（EPOCH）」におけるデータ駆動型大学経営を推進 - 国立大学法人 岡山大学",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3MTVyYjZZU3BtQXdWaXJCM3BXc0JzQXZRd2gwMTRoNDFjRHBMUm1UWTZNSXk0UC1NWHV1d3hfTUkwRXBtbWZGQmZSalEtSVFFOWFzQ3hZMTkxTlZPb09DZ1dNNA?oc=5",
-   "published": "2026-12-23T07:48+00:00",
-   "summary": "「第19回 Tableau大学ユーザー会」で本学のAI統合型BIダッシュボード構築事例を発表～学内ローカル生成AI「おいとま」を活用し、文部科学省「先端研究基盤刷新事業（EPOCH）」におけるデータ駆動型大学経営を推進 国立大学法人 岡山大学",
-   "score": 1.286,
+   "source": "MIT Technology Review AI",
+   "lang": "en",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "published": "2026-12-21T19:26+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+   "score": 1.103,
    "coverage": 1
   },
   {
    "id": "c60",
-   "source": "Google News (生成AI)",
-   "lang": "ja",
-   "title": "社員の生成AI活用の不安を解消。「リスクに気づく力」と「適切に判断する力」を可視化する『生成AI活用アウェアネス診断プログラム』を提供開始 - 時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZWHRwV1NaejhSQ1dyRE5NTzVFTWhGZzhNdlBkcjltdFFSOUpObDlrdXFVeW84Zmp2RE85SDlRUElhTHJDbjRQV1hUa0xyemFqQVdONEk3VGxHelpmSEVabzNJb3UtRW9ZMjVR?oc=5",
-   "published": "2026-12-23T06:45+00:00",
-   "summary": "社員の生成AI活用の不安を解消。「リスクに気づく力」と「適切に判断する力」を可視化する『生成AI活用アウェアネス診断プログラム』を提供開始 時事ドットコム",
-   "score": 1.278,
+   "source": "Ars Technica AI",
+   "lang": "en",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "published": "2026-12-21T12:00+00:00",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "score": 1.036,
    "coverage": 1
   }
  ],
@@ -799,17 +764,18 @@
   "OK NVIDIA Blog: 0件",
   "OK Hugging Face Blog: 2件",
   "OK Google News (Anthropic/Claude): 100件",
-  "OK Google News (Meta AI): 59件",
+  "OK Google News (Meta AI): 57件",
   "OK TechCrunch AI: 20件",
   "OK The Verge AI: 10件",
   "OK Ars Technica AI: 5件",
   "NG VentureBeat AI: HTTPError",
   "OK MIT Technology Review AI: 2件",
-  "NG Hacker News (AI, 100pt+): ReadTimeout",
+  "OK Hacker News (AI, 100pt+): 20件",
   "OK ITmedia AI+: 20件",
-  "OK Publickey: 5件",
+  "OK Publickey: 6件",
   "OK Google News (生成AI): 100件",
-  "前回までの原稿：記事URL 61件・見出し 28件",
+  "前回までに出した記事を除外 10件",
+  "前回までの原稿：記事URL 59件・見出し 28件",
   "候補 60件",
   "試すモデル: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-lite-latest",
   "Gemini OK: gemini-flash-latest"
